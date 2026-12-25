@@ -1,0 +1,2440 @@
+# Ordem das linhas em cada bloco: pt, en, es, zh, de, fr, ja, hi
+
+Guia do mod de Minecraft
+Minecraft mod guide
+Guía del mod de Minecraft
+Minecraft 模组指南
+Minecraft-Mod-Anleitung
+Guide du mod Minecraft
+Minecraft MODガイド
+Minecraft मॉड गाइड
+
+Idioma
+Language
+Idioma
+语言
+Sprache
+Langue
+言語
+भाषा
+
+Seções
+Sections
+Secciones
+栏目
+Bereiche
+Sections
+セクション
+सेक्शन
+
+Início
+Home
+Inicio
+首页
+Start
+Accueil
+ホーム
+होम
+
+Traje 3D
+3D suit
+Traje 3D
+3D 外骨骼
+3D-Anzug
+Armure 3D
+3Dスーツ
+3D सूट
+
+Animações
+Animations
+Animaciones
+动画
+Animationen
+Animations
+アニメーション
+एनिमेशन
+
+Peças
+Parts
+Piezas
+部件
+Teile
+Pièces
+パーツ
+पुर्ज़े
+
+Receitas
+Crafting
+Recetas
+合成
+Rezepte
+Recettes
+レシピ
+क्राफ़्टिंग
+
+Regras
+Rules
+Reglas
+规则
+Regeln
+Règles
+ルール
+नियम
+
+Como funciona
+How it works
+Cómo funciona
+使用方法
+So geht’s
+Fonctionnement
+使い方
+यह कैसे काम करता है
+
+Seis poções em teclas. Um lançador em cada ombro. Tudo movido a ar.
+Six potions on hotkeys. A launcher on each shoulder. It all runs on air.
+Seis pociones con teclas. Un lanzador en cada hombro. Todo funciona con aire.
+六瓶药水，一键注射。双肩各一座发射器。全靠压缩空气驱动。
+Sechs Tränke per Taste. Ein Werfer auf jeder Schulter. Alles läuft mit Druckluft.
+Six potions sur raccourcis. Un lanceur sur chaque épaule. Le tout à l’air comprimé.
+6種のポーションをキーひとつで。両肩にランチャー。動力は圧縮空気。
+छह पोशन, हर एक की अपनी कुंजी। हर कंधे पर एक लॉन्चर। सब कुछ हवा से चलता है।
+
+Um exoesqueleto steampunk para o Create. Injeta poções com uma tecla, deixa as mãos livres e cresce com você: cobre, bronze e netherite.
+A steampunk exoskeleton for Create. It injects potions with one key, keeps your hands free and grows with you: copper, bronze and netherite.
+Un exoesqueleto steampunk para Create. Inyecta pociones con una tecla, te deja las manos libres y crece contigo: cobre, bronce y netherita.
+为机械动力打造的蒸汽朋克外骨骼。一键注射药水，解放双手，并随你一同升级：铜、青铜、下界合金。
+Ein Steampunk-Exoskelett für Create. Es injiziert Tränke per Tastendruck, lässt die Hände frei und wächst mit dir: Kupfer, Bronze und Netherit.
+Un exosquelette steampunk pour Create. Il injecte des potions d’une touche, garde vos mains libres et évolue avec vous : cuivre, bronze et netherite.
+Create用のスチームパンクな外骨格。キーひとつでポーションを注射し、両手は自由なまま。銅、青銅、ネザライトへと強化できます。
+Create के लिए एक स्टीमपंक एक्सोस्केलेटन। एक कुंजी से पोशन इंजेक्ट करता है, हाथ खाली रखता है और आपके साथ बढ़ता है: तांबा, कांसा और नेदराइट।
+
+Baixar no CurseForge
+Get it on CurseForge
+Descargar en CurseForge
+前往 CurseForge 下载
+Auf CurseForge laden
+Télécharger sur CurseForge
+CurseForgeで入手
+CurseForge से डाउनलोड करें
+
+Ver em 3D
+See it in 3D
+Ver en 3D
+查看 3D 模型
+In 3D ansehen
+Voir en 3D
+3Dで見る
+3D में देखें
+
+Apoiar o mod
+Support the mod
+Apoyar el mod
+支持本模组
+Mod unterstützen
+Soutenir le mod
+MODを支援する
+मॉड को सहयोग दें
+
+Em análise no CurseForge. O download abre quando for aprovado.
+Under review on CurseForge. The download opens once it is approved.
+En revisión en CurseForge. La descarga se abrirá cuando lo aprueben.
+CurseForge 正在审核，通过后即可下载。
+Wird gerade von CurseForge geprüft. Der Download öffnet nach der Freigabe.
+En cours de validation sur CurseForge. Le téléchargement ouvrira une fois le mod approuvé.
+CurseForgeで審査中です。承認後にダウンロードできます。
+CurseForge पर समीक्षा जारी है। मंज़ूरी मिलते ही डाउनलोड खुल जाएगा।
+
+Uma tecla, uma poção
+One key, one potion
+Una tecla, una poción
+一键一瓶
+Eine Taste, ein Trank
+Une touche, une potion
+1キーで1ポーション
+एक कुंजी, एक पोशन
+
+Até seis ampolas no corpo. O pistão empurra, o efeito começa e a sua mão continua na espada.
+Up to six ampoules on your body. The piston pushes, the effect starts and your hand stays on the sword.
+Hasta seis ampollas en el cuerpo. El pistón empuja, el efecto empieza y tu mano sigue en la espada.
+全身最多六支安瓿。活塞一推，效果立现，手中的剑无需放下。
+Bis zu sechs Ampullen am Körper. Der Kolben drückt, der Effekt beginnt und deine Hand bleibt am Schwert.
+Jusqu’à six ampoules sur le corps. Le piston pousse, l’effet commence et votre main reste sur l’épée.
+体に最大6本のアンプル。ピストンが押し込むと効果が始まり、手は剣を握ったままです。
+शरीर पर छह तक ऐम्पूल। पिस्टन दबाता है, असर शुरू होता है और आपका हाथ तलवार पर ही रहता है।
+
+Dois ombros armados
+Two armed shoulders
+Dos hombros armados
+双肩武装
+Zwei bewaffnete Schultern
+Deux épaules armées
+両肩を武装
+दोनों कंधे हथियारबंद
+
+Poções arremessáveis, pérolas, cargas de fogo e fogos de artifício. O visor mostra onde vai cair.
+Splash potions, pearls, fire charges and fireworks. The visor shows where they will land.
+Pociones arrojadizas, perlas, cargas ígneas y fuegos artificiales. El visor muestra dónde caerán.
+喷溅药水、末影珍珠、火焰弹和烟花火箭。瞄准镜会标出落点。
+Wurftränke, Perlen, Feuerkugeln und Feuerwerk. Das Visier zeigt, wo sie landen.
+Potions jetables, perles, boules de feu et feux d’artifice. La visière montre le point d’impact.
+スプラッシュポーション、パール、ファイヤーチャージ、花火。バイザーが着弾点を示します。
+स्प्लैश पोशन, पर्ल, फ़ायर चार्ज और आतिशबाज़ी। वाइज़र दिखाता है कि निशाना कहाँ लगेगा।
+
+Energia do Create
+Powered by Create
+Energía de Create
+机械动力供能
+Angetrieben von Create
+La force de Create
+Createの動力
+Create की ताकत
+
+Entre na cabine, ligue um eixo e encha o tanque. É lá que você monta e carrega o traje.
+Step into the cabin, connect a shaft and fill your tank. It is also where you fit and load the suit.
+Entra en la cabina, conecta un eje y llena el tanque. Allí también montas y cargas el traje.
+走进工程舱，接上传动杆，为背罐充气。外骨骼的装配和装填也在这里完成。
+Steig in die Kabine, schließ eine Welle an und füll den Tank. Dort rüstest und lädst du auch den Anzug.
+Entrez dans la cabine, branchez un rotor et remplissez le réservoir. C’est aussi là que l’armure se monte et se charge.
+キャビンに入り、シャフトをつないでタンクを満たします。スーツの装着と装填もここで行います。
+केबिन में जाएँ, शाफ़्ट जोड़ें और टैंक भरें। सूट वहीं पहना और लोड किया जाता है।
+
+Brasil
+Brazil
+Brasil
+巴西
+Brasilien
+Brésil
+ブラジル
+ब्राज़ील
+
+Feito por um brasileiro
+Made by a Brazilian
+Hecho por un brasileño
+由巴西开发者制作
+Von einem Brasilianer
+Créé par un Brésilien
+ブラジル人が作ったMOD
+एक ब्राज़ीलियाई ने बनाया
+
+Um mod independente, criado no Brasil para jogadores do mundo todo.
+An independent mod, created in Brazil for players all over the world.
+Un mod independiente, creado en Brasil para jugadores de todo el mundo.
+一款独立模组，诞生于巴西，献给全世界的玩家。
+Eine unabhängige Mod, entstanden in Brasilien, für Spieler auf der ganzen Welt.
+Un mod indépendant, créé au Brésil pour les joueurs du monde entier.
+ブラジルで生まれた、世界中のプレイヤーのための個人制作MODです。
+एक स्वतंत्र मॉड, जो दुनिया भर के खिलाड़ियों के लिए ब्राज़ील में बना है।
+
+Gostou do mod?
+Enjoying the mod?
+¿Te gusta el mod?
+喜欢这个模组吗？
+Gefällt dir die Mod?
+Le mod vous plaît ?
+MODを気に入りましたか？
+मॉड पसंद आया?
+
+A sua doação ajuda a manter as atualizações.
+Your donation helps keep the updates coming.
+Tu donación ayuda a mantener las actualizaciones.
+你的捐助将帮助模组持续更新。
+Deine Spende hilft, dass weitere Updates erscheinen.
+Votre don aide à poursuivre les mises à jour.
+寄付は今後のアップデートの支えになります。
+आपके सहयोग से अपडेट आते रहते हैं।
+
+Apoiar no Patreon
+Support on Patreon
+Apoyar en Patreon
+在 Patreon 上支持
+Auf Patreon unterstützen
+Soutenir sur Patreon
+Patreonで支援する
+Patreon पर सहयोग दें
+
+Addon independente. Não é feito pela equipe do Create.
+Independent add-on. Not made by the Create team.
+Complemento independiente. No está hecho por el equipo de Create.
+独立附属模组，并非由机械动力团队制作。
+Unabhängiges Add-on. Nicht vom Create-Team entwickelt.
+Extension indépendante. Non réalisée par l’équipe de Create.
+独立したアドオンです。Create開発チームの制作ではありません。
+स्वतंत्र ऐड-ऑन। इसे Create की टीम ने नहीं बनाया है।
+
+Modelo 3D do exoesqueleto. Arraste para girar.
+3D model of the exoskeleton. Drag to rotate.
+Modelo 3D del exoesqueleto. Arrastra para girar.
+外骨骼 3D 模型。拖动旋转。
+3D-Modell des Exoskeletts. Zum Drehen ziehen.
+Modèle 3D de l’exosquelette. Glissez pour le faire tourner.
+外骨格の3Dモデル。ドラッグで回転。
+एक्सोस्केलेटन का 3D मॉडल। घुमाने के लिए खींचें।
+
+Arraste para girar
+Drag to rotate
+Arrastra para girar
+拖动旋转
+Zum Drehen ziehen
+Glissez pour tourner
+ドラッグで回転
+घुमाने के लिए खींचें
+
+Traje completo
+Full suit
+Traje completo
+全套外骨骼
+Ganzer Anzug
+Armure complète
+スーツ一式
+पूरा सूट
+
+Sete peças: uma no peito, uma na cintura, duas nas pernas, duas nos ombros e uma na cabeça.
+Seven pieces: one on the chest, one on the waist, two on the legs, two on the shoulders and one on the head.
+Siete piezas: una en el pecho, una en la cintura, dos en las piernas, dos en los hombros y una en la cabeza.
+共七件：胸部一件、腰部一件、腿部两件、肩部两件、头部一件。
+Sieben Teile: eins an der Brust, eins an der Taille, zwei an den Beinen, zwei an den Schultern und eins am Kopf.
+Sept pièces : une sur le torse, une à la taille, deux aux jambes, deux aux épaules et une sur la tête.
+全7パーツ：胸1、腰1、脚2、肩2、頭1。
+सात पुर्ज़े: एक छाती पर, एक कमर पर, दो पैरों पर, दो कंधों पर और एक सिर पर।
+
+Ver
+View
+Ver
+查看
+Ansicht
+Afficher
+表示
+देखें
+
+Metal
+Metal
+Metal
+金属
+Metall
+Métal
+金属
+धातु
+
+Separar as partes
+Take it apart
+Separar las partes
+拆分部件
+Zerlegen
+Séparer les pièces
+パーツを分解
+पुर्ज़े अलग करें
+
+Animar
+Animate
+Animar
+播放动作
+Animieren
+Animer
+動かす
+एनिमेट करें
+
+Injetar
+Inject
+Inyectar
+注射
+Injizieren
+Injecter
+注射
+इंजेक्ट करें
+
+Atirar direito
+Fire right
+Disparar derecho
+右肩发射
+Rechts feuern
+Tir droit
+右を発射
+दायाँ दागें
+
+Atirar esquerdo
+Fire left
+Disparar izquierdo
+左肩发射
+Links feuern
+Tir gauche
+左を発射
+बायाँ दागें
+
+Sem ar
+No air
+Sin aire
+无气压
+Keine Luft
+Sans air
+空気切れ
+हवा नहीं
+
+Corpo
+Body
+Cuerpo
+身体
+Körper
+Corps
+体
+शरीर
+
+No teclado, as teclas do jogo valem aqui: H J K U I O injetam, Y e N atiram.
+On a keyboard, the game keys work here: H J K U I O inject, Y and N fire.
+Con teclado, las teclas del juego funcionan aquí: H J K U I O inyectan, Y y N disparan.
+使用键盘时，游戏按键在此同样有效：H J K U I O 注射，Y 和 N 发射。
+Auf der Tastatur gelten hier die Spieltasten: H J K U I O injizieren, Y und N feuern.
+Au clavier, les touches du jeu marchent ici : H J K U I O injectent, Y et N tirent.
+キーボードではゲームと同じキーが使えます。H J K U I Oで注射、YとNで発射。
+कीबोर्ड पर गेम वाली कुंजियाँ यहाँ भी चलती हैं: H J K U I O इंजेक्ट करती हैं, Y और N दागती हैं।
+
+Tudo gravado dentro do jogo
+All recorded in game
+Todo grabado dentro del juego
+全部为游戏内实录
+Alles im Spiel aufgenommen
+Tout est filmé en jeu
+すべてゲーム内で録画
+सब कुछ गेम के अंदर रिकॉर्ड किया गया
+
+Toque em um vídeo para pausar.
+Tap a video to pause it.
+Toca un vídeo para pausarlo.
+点击视频可暂停。
+Tippe auf ein Video, um es anzuhalten.
+Touchez une vidéo pour la mettre en pause.
+動画をタップすると一時停止します。
+वीडियो रोकने के लिए उस पर टैप करें।
+
+No mundo
+Out in the world
+En el mundo
+在世界中
+In der Welt
+Dans le monde
+ワールドで
+दुनिया में
+
+O tanque de cobre nas costas é do Create.
+The copper tank on the back comes from Create.
+El tanque de cobre de la espalda es de Create.
+背后的铜背罐来自机械动力。
+Der Kupfertank auf dem Rücken stammt aus Create.
+Le réservoir en cuivre dans le dos vient de Create.
+背中の銅のタンクはCreateのものです。
+पीठ पर लगा तांबे का टैंक Create का है।
+
+Injeção
+Injection
+Inyección
+注射
+Injektion
+Injection
+注射
+इंजेक्शन
+
+O pistão empurra, sai vapor e a engrenagem do cinto acelera.
+The piston pushes, steam comes out and the belt cog speeds up.
+El pistón empuja, sale vapor y el engranaje del cinturón acelera.
+活塞推进，蒸汽喷出，腰带齿轮加速转动。
+Der Kolben drückt, Dampf tritt aus und das Zahnrad am Gürtel dreht schneller.
+Le piston pousse, la vapeur sort et l’engrenage de la ceinture accélère.
+ピストンが押し込み、蒸気が噴き出し、ベルトの歯車が加速します。
+पिस्टन दबाता है, भाप निकलती है और बेल्ट का गियर तेज़ हो जाता है।
+
+Tiro
+Shot
+Disparo
+发射
+Schuss
+Tir
+発射
+शॉट
+
+O cano recua, com fogo e fumaça na boca. Vídeo na metade da velocidade.
+The barrel recoils, with fire and smoke at the muzzle. Shown at half speed.
+El cañón retrocede, con fuego y humo en la boca. Vídeo a mitad de velocidad.
+炮管后坐，炮口喷出火焰与烟雾。视频为半速播放。
+Das Rohr springt zurück, Feuer und Rauch an der Mündung. In halber Geschwindigkeit.
+Le canon recule, avec feu et fumée à la bouche. Vidéo à mi-vitesse.
+砲身が後退し、砲口から炎と煙が出ます。動画は半分の速度です。
+नली पीछे हटती है, मुहाने पर आग और धुआँ दिखता है। वीडियो आधी रफ़्तार पर है।
+
+Recarga
+Reload
+Recarga
+装填
+Nachladen
+Rechargement
+リロード
+रीलोड
+
+A culatra abre, entra a cápsula, o tambor gira e fecha. Vídeo na metade da velocidade.
+The breech opens, a shell goes in, the drum turns and it shuts. Shown at half speed.
+Se abre la recámara, entra la cápsula, gira el tambor y se cierra. Vídeo a mitad de velocidad.
+炮闩打开，弹药入膛，弹鼓转动后闭合。视频为半速播放。
+Der Verschluss öffnet, eine Patrone gleitet hinein, die Trommel dreht sich und alles schließt. In halber Geschwindigkeit.
+La culasse s’ouvre, la cartouche entre, le barillet tourne et tout se referme. Vidéo à mi-vitesse.
+閉鎖機が開き、弾が入り、ドラムが回って閉じます。動画は半分の速度です。
+ब्रीच खुलता है, गोला अंदर जाता है, ड्रम घूमता है और ब्रीच बंद हो जाता है। वीडियो आधी रफ़्तार पर है।
+
+Vapor
+Steam
+Vapor
+蒸汽
+Dampf
+Vapeur
+蒸気
+भाप
+
+Os escapes soltam vapor enquanto há pressão.
+The exhausts let out steam while there is pressure.
+Los escapes sueltan vapor mientras hay presión.
+只要有气压，排气管就会喷出蒸汽。
+Solange Druck da ist, stoßen die Auspuffrohre Dampf aus.
+Les échappements crachent de la vapeur tant qu’il y a de la pression.
+圧力がある間、排気管から蒸気が出ます。
+दबाव रहने तक निकास से भाप निकलती है।
+
+Os lançadores caem, a lente apaga e o traje engasga.
+The launchers droop, the lens goes dark and the suit chokes.
+Los lanzadores caen, la lente se apaga y el traje se ahoga.
+发射器下垂，镜片熄灭，外骨骼运转失灵。
+Die Werfer sinken ab, die Linse erlischt und der Anzug stottert.
+Les lanceurs s’affaissent, la lentille s’éteint et l’armure s’étouffe.
+ランチャーが垂れ、レンズが消え、スーツが息切れします。
+लॉन्चर झुक जाते हैं, लेंस बुझ जाता है और सूट अटकने लगता है।
+
+Cabine
+Cabin
+Cabina
+工程舱
+Kabine
+Cabine
+キャビン
+केबिन
+
+Porta, pistão e vapor na entrada e na saída.
+Door, pistons and steam on the way in and out.
+Puerta, pistón y vapor al entrar y al salir.
+进出时有舱门、活塞和蒸汽动画。
+Tür, Kolben und Dampf beim Ein- und Aussteigen.
+Porte, piston et vapeur à l’entrée et à la sortie.
+出入りのたびに扉、ピストン、蒸気が動きます。
+अंदर जाते और बाहर आते समय दरवाज़ा, पिस्टन और भाप।
+
+Canhão de Batatas
+Potato Cannon
+Lanzapatatas
+土豆加农炮
+Kartoffelkanone
+Canon à pomme de terre
+ポテトキャノン
+आलू तोप
+
+O canhão do Create disparando do ombro.
+Create’s cannon firing from the shoulder.
+El lanzapatatas de Create disparando desde el hombro.
+机械动力的土豆加农炮从肩部开火。
+Die Kanone aus Create feuert von der Schulter.
+Le canon de Create tire depuis l’épaule.
+Createのキャノンを肩から発射。
+Create की तोप कंधे से दागती हुई।
+
+Fogos de Artifício
+Fireworks
+Fuegos artificiales
+烟花火箭
+Feuerwerk
+Feux d’artifice
+ロケット花火
+आतिशबाज़ी
+
+Foguete com estrela explode e causa dano.
+A rocket with a firework star explodes and deals damage.
+Un cohete con estrella explota y hace daño.
+带有烟火之星的火箭会爆炸并造成伤害。
+Eine Rakete mit Feuerwerksstern explodiert und verursacht Schaden.
+Une fusée avec étoile explose et inflige des dégâts.
+花火の星入りのロケットは爆発してダメージを与えます。
+फ़ायरवर्क स्टार वाला रॉकेट फटता है और नुकसान पहुँचाता है।
+
+Mira e painel
+Aim and HUD
+Mira y panel
+瞄准与界面
+Zielhilfe und Anzeige
+Visée et affichage
+照準とHUD
+निशाना और HUD
+
+Três pontos marcam o impacto, com a distância. À direita: ampolas, pressão e munição.
+Three dots mark the impact, with the distance. On the right: ampoules, pressure and ammo.
+Tres puntos marcan el impacto, con la distancia. A la derecha: ampollas, presión y munición.
+三个光点标出落点并显示距离。右侧为安瓿、气压与弹药。
+Drei Punkte zeigen den Einschlag samt Entfernung. Rechts: Ampullen, Druck und Munition.
+Trois points marquent l’impact, avec la distance. À droite : ampoules, pression et munitions.
+3つの点が着弾点と距離を示します。右側はアンプル、圧力、弾薬。
+तीन बिंदु गिरने की जगह और दूरी दिखाते हैं। दाईं ओर: ऐम्पूल, दबाव और गोला-बारूद।
+
+Cobre
+Copper
+Cobre
+铜
+Kupfer
+Cuivre
+銅
+तांबा
+
+Oxidado
+Oxidized
+Oxidado
+氧化铜
+Oxidiert
+Oxydé
+酸化
+ऑक्सीकृत
+
+Bronze
+Bronze
+Bronce
+青铜
+Bronze
+Bronze
+青銅
+कांसा
+
+Netherite
+Netherite
+Netherita
+下界合金
+Netherit
+Netherite
+ネザライト
+नेदराइट
+
+O núcleo. Sem ele as ampolas não funcionam, e o metal dele decide quantas abrem.
+The core. Ampoules do not work without it, and its metal decides how many open.
+El núcleo. Sin él las ampollas no funcionan, y su metal decide cuántas se abren.
+核心部件。没有它安瓿无法工作，它的金属决定开放几支安瓿。
+Der Kern. Ohne ihn funktionieren die Ampullen nicht, und sein Metall bestimmt, wie viele sich öffnen.
+Le noyau. Sans lui, les ampoules ne marchent pas, et son métal décide combien s’ouvrent.
+コアです。これがないとアンプルは動かず、その金属で使える本数が決まります。
+सूट का मुख्य हिस्सा। इसके बिना ऐम्पूल काम नहीं करते, और इसकी धातु तय करती है कि कितने खुलेंगे।
+
+Slot
+Slot
+Ranura
+槽位
+Slot
+Emplacement
+スロット
+स्लॉट
+
+Peito
+Chest
+Pecho
+胸部
+Brust
+Torse
+胸
+छाती
+
+Ampolas
+Ampoules
+Ampollas
+安瓿
+Ampullen
+Ampoules
+アンプル
+ऐम्पूल
+
+2, teclas H e J
+2, keys H and J
+2, teclas H y J
+2 支，按键 H 和 J
+2, Tasten H und J
+2, touches H et J
+2本、HキーとJキー
+2, कुंजियाँ H और J
+
+Move
+Moves
+Mueve
+活动部分
+Bewegt sich
+En mouvement
+可動部
+हिलने वाले हिस्से
+
+Manômetro, dois êmbolos e um pistão em cada braço
+Pressure gauge, two plungers and a piston on each arm
+Manómetro, dos émbolos y un pistón en cada brazo
+压力表、两支推杆，以及双臂各一个活塞
+Manometer, zwei Stempel und ein Kolben an jedem Arm
+Manomètre, deux poussoirs et un piston à chaque bras
+圧力計、プランジャー2本、両腕のピストン
+प्रेशर गेज, दो प्लंजर और हर बाँह पर एक पिस्टन
+
+Cinto Hidráulico
+Hydraulic Belt
+Cinturón hidráulico
+液压腰带
+Hydraulikgürtel
+Ceinture hydraulique
+油圧ベルト
+हाइड्रोलिक बेल्ट
+
+Duas ampolas deitadas, uma de cada lado da fivela.
+Two ampoules lying flat, one on each side of the buckle.
+Dos ampollas tumbadas, una a cada lado de la hebilla.
+两支横置安瓿，分列带扣两侧。
+Zwei liegende Ampullen, eine auf jeder Seite der Schnalle.
+Deux ampoules couchées, une de chaque côté de la boucle.
+バックルの左右に横向きのアンプルが1本ずつ。
+बकल के दोनों ओर एक-एक लेटा हुआ ऐम्पूल।
+
+Cintura
+Waist
+Cintura
+腰部
+Taille
+Taille
+腰
+कमर
+
+2, teclas K e U
+2, keys K and U
+2, teclas K y U
+2 支，按键 K 和 U
+2, Tasten K und U
+2, touches K et U
+2本、KキーとUキー
+2, कुंजियाँ K और U
+
+Engrenagem da fivela e dois êmbolos
+Buckle cog and two plungers
+Engranaje de la hebilla y dos émbolos
+带扣齿轮和两支推杆
+Zahnrad der Schnalle und zwei Stempel
+Engrenage de la boucle et deux poussoirs
+バックルの歯車とプランジャー2本
+बकल का गियर और दो प्लंजर
+
+Perna Hidráulica
+Hydraulic Leg
+Pierna hidráulica
+液压腿甲
+Hydraulikbein
+Jambe hydraulique
+油圧レッグ
+हाइड्रोलिक लेग
+
+Use uma em cada perna.
+Wear one on each leg.
+Lleva una en cada pierna.
+双腿各装备一件。
+Trage eins an jedem Bein.
+Portez-en une à chaque jambe.
+両脚に1つずつ装備します。
+हर पैर पर एक पहनें।
+
+Pernas, dois lugares
+Legs, two places
+Piernas, dos espacios
+腿部，两个位置
+Beine, zwei Plätze
+Jambes, deux places
+脚、2か所
+पैर, दो जगह
+
+1 em cada, teclas I e O
+1 each, keys I and O
+1 en cada una, teclas I y O
+每件 1 支，按键 I 和 O
+Je 1, Tasten I und O
+1 chacune, touches I et O
+各1本、IキーとOキー
+हर एक में 1, कुंजियाँ I और O
+
+Pistão da panturrilha e êmbolo
+Calf piston and plunger
+Pistón de la pantorrilla y émbolo
+小腿活塞和推杆
+Wadenkolben und Stempel
+Piston du mollet et poussoir
+ふくらはぎのピストンとプランジャー
+पिंडली का पिस्टन और प्लंजर
+
+Lançador de Ombro
+Shoulder Launcher
+Lanzador de hombro
+肩部发射器
+Schulterwerfer
+Lanceur d’épaule
+ショルダーランチャー
+शोल्डर लॉन्चर
+
+Até dois, um em cada ombro. Segue a sua mira. Já nasce em bronze.
+Up to two, one on each shoulder. It follows your aim. It starts in bronze.
+Hasta dos, uno en cada hombro. Sigue tu puntería. Empieza en bronce.
+最多两座，双肩各一。跟随准星转动，初始即为青铜。
+Bis zu zwei, einer auf jeder Schulter. Er folgt deinem Blick und beginnt in Bronze.
+Jusqu’à deux, un par épaule. Il suit votre visée. Il commence en bronze.
+両肩に1基ずつ、最大2基。視線を追って動きます。最初から青銅製です。
+दो तक, हर कंधे पर एक। यह आपके निशाने के साथ घूमता है। इसकी शुरुआत कांसे से होती है।
+
+Ombro, dois lugares
+Shoulder, two places
+Hombro, dos espacios
+肩部，两个位置
+Schulter, zwei Plätze
+Épaules, deux places
+肩、2か所
+कंधा, दो जगह
+
+Tiros
+Shots
+Disparos
+弹量
+Schüsse
+Tirs
+装弾数
+शॉट
+
+8 no bronze, 16 na netherite
+8 in bronze, 16 in netherite
+8 en bronce, 16 en netherita
+青铜 8 发，下界合金 16 发
+8 in Bronze, 16 in Netherit
+8 en bronze, 16 en netherite
+青銅8発、ネザライト16発
+कांसे में 8, नेदराइट में 16
+
+Teclas
+Keys
+Teclas
+按键
+Tasten
+Touches
+キー
+कुंजियाँ
+
+Y no direito, N no esquerdo
+Y for the right, N for the left
+Y para el derecho, N para el izquierdo
+右肩 Y，左肩 N
+Y rechts, N links
+Y à droite, N à gauche
+右はY、左はN
+दाएँ के लिए Y, बाएँ के लिए N
+
+Cano, tambor, culatra e cápsula
+Barrel, drum, breech and shell
+Cañón, tambor, recámara y cápsula
+炮管、弹鼓、炮闩和弹药
+Rohr, Trommel, Verschluss und Patrone
+Canon, barillet, culasse et cartouche
+砲身、ドラム、閉鎖機、弾
+नली, ड्रम, ब्रीच और गोला
+
+Visor de Mira
+Targeting Visor
+Visor de puntería
+瞄准镜
+Zielvisier
+Visière de visée
+照準バイザー
+टार्गेटिंग वाइज़र
+
+Marca onde cada lançador vai acertar, com a distância. Também vale como os óculos do engenheiro do Create.
+Marks where each launcher will hit, with the distance. Also works as Create’s Engineer’s Goggles.
+Marca dónde impactará cada lanzador, con la distancia. También sirve como las gafas del ingeniero de Create.
+标出每座发射器的落点和距离，同时具备机械动力工程师护目镜的功能。
+Zeigt, wo jeder Werfer trifft, samt Entfernung. Dient auch als Ingenieursbrille aus Create.
+Indique où chaque lanceur va toucher, avec la distance. Sert aussi de lunettes d’ingénieur de Create.
+各ランチャーの着弾点と距離を示します。Createのエンジニアのゴーグルとしても使えます。
+दिखाता है कि हर लॉन्चर का निशाना कहाँ और कितनी दूर लगेगा। यह Create के इंजीनियर चश्मे का काम भी करता है।
+
+Cabeça
+Head
+Cabeza
+头部
+Kopf
+Tête
+頭
+सिर
+
+Lentes vermelhas, que apagam sem ar
+Red lenses, which go dark without air
+Lentes rojas, que se apagan sin aire
+红色镜片，无气压时熄灭
+Rote Linsen, die ohne Luft erlöschen
+Lentilles rouges, éteintes sans air
+赤いレンズ。空気が切れると消えます
+लाल लेंस, जो हवा खत्म होने पर बुझ जाते हैं
+
+No jogo: {0}
+In game: {0}
+En el juego: {0}
+游戏内名称：{0}
+Im Spiel: {0}
+En jeu : {0}
+ゲーム内表記：{0}
+गेम में: {0}
+
+Os quatro visuais
+The four looks
+Los cuatro aspectos
+四种外观
+Die vier Varianten
+Les quatre styles
+4つの外観
+चार रूप
+
+Cobre, cobre oxidado, bronze e netherite. Dá para misturar: cada peça tem o seu metal.
+Copper, oxidized copper, bronze and netherite. You can mix them: each piece has its own metal.
+Cobre, cobre oxidado, bronce y netherita. Se pueden mezclar: cada pieza tiene su metal.
+铜、氧化铜、青铜和下界合金。可以混搭，每个部件的金属各自独立。
+Kupfer, oxidiertes Kupfer, Bronze und Netherit. Mischen geht: Jedes Teil hat sein eigenes Metall.
+Cuivre, cuivre oxydé, bronze et netherite. On peut mélanger : chaque pièce a son métal.
+銅、酸化した銅、青銅、ネザライト。パーツごとに金属が違ってもかまいません。
+तांबा, ऑक्सीकृत तांबा, कांसा और नेदराइट। इन्हें मिला सकते हैं: हर पुर्ज़े की अपनी धातु होती है।
+
+Traje em cobre, cobre oxidado, bronze e netherite
+The suit in copper, oxidized copper, bronze and netherite
+Traje en cobre, cobre oxidado, bronce y netherita
+铜、氧化铜、青铜和下界合金外骨骼
+Anzug in Kupfer, oxidiertem Kupfer, Bronze und Netherit
+L’armure en cuivre, cuivre oxydé, bronze et netherite
+銅、酸化した銅、青銅、ネザライトのスーツ
+तांबे, ऑक्सीकृत तांबे, कांसे और नेदराइट में सूट
+
+Chapa de Cobre
+Copper Sheet
+Lámina de cobre
+铜板
+Kupferblech
+Plaque de cuivre
+銅の板
+तांबे की शीट
+
+Chapa de Ferro
+Iron Sheet
+Lámina de hierro
+铁板
+Eisenblech
+Plaque de fer
+鉄の板
+लोहे की शीट
+
+Chapa de Latão
+Brass Sheet
+Lámina de latón
+黄铜板
+Messingblech
+Plaque de laiton
+真鍮の板
+पीतल की शीट
+
+Frasco de vidro
+Glass Bottle
+Frasco de cristal
+玻璃瓶
+Glasflasche
+Fiole
+ガラス瓶
+कांच की बोतल
+
+Pistão
+Piston
+Pistón
+活塞
+Kolben
+Piston
+ピストン
+पिस्टन
+
+Tubo de Fluidos
+Fluid Pipe
+Tubería de fluidos
+流体管道
+Flüssigkeitsrohr
+Tuyau à fluide
+液体パイプ
+फ़्लूइड पाइप
+
+Couro
+Leather
+Cuero
+皮革
+Leder
+Cuir
+革
+चमड़ा
+
+Mecanismo de Precisão
+Precision Mechanism
+Mecanismo de precisión
+精密构件
+Präzisionsgetriebe
+Mécanisme de précision
+精密機構
+प्रिसिज़न मैकेनिज़्म
+
+Suporte de poções
+Brewing Stand
+Soporte para pociones
+酿造台
+Braustand
+Alambic
+醸造台
+ब्रूइंग स्टैंड
+
+Porta de ferro
+Iron Door
+Puerta de hierro
+铁门
+Eisentür
+Porte en fer
+鉄のドア
+लोहे का दरवाज़ा
+
+Revestimento de Latão
+Brass Casing
+Revestimiento de latón
+黄铜机壳
+Messingrahmen
+Boitier de laiton
+真鍮ケーシング
+पीतल की केसिंग
+
+Liga de Andesito
+Andesite Alloy
+Aleación de andesita
+安山合金
+Andesitlegierung
+Alliage d’andésite
+安山岩合金
+एंडेसाइट अलॉय
+
+Eixo
+Shaft
+Eje
+传动杆
+Welle
+Rotor
+シャフト
+शाफ़्ट
+
+Óculos de Engenheiro
+Engineer’s Goggles
+Gafas del ingeniero
+工程师护目镜
+Ingenieursbrille
+Lunettes d’ingénieur
+エンジニアのゴーグル
+इंजीनियर का चश्मा
+
+Tocha de redstone
+Redstone Torch
+Antorcha de redstone
+红石火把
+Redstone-Fackel
+Torche de redstone
+レッドストーントーチ
+रेडस्टोन टॉर्च
+
+Balde de água
+Water Bucket
+Cubo de agua
+水桶
+Wassereimer
+Seau d’eau
+水入りバケツ
+पानी की बाल्टी
+
+Barra de netherite
+Netherite Ingot
+Lingote de netherita
+下界合金锭
+Netheritbarren
+Lingot de netherite
+ネザライトインゴット
+नेदराइट इनगट
+
+Molde de ferraria: aprimoramento de netherite
+Netherite Upgrade Smithing Template
+Molde de herrería: mejora de netherita
+下界合金升级锻造模板
+Schmiedevorlage: Netheritaufrüstung
+Modèle de forge : amélioration en netherite
+鍛冶型：ネザライト強化
+नेदराइट अपग्रेड स्मिथिंग टेम्पलेट
+
+Lixa
+Sand Paper
+Papel de lija
+砂纸
+Schmirgelpapier
+Papier de verre
+紙やすり
+सैंडपेपर
+
+Cabine de Engenharia
+Engineering Cabin
+Cabina de ingeniería
+工程舱
+Ingenieurskabine
+Cabine d’ingénierie
+エンジニアリングキャビン
+इंजीनियरिंग केबिन
+
+Escolha o que fabricar
+Choose what to craft
+Elige qué fabricar
+选择要制作的物品
+Wähle, was du bauen willst
+Choisissez quoi fabriquer
+作るものを選ぶ
+चुनें कि क्या बनाना है
+
+Tudo começa em cobre no Fabricador Mecânico do Create. Poções, munição e encantamento continuam na peça quando ela muda de metal.
+Everything starts in copper in Create’s Mechanical Crafters. Potions, ammo and enchantments stay in the piece when it changes metal.
+Todo empieza en cobre en el ensamblador mecánico de Create. Las pociones, la munición y los encantamientos siguen en la pieza al cambiar de metal.
+一切从铜开始，用机械动力的动力合成器制作。升级金属时，部件内的药水、弹药和附魔都会保留。
+Alles beginnt in Kupfer in der mechanischen Handwerkseinheit von Create. Tränke, Munition und Verzauberungen bleiben beim Metallwechsel erhalten.
+Tout commence en cuivre dans l’établi mécanique de Create. Potions, munitions et enchantements restent dans la pièce quand elle change de métal.
+まずCreateのメカニカルクラフターで銅製を作ります。金属を変えてもポーション、弾薬、エンチャントは残ります。
+सब कुछ Create के मैकेनिकल क्राफ़्टर में तांबे से शुरू होता है। धातु बदलने पर भी पोशन, गोला-बारूद और एनचांटमेंट पुर्ज़े में बने रहते हैं।
+
+Desenho da receita
+Recipe layout
+Diseño de la receta
+合成配方图
+Rezeptmuster
+Schéma de la recette
+レシピの配置
+रेसिपी का नक्शा
+
+Fabricador Mecânico, {0} de largura por {1} de altura.
+Mechanical Crafters, {0} wide by {1} tall.
+Ensamblador mecánico, {0} de ancho por {1} de alto.
+动力合成器，宽 {0}，高 {1}。
+Mechanische Handwerkseinheit, {0} breit und {1} hoch.
+Établi mécanique, {0} de large sur {1} de haut.
+メカニカルクラフター、幅{0}×高さ{1}。
+मैकेनिकल क्राफ़्टर, {0} चौड़ा और {1} ऊँचा।
+
+Já sai pronto em bronze.
+It comes out in bronze.
+Sale ya en bronce.
+成品即为青铜。
+Kommt direkt in Bronze heraus.
+Il sort directement en bronze.
+完成品は最初から青銅製です。
+यह सीधे कांसे में बनता है।
+
+Aceita a peça de cobre limpa ou oxidada.
+Takes the copper piece clean or oxidized.
+Acepta la pieza de cobre limpia u oxidada.
+普通或氧化的铜制部件均可使用。
+Nimmt das Kupferteil sauber oder oxidiert an.
+Accepte la pièce en cuivre propre ou oxydée.
+銅パーツは酸化していても使えます。
+तांबे का पुर्ज़ा साफ़ हो या ऑक्सीकृत, दोनों चलते हैं।
+
+Na bancada de ferraria: molde, peça de bronze e barra de netherite.
+At the smithing table: template, bronze piece and netherite ingot.
+En la mesa de herrería: molde, pieza de bronce y lingote de netherita.
+在锻造台：锻造模板、青铜部件和下界合金锭。
+Am Schmiedetisch: Vorlage, Bronzeteil und Netheritbarren.
+À la table de forgeron : modèle, pièce en bronze et lingot de netherite.
+鍛冶台で：鍛冶型、青銅パーツ、ネザライトインゴット。
+स्मिथिंग टेबल पर: टेम्पलेट, कांसे का पुर्ज़ा और नेदराइट इनगट।
+
+Oxidar o cobre
+Oxidize the copper
+Oxidar el cobre
+氧化铜件
+Kupfer oxidieren
+Oxyder le cuivre
+銅を酸化させる
+तांबे को ऑक्सीकृत करें
+
+Lado a lado no Fabricador Mecânico. O balde volta.
+Side by side in Mechanical Crafters. The bucket comes back.
+Uno al lado del otro en el ensamblador mecánico. El cubo vuelve.
+在动力合成器中并排放置。水桶会返还空桶。
+Nebeneinander in der mechanischen Handwerkseinheit. Der Eimer kommt zurück.
+Côte à côte dans l’établi mécanique. Le seau est rendu.
+メカニカルクラフターに横並びで。バケツは戻ってきます。
+मैकेनिकल क्राफ़्टर में अगल-बगल रखें। बाल्टी वापस मिल जाती है।
+
+Limpar o cobre
+Clean the copper
+Limpiar el cobre
+清洁铜件
+Kupfer reinigen
+Nettoyer le cuivre
+銅を磨く
+तांबा साफ़ करें
+
+Lado a lado no Fabricador Mecânico, com qualquer lixa do Create.
+Side by side in Mechanical Crafters, with any of Create’s sandpapers.
+Uno al lado del otro en el ensamblador mecánico, con cualquier lija de Create.
+在动力合成器中并排放置，机械动力的任意砂纸均可。
+Nebeneinander in der mechanischen Handwerkseinheit, mit jedem Schmirgelpapier aus Create.
+Côte à côte dans l’établi mécanique, avec n’importe quel papier de verre de Create.
+メカニカルクラフターに横並びで。Createの紙やすりならどれでも使えます。
+Create के किसी भी सैंडपेपर के साथ मैकेनिकल क्राफ़्टर में अगल-बगल रखें।
+
+Material para o traje inteiro
+Materials for the full suit
+Material para el traje completo
+全套所需材料
+Material für den ganzen Anzug
+Matériaux pour l’armure complète
+スーツ一式の材料
+पूरे सूट की सामग्री
+
+Peitoral, cinto, duas pernas e visor. Sem lançadores: o cobre não dispara eles.
+Chest piece, belt, two legs and visor. No launchers: copper cannot fire them.
+Peto, cinturón, dos piernas y visor. Sin lanzadores: el cobre no los dispara.
+胸甲、腰带、两件腿甲和瞄准镜。不含发射器，因为铜制胸甲无法驱动它们。
+Brustteil, Gürtel, zwei Beine und Visier. Ohne Werfer: Mit Kupfer feuern sie nicht.
+Plastron, ceinture, deux jambes et visière. Sans lanceurs : le cuivre ne peut pas les faire tirer.
+胸、ベルト、脚2つ、バイザー。銅では発射できないため、ランチャーは含みません。
+चेस्ट पीस, बेल्ट, दो पैर और वाइज़र। लॉन्चर नहीं: तांबा उन्हें नहीं दाग सकता।
+
+Peitoral, cinto, duas pernas, visor e dois lançadores, do cobre até o metal escolhido.
+Chest piece, belt, two legs, visor and two launchers, from copper up to the chosen metal.
+Peto, cinturón, dos piernas, visor y dos lanzadores, desde el cobre hasta el metal elegido.
+胸甲、腰带、两件腿甲、瞄准镜和两座发射器，从铜升级到所选金属的总量。
+Brustteil, Gürtel, zwei Beine, Visier und zwei Werfer, von Kupfer bis zum gewählten Metall.
+Plastron, ceinture, deux jambes, visière et deux lanceurs, du cuivre jusqu’au métal choisi.
+胸、ベルト、脚2つ、バイザー、ランチャー2基。銅から選んだ金属までの合計です。
+चेस्ट पीस, बेल्ट, दो पैर, वाइज़र और दो लॉन्चर, तांबे से लेकर चुनी हुई धातु तक।
+
+A cabine e o tanque do Create ficam fora da conta.
+The cabin and Create’s backtank are not included.
+La cabina y el tanque trasero de Create no están incluidos.
+不含工程舱和机械动力的背罐。
+Kabine und Rückentank aus Create sind nicht mitgezählt.
+La cabine et le réservoir dorsal de Create ne sont pas comptés.
+キャビンとCreateのバックタンクは含みません。
+केबिन और Create का बैकटैंक इसमें शामिल नहीं हैं।
+
+O metal do peitoral manda
+The chest metal decides
+Manda el metal del peto
+胸甲的金属说了算
+Das Metall der Brust entscheidet
+Le métal du plastron décide
+胸の金属で決まる
+चेस्ट पीस की धातु ही सब तय करती है
+
+Mexa e veja o que abre. A conta usa todas as peças no mesmo metal e uma Mochila-tanque de Cobre cheia, com 900 de ar.
+Try it and see what opens. This assumes every piece in the same metal and a full Copper Backtank, with 900 air.
+Prueba y mira qué se abre. La cuenta usa todas las piezas del mismo metal y un tanque trasero de cobre lleno, con 900 de aire.
+动手试试，看看能开放什么。按所有部件同种金属、铜背罐满气（900）计算。
+Probier aus, was sich öffnet. Gerechnet mit allen Teilen im selben Metall und einem vollen kupfernen Rückentank mit 900 Luft.
+Essayez et voyez ce qui s’ouvre. Calcul avec toutes les pièces du même métal et un réservoir dorsal en cuivre plein, soit 900 d’air.
+動かして何が使えるか確かめましょう。全パーツが同じ金属で、銅のバックタンクが満タン（空気900）の場合の計算です。
+बदलकर देखें कि क्या खुलता है। हिसाब में सभी पुर्ज़े एक ही धातु के हैं और तांबे का बैकटैंक 900 हवा से भरा है।
+
+Peitoral
+Chest piece
+Peto
+胸甲
+Brustteil
+Plastron
+胸パーツ
+चेस्ट पीस
+
+Encantamento
+Enchantment
+Encantamiento
+附魔
+Verzauberung
+Enchantement
+エンチャント
+एनचांटमेंट
+
+Capacidade Sobre-humana
+Superhuman Capacity
+Capacidad sobrehumana
+超人容量
+Übermenschliche Kapazität
+Capacité surhumaine
+超人的容量
+सुपरह्यूमन कैपेसिटी
+
+Duração da poção
+Potion length
+Duración de la poción
+药水时长
+Trankdauer
+Durée de la potion
+ポーションの時間
+पोशन की अवधि
+
+Perna direita
+Right leg
+Pierna derecha
+右腿
+Rechtes Bein
+Jambe droite
+右脚
+दायाँ पैर
+
+Perna esquerda
+Left leg
+Pierna izquierda
+左腿
+Linkes Bein
+Jambe gauche
+左脚
+बायाँ पैर
+
+tecla {0}
+key {0}
+tecla {0}
+按键 {0}
+Taste {0}
+touche {0}
+{0}キー
+कुंजी {0}
+
+fechada
+locked
+cerrada
+未开放
+gesperrt
+fermée
+使用不可
+बंद
+
+ampolas abertas
+ampoules open
+ampollas abiertas
+支安瓿可用
+offene Ampullen
+ampoules ouvertes
+使えるアンプル
+खुले ऐम्पूल
+
+tiros em cada Lançador de Ombro
+shots in each Shoulder Launcher
+disparos en cada lanzador de hombro
+发，每座肩部发射器
+Schüsse je Schulterwerfer
+tirs par lanceur d’épaule
+各ランチャーの装弾数
+हर शोल्डर लॉन्चर में शॉट
+
+de efeito por injeção
+of effect per injection
+de efecto por inyección
+每次注射的效果时长
+Wirkung pro Injektion
+d’effet par injection
+注射1回の効果時間
+हर इंजेक्शन का असर
+
+injeções por tanque
+injections per tank
+inyecciones por tanque
+次注射，每罐气
+Injektionen pro Tank
+injections par réservoir
+タンク1つあたりの注射回数
+हर टैंक में इंजेक्शन
+
+No ombro, o cobre só aceita disparar o Canhão de Batatas do Create.
+On the shoulder, copper can only fire Create’s Potato Cannon.
+En el hombro, el cobre solo puede disparar el lanzapatatas de Create.
+使用铜制胸甲时，肩部只能发射机械动力的土豆加农炮。
+Mit Kupfer feuert auf der Schulter nur die Kartoffelkanone aus Create.
+À l’épaule, le cuivre ne peut tirer qu’avec le canon à pomme de terre de Create.
+銅の場合、肩で使えるのはCreateのポテトキャノンだけです。
+तांबे के साथ कंधे से सिर्फ़ Create की आलू तोप चलती है।
+
+Seis ampolas só com netherite e Capacidade Sobre-humana.
+Six ampoules need netherite and Superhuman Capacity.
+Seis ampollas solo con netherita y Capacidad sobrehumana.
+只有下界合金加上“超人容量”才能开放六支安瓿。
+Sechs Ampullen gibt es nur mit Netherit und Übermenschlicher Kapazität.
+Six ampoules : il faut la netherite et Capacité surhumaine.
+6本使えるのは、ネザライトと「超人的容量」がそろったときだけです。
+छह ऐम्पूल के लिए नेदराइट और सुपरह्यूमन कैपेसिटी चाहिए।
+
+Com bronze o lançador já funciona.
+With bronze the launcher works.
+Con bronce el lanzador ya funciona.
+有了青铜胸甲，发射器即可使用。
+Mit Bronze funktioniert der Werfer.
+Avec le bronze, le lanceur fonctionne.
+青銅ならランチャーが使えます。
+कांसे के साथ लॉन्चर चलता है।
+
+As regras
+The rules
+Las reglas
+规则一览
+Die Regeln
+Les règles
+ルール一覧
+सारे नियम
+
+Só poção de beber. Cada ampola guarda 8 doses da mesma poção.
+Drinkable potions only. Each ampoule holds 8 doses of the same potion.
+Solo pociones para beber. Cada ampolla guarda 8 dosis de la misma poción.
+仅限饮用型药水。每支安瓿可装 8 份同种药水。
+Nur trinkbare Tränke. Jede Ampulle fasst 8 Dosen desselben Tranks.
+Potions à boire uniquement. Chaque ampoule contient 8 doses de la même potion.
+飲むポーションのみ。アンプル1本に同じポーションが8回分入ります。
+सिर्फ़ पीने वाले पोशन। हर ऐम्पूल में एक ही पोशन की 8 खुराक आती हैं।
+
+Cada injeção gasta 30 de ar. Em peça de netherite, 20.
+Each injection uses 30 air. From a netherite piece, 20.
+Cada inyección gasta 30 de aire. En una pieza de netherita, 20.
+每次注射消耗 30 点空气，下界合金部件为 20。
+Jede Injektion kostet 30 Luft, bei einem Netheritteil 20.
+Chaque injection consomme 30 d’air, 20 avec une pièce en netherite.
+注射1回で空気を30消費します。ネザライト製なら20です。
+हर इंजेक्शन में 30 हवा लगती है। नेदराइट के पुर्ज़े से 20।
+
+Meio segundo entre uma e outra.
+Half a second between one and the next.
+Medio segundo entre una y otra.
+两次注射间隔半秒。
+Eine halbe Sekunde Pause dazwischen.
+Une demi-seconde entre deux injections.
+次の注射まで0.5秒かかります。
+दो इंजेक्शन के बीच आधा सेकंड।
+
+O frasco vazio volta para o inventário.
+The empty bottle goes back to your inventory.
+El frasco vacío vuelve al inventario.
+空瓶会返回物品栏。
+Die leere Flasche kommt ins Inventar zurück.
+La fiole vide revient dans l’inventaire.
+空き瓶はインベントリに戻ります。
+खाली बोतल इन्वेंटरी में लौट आती है।
+
+As ampolas abrem nesta ordem: peito, cinto, perna direita, perna esquerda.
+Ampoules open in this order: chest, belt, right leg, left leg.
+Las ampollas se abren en este orden: pecho, cinturón, pierna derecha, pierna izquierda.
+安瓿按此顺序开放：胸部、腰带、右腿、左腿。
+Die Ampullen öffnen in dieser Reihenfolge: Brust, Gürtel, rechtes Bein, linkes Bein.
+Les ampoules s’ouvrent dans cet ordre : torse, ceinture, jambe droite, jambe gauche.
+アンプルは胸、ベルト、右脚、左脚の順に使えるようになります。
+ऐम्पूल इस क्रम में खुलते हैं: छाती, बेल्ट, दायाँ पैर, बायाँ पैर।
+
+Só dispara com peitoral de bronze ou netherite.
+It only fires with a bronze or netherite chest piece.
+Solo dispara con peto de bronce o netherita.
+仅在装备青铜或下界合金胸甲时可发射。
+Feuert nur mit einem Brustteil aus Bronze oder Netherit.
+Il ne tire qu’avec un plastron en bronze ou en netherite.
+胸パーツが青銅かネザライトのときだけ発射できます。
+यह सिर्फ़ कांसे या नेदराइट के चेस्ट पीस के साथ दागता है।
+
+Guarda 8 tiros no bronze e 16 na netherite, pelo metal do próprio lançador.
+Holds 8 shots in bronze and 16 in netherite, by the launcher’s own metal.
+Guarda 8 disparos en bronce y 16 en netherita, según el metal del propio lanzador.
+青铜可装 8 发，下界合金 16 发，取决于发射器自身的金属。
+Fasst 8 Schüsse in Bronze und 16 in Netherit. Es zählt das Metall des Werfers.
+Contient 8 tirs en bronze et 16 en netherite, selon le métal du lanceur.
+ランチャー自体の金属により、青銅は8発、ネザライトは16発入ります。
+कांसे में 8 और नेदराइट में 16 शॉट, लॉन्चर की अपनी धातु के हिसाब से।
+
+Atira poção arremessável e prolongada, Pérola do Ender, Carga de Fogo, Carga de Vento, Bola de Neve e Fogos de Artifício.
+Fires splash and lingering potions, Ender Pearls, Fire Charges, Wind Charges, Snowballs and Firework Rockets.
+Dispara pociones arrojadizas y persistentes, perlas de ender, cargas ígneas, cargas de viento, bolas de nieve y cohetes de fuegos artificiales.
+可发射喷溅药水、滞留药水、末影珍珠、火焰弹、风弹、雪球和烟花火箭。
+Verschießt Wurf- und Verweiltränke, Enderperlen, Feuerkugeln, Windkugeln, Schneebälle und Feuerwerksraketen.
+Tire des potions jetables et persistantes, perles de l’Ender, boules de feu, charges de vent, boules de neige et fusées de feu d’artifice.
+スプラッシュポーション、残留ポーション、エンダーパール、ファイヤーチャージ、ウィンドチャージ、雪玉、ロケット花火を発射できます。
+स्प्लैश और लिंगरिंग पोशन, एंडर पर्ल, फ़ायर चार्ज, विंड चार्ज, स्नोबॉल और आतिशबाज़ी के रॉकेट दागता है।
+
+Cada tiro gasta 15 de ar. Em lançador de netherite, 10. Um segundo para recarregar.
+Each shot uses 15 air. From a netherite launcher, 10. One second to reload.
+Cada disparo gasta 15 de aire. En un lanzador de netherita, 10. Un segundo para recargar.
+每次发射消耗 15 点空气，下界合金发射器为 10。装填需一秒。
+Jeder Schuss kostet 15 Luft, mit Netheritwerfer 10. Eine Sekunde zum Nachladen.
+Chaque tir consomme 15 d’air, 10 avec un lanceur en netherite. Une seconde pour recharger.
+1発で空気を15消費します。ネザライト製なら10です。リロードは1秒。
+हर शॉट में 15 हवा लगती है। नेदराइट के लॉन्चर से 10। रीलोड में एक सेकंड।
+
+O canhão do Create cabe no slot do ombro.
+Create’s cannon fits in the shoulder slot.
+El lanzapatatas de Create cabe en la ranura del hombro.
+机械动力的加农炮可放入肩部槽位。
+Die Kanone aus Create passt in den Schulterslot.
+Le canon de Create se place dans l’emplacement d’épaule.
+Createのキャノンを肩スロットに装備できます。
+Create की तोप कंधे के स्लॉट में लग जाती है।
+
+Funciona com qualquer peitoral, ou sem ele.
+Works with any chest piece, or without one.
+Funciona con cualquier peto, o sin él.
+搭配任意胸甲均可，没有胸甲也能用。
+Funktioniert mit jedem Brustteil oder ganz ohne.
+Marche avec n’importe quel plastron, ou sans.
+胸パーツの種類を問わず、なくても使えます。
+किसी भी चेस्ट पीस के साथ चलती है, या उसके बिना भी।
+
+Usa a munição do inventário. Dano, recarga e ar são os do Create.
+Uses ammo from your inventory. Damage, reload and air are Create’s own.
+Usa la munición del inventario. El daño, la recarga y el aire son los de Create.
+使用物品栏中的弹药。伤害、装填和耗气均与机械动力一致。
+Nutzt Munition aus dem Inventar. Schaden, Nachladen und Luftverbrauch wie in Create.
+Utilise les munitions de l’inventaire. Dégâts, rechargement et air sont ceux de Create.
+インベントリの弾薬を使います。ダメージ、リロード、空気消費はCreateと同じです。
+इन्वेंटरी का गोला-बारूद इस्तेमाल करती है। नुकसान, रीलोड और हवा Create वाले ही हैं।
+
+Poção injetada dura 50% a mais. Poção instantânea, como a de cura, não muda.
+Injected potions last 50% longer. Instant ones, like healing, do not change.
+La poción inyectada dura un 50 % más. Las instantáneas, como la de curación, no cambian.
+注射的药水持续时间延长 50%。治疗等瞬间药水不变。
+Injizierte Tränke halten 50 % länger. Sofortige wie Heilung ändern sich nicht.
+Les potions injectées durent 50 % plus longtemps. Les instantanées, comme le soin, ne changent pas.
+注射したポーションの効果が50%長くなります。治癒などの即時効果は変わりません。
+इंजेक्ट किए पोशन 50% ज़्यादा देर चलते हैं। हीलिंग जैसे तुरंत असर वाले पोशन नहीं बदलते।
+
+Gasta um terço a menos de ar.
+Uses a third less air.
+Gasta un tercio menos de aire.
+耗气减少三分之一。
+Verbraucht ein Drittel weniger Luft.
+Consomme un tiers d’air en moins.
+空気の消費が3分の1減ります。
+एक तिहाई कम हवा खर्च करता है।
+
+O item não queima no fogo nem na lava.
+The item does not burn in fire or lava.
+El objeto no se quema en el fuego ni en la lava.
+物品不会被火或熔岩烧毁。
+Der Gegenstand verbrennt weder in Feuer noch in Lava.
+L’objet ne brûle ni dans le feu ni dans la lave.
+アイテムは火や溶岩で燃えません。
+आइटम आग या लावा में नहीं जलता।
+
+Cobre oxidado
+Oxidized copper
+Cobre oxidado
+氧化铜
+Oxidiertes Kupfer
+Cuivre oxydé
+酸化した銅
+ऑक्सीकृत तांबा
+
+É só visual. Vale como cobre.
+It is only a look. It counts as copper.
+Es solo visual. Cuenta como cobre.
+仅外观不同，效果等同于铜。
+Nur Optik. Zählt als Kupfer.
+Purement visuel. Il compte comme du cuivre.
+見た目だけの違いで、性能は銅と同じです。
+यह सिर्फ़ रूप है। इसे तांबा ही माना जाता है।
+
+Só peça de cobre oxida. Balde de água para oxidar, lixa para limpar.
+Only copper pieces oxidize. Water bucket to oxidize, sandpaper to clean.
+Solo se oxidan las piezas de cobre. Cubo de agua para oxidar, lija para limpiar.
+只有铜制部件会氧化。用水桶氧化，用砂纸清洁。
+Nur Kupferteile oxidieren. Wassereimer zum Oxidieren, Schmirgelpapier zum Reinigen.
+Seules les pièces en cuivre s’oxydent. Seau d’eau pour oxyder, papier de verre pour nettoyer.
+酸化するのは銅パーツだけ。水入りバケツで酸化、紙やすりで元に戻ります。
+सिर्फ़ तांबे के पुर्ज़े ऑक्सीकृत होते हैं। ऑक्सीकृत करने के लिए पानी की बाल्टी, साफ़ करने के लिए सैंडपेपर।
+
+Nada injeta e nada dispara.
+Nothing injects and nothing fires.
+Nada inyecta y nada dispara.
+无法注射，也无法发射。
+Nichts injiziert und nichts feuert.
+Plus d’injection ni de tir.
+注射も発射もできません。
+न कुछ इंजेक्ट होता है, न कुछ दगता है।
+
+Os lançadores caem, a lente apaga e sai fumaça.
+The launchers droop, the lens goes dark and smoke comes out.
+Los lanzadores caen, la lente se apaga y sale humo.
+发射器下垂，镜片熄灭并冒出黑烟。
+Die Werfer sinken ab, die Linse erlischt und Rauch steigt auf.
+Les lanceurs s’affaissent, la lentille s’éteint et de la fumée sort.
+ランチャーが垂れ、レンズが消え、煙が出ます。
+लॉन्चर झुक जाते हैं, लेंस बुझ जाता है और धुआँ निकलता है।
+
+No modo criativo o ar não é gasto.
+Creative mode does not use air.
+En modo creativo no se gasta aire.
+创造模式不消耗空气。
+Im Kreativmodus wird keine Luft verbraucht.
+En mode créatif, l’air n’est pas consommé.
+クリエイティブモードでは空気を消費しません。
+क्रिएटिव मोड में हवा खर्च नहीं होती।
+
+Ajustes do servidor
+Server settings
+Ajustes del servidor
+服务器设置
+Servereinstellungen
+Réglages du serveur
+サーバー設定
+सर्वर सेटिंग
+
+Valem por mundo. Estes são os valores de fábrica.
+They apply per world. These are the defaults.
+Se aplican por mundo. Estos son los valores predeterminados.
+按世界生效。以下为默认值。
+Sie gelten pro Welt. Dies sind die Standardwerte.
+Ils s’appliquent par monde. Voici les valeurs par défaut.
+ワールドごとに適用されます。以下は初期値です。
+ये हर वर्ल्ड के लिए अलग होती हैं। नीचे डिफ़ॉल्ट मान हैं।
+
+Ajuste
+Setting
+Ajuste
+设置
+Einstellung
+Réglage
+設定
+सेटिंग
+
+Valor
+Value
+Valor
+数值
+Wert
+Valeur
+値
+मान
+
+O que faz
+What it does
+Qué hace
+说明
+Bedeutung
+Effet
+内容
+यह क्या करती है
+
+Ar por injeção
+Air per injection
+Aire por inyección
+每次注射耗气
+Luft pro Injektion
+Air par injection
+注射1回の空気
+हर इंजेक्शन की हवा
+
+Uma Mochila-tanque de Cobre guarda 900.
+A Copper Backtank holds 900.
+Un tanque trasero de cobre guarda 900.
+铜背罐可存 900。
+Ein kupferner Rückentank fasst 900.
+Un réservoir dorsal en cuivre contient 900.
+銅のバックタンクは900入ります。
+तांबे के बैकटैंक में 900 हवा आती है।
+
+Ar por disparo
+Air per shot
+Aire por disparo
+每次发射耗气
+Luft pro Schuss
+Air par tir
+1発の空気
+हर शॉट की हवा
+
+Zero deixa o tiro de graça.
+Zero makes shots free.
+Cero hace gratis el disparo.
+设为 0 则发射不耗气。
+Null macht Schüsse kostenlos.
+Zéro rend les tirs gratuits.
+0にすると消費なしで撃てます。
+शून्य रखने पर शॉट मुफ़्त हो जाते हैं।
+
+Consumo de ar da netherite
+Netherite air use
+Consumo de aire de la netherita
+下界合金耗气
+Luftverbrauch von Netherit
+Consommation d’air de la netherite
+ネザライトの空気消費
+नेदराइट में हवा की खपत
+
+Do custo normal.
+Of the normal cost.
+Del coste normal.
+占正常消耗的比例。
+Der normalen Kosten.
+Du coût normal.
+通常の消費に対する割合。
+सामान्य खर्च की तुलना में।
+
+Duração das poções na netherite
+Potion length with netherite
+Duración de las pociones con netherita
+下界合金药水时长
+Trankdauer mit Netherit
+Durée des potions avec la netherite
+ネザライトのポーション時間
+नेदराइट के साथ पोशन की अवधि
+
+Do tempo normal.
+Of the normal time.
+Del tiempo normal.
+占正常时长的比例。
+Der normalen Zeit.
+Du temps normal.
+通常の時間に対する割合。
+सामान्य समय की तुलना में।
+
+Doses por ampola
+Doses per ampoule
+Dosis por ampolla
+每支安瓿容量
+Dosen pro Ampulle
+Doses par ampoule
+アンプル1本の回数
+हर ऐम्पूल की खुराक
+
+De 1 a 64.
+From 1 to 64.
+De 1 a 64.
+1 到 64。
+Von 1 bis 64.
+De 1 à 64.
+1～64。
+1 से 64 तक।
+
+Recarga da injeção
+Injection cooldown
+Recarga de la inyección
+注射冷却
+Abklingzeit der Injektion
+Délai entre injections
+注射のクールダウン
+इंजेक्शन का अंतराल
+
+Meio segundo.
+Half a second.
+Medio segundo.
+半秒。
+Eine halbe Sekunde.
+Une demi-seconde.
+0.5秒。
+आधा सेकंड।
+
+Carregador do lançador de bronze
+Bronze launcher magazine
+Cargador del lanzador de bronce
+青铜发射器弹量
+Magazin des Bronzewerfers
+Chargeur du lanceur en bronze
+青銅ランチャーの装弾数
+कांसे के लॉन्चर की मैगज़ीन
+
+A netherite guarda o dobro.
+Netherite holds twice as many.
+La netherita guarda el doble.
+下界合金为两倍。
+Netherit fasst doppelt so viele.
+La netherite en contient le double.
+ネザライトは2倍入ります。
+नेदराइट में इससे दोगुने आते हैं।
+
+Recarga do disparo
+Shot cooldown
+Recarga del disparo
+发射冷却
+Abklingzeit des Schusses
+Délai entre tirs
+発射のクールダウン
+शॉट का अंतराल
+
+Um segundo, por lançador.
+One second, per launcher.
+Un segundo, por lanzador.
+每座发射器一秒。
+Eine Sekunde pro Werfer.
+Une seconde, par lanceur.
+ランチャーごとに1秒。
+एक सेकंड, हर लॉन्चर के लिए।
+
+Velocidade do disparo
+Shot speed
+Velocidad del disparo
+发射速度
+Geschossgeschwindigkeit
+Vitesse du tir
+弾の速度
+शॉट की रफ़्तार
+
+2,0
+2.0
+2,0
+2.0
+2,0
+2,0
+2.0
+2.0
+
+Poção jogada à mão é 0,5 e pérola é 1,5.
+A potion thrown by hand is 0.5 and a pearl is 1.5.
+Una poción lanzada a mano es 0,5 y una perla, 1,5.
+徒手投掷药水为 0.5，珍珠为 1.5。
+Ein von Hand geworfener Trank hat 0,5, eine Perle 1,5.
+Une potion lancée à la main est à 0,5 et une perle à 1,5.
+手で投げるポーションは0.5、パールは1.5です。
+हाथ से फेंका पोशन 0.5 और पर्ल 1.5 होता है।
+
+Força da explosão da Carga de Fogo
+Fire Charge explosion power
+Fuerza de la explosión de la carga ígnea
+火焰弹爆炸威力
+Explosionsstärke der Feuerkugel
+Puissance d’explosion de la boule de feu
+ファイヤーチャージの爆発力
+फ़ायर चार्ज के धमाके की ताकत
+
+Igual à do ghast. Zero só põe fogo.
+Same as a ghast. Zero only sets fire.
+Igual que la del ghast. Cero solo prende fuego.
+与恶魂相同。设为 0 则仅点火。
+Wie beim Ghast. Null legt nur Feuer.
+Comme le ghast. Zéro met seulement le feu.
+ガストと同じ。0なら着火のみ。
+घास्ट के बराबर। शून्य पर सिर्फ़ आग लगती है।
+
+Reserva de ar da cabine
+Cabin air reserve
+Reserva de aire de la cabina
+工程舱储气量
+Luftreserve der Kabine
+Réserve d’air de la cabine
+キャビンの空気貯蔵量
+केबिन का हवा भंडार
+
+1.800
+1,800
+1.800
+1,800
+1.800
+1 800
+1,800
+1,800
+
+Guardada com a cabine vazia.
+Stored while the cabin is empty.
+Se guarda con la cabina vacía.
+工程舱无人时储存。
+Wird bei leerer Kabine gespeichert.
+Stockée quand la cabine est vide.
+無人のときに貯まります。
+केबिन खाली रहने पर जमा होती है।
+
+RPM por unidade de ar
+RPM per unit of air
+RPM por unidad de aire
+每点空气所需转速
+U/min pro Lufteinheit
+Tr/min par unité d’air
+空気1あたりのRPM
+हवा की हर इकाई के लिए RPM
+
+Menor enche mais rápido.
+Lower fills faster.
+Menor llena más rápido.
+数值越小充气越快。
+Kleiner füllt schneller.
+Plus bas remplit plus vite.
+小さいほど速く満ちます。
+कम मान पर जल्दी भरता है।
+
+Impacto de estresse da cabine
+Cabin stress impact
+Impacto de estrés de la cabina
+工程舱应力影响
+Belastung durch die Kabine
+Impact de stress de la cabine
+キャビンの応力負荷
+केबिन का स्ट्रेस इम्पैक्ट
+
+4 SU por RPM
+4 SU per RPM
+4 SU por RPM
+每 RPM 4 SU
+4 SU pro U/min
+4 SU par tr/min
+1RPMあたり4SU
+4 SU प्रति RPM
+
+A 64 RPM são 256 SU.
+At 64 RPM that is 256 SU.
+A 64 RPM son 256 SU.
+64 RPM 时为 256 SU。
+Bei 64 U/min sind das 256 SU.
+À 64 tr/min, cela fait 256 SU.
+64RPMで256SUです。
+64 RPM पर यह 256 SU होता है।
+
+Do zero ao primeiro tiro
+From zero to the first shot
+De cero al primer disparo
+从零到第一次开火
+Von null bis zum ersten Schuss
+De zéro au premier tir
+ゼロから最初の一発まで
+शुरुआत से पहले शॉट तक
+
+Fabrique
+Craft
+Fabrica
+制作
+Bauen
+Fabriquez
+作る
+बनाएँ
+
+Peitoral de cobre e cabine no Fabricador Mecânico. As outras peças vêm depois.
+Copper chest piece and cabin in Mechanical Crafters. The other pieces come later.
+Peto de cobre y cabina en el ensamblador mecánico. Las otras piezas vienen después.
+用动力合成器制作铜制胸甲和工程舱，其他部件可以之后再做。
+Kupfernes Brustteil und Kabine in der mechanischen Handwerkseinheit. Die anderen Teile kommen später.
+Plastron en cuivre et cabine dans l’établi mécanique. Les autres pièces viendront ensuite.
+メカニカルクラフターで銅の胸パーツとキャビンを作ります。ほかのパーツは後からで大丈夫です。
+मैकेनिकल क्राफ़्टर में तांबे का चेस्ट पीस और केबिन बनाएँ। बाकी पुर्ज़े बाद में।
+
+Vista
+Wear
+Póntelo
+穿戴
+Anlegen
+Équipez
+装備する
+पहनें
+
+Botão direito com a peça na mão, pelo inventário do Curios ou dentro da cabine.
+Right-click with the piece in hand, through the Curios inventory or inside the cabin.
+Clic derecho con la pieza en la mano, desde el inventario de Curios o dentro de la cabina.
+手持部件右键，或通过 Curios 饰品栏，或在工程舱内装备。
+Rechtsklick mit dem Teil in der Hand, über das Curios-Inventar oder in der Kabine.
+Clic droit avec la pièce en main, via l’inventaire Curios ou dans la cabine.
+手に持って右クリック、Curiosのインベントリ、またはキャビン内で装備します。
+पुर्ज़ा हाथ में लेकर राइट-क्लिक करें, या Curios इन्वेंटरी से, या केबिन के अंदर पहनें।
+
+Ponha ar
+Add air
+Pon aire
+充气
+Luft auffüllen
+Mettez de l’air
+空気を入れる
+हवा भरें
+
+Vista uma mochila-tanque do Create, no peito ou no slot das costas. Ligue um eixo atrás da cabine para encher.
+Wear one of Create’s backtanks, in the chest armour or the back slot. Connect a shaft behind the cabin to fill it.
+Ponte un tanque trasero de Create, en el pecho o en la ranura de la espalda. Conecta un eje detrás de la cabina para llenarlo.
+装备机械动力的背罐，放在胸甲栏或背部槽位。在工程舱背后接上传动杆即可充气。
+Trage einen Rückentank aus Create, als Brustrüstung oder im Rückenslot. Schließ hinten an der Kabine eine Welle an, um ihn zu füllen.
+Portez un réservoir dorsal de Create, en plastron ou dans l’emplacement du dos. Branchez un rotor derrière la cabine pour le remplir.
+Createのバックタンクを胴防具か背中スロットに装備します。キャビンの背面にシャフトをつなぐと充填できます。
+Create का कोई बैकटैंक छाती के आर्मर या पीठ के स्लॉट में पहनें। उसे भरने के लिए केबिन के पीछे शाफ़्ट जोड़ें।
+
+Carregue
+Load
+Carga
+装填
+Laden
+Chargez
+装填する
+लोड करें
+
+Na cabine, coloque poções nas ampolas e munição nos lançadores.
+In the cabin, put potions in the ampoules and ammo in the launchers.
+En la cabina, pon pociones en las ampollas y munición en los lanzadores.
+在工程舱内，将药水放入安瓿，将弹药装入发射器。
+Leg in der Kabine Tränke in die Ampullen und Munition in die Werfer.
+Dans la cabine, mettez des potions dans les ampoules et des munitions dans les lanceurs.
+キャビンでアンプルにポーション、ランチャーに弾薬を入れます。
+केबिन में ऐम्पूल में पोशन और लॉन्चर में गोला-बारूद डालें।
+
+Use
+Use
+Úsalo
+使用
+Einsetzen
+Utilisez
+使う
+इस्तेमाल करें
+
+Uma tecla por ampola, uma por ombro. O painel à direita da tela mostra doses, tiros e pressão.
+One key per ampoule, one per shoulder. The panel on the right of the screen shows doses, shots and pressure.
+Una tecla por ampolla, una por hombro. El panel a la derecha de la pantalla muestra dosis, disparos y presión.
+每支安瓿一个按键，每侧肩部一个按键。屏幕右侧面板显示剂量、弹量和气压。
+Eine Taste pro Ampulle, eine pro Schulter. Die Anzeige rechts zeigt Dosen, Schüsse und Druck.
+Une touche par ampoule, une par épaule. Le panneau à droite de l’écran montre doses, tirs et pression.
+アンプルごと、肩ごとに1キー。画面右のパネルに残り回数、弾数、圧力が出ます。
+हर ऐम्पूल की एक कुंजी, हर कंधे की एक। स्क्रीन के दाईं ओर का पैनल खुराक, शॉट और दबाव दिखाता है।
+
+Jogador entra na cabine, a porta fecha, sai vapor e ele sai
+A player enters the cabin, the door shuts, steam comes out and the player leaves
+Un jugador entra en la cabina, la puerta se cierra, sale vapor y el jugador sale
+玩家进入工程舱，舱门关闭，喷出蒸汽，随后离开
+Ein Spieler betritt die Kabine, die Tür schließt, Dampf tritt aus und er kommt wieder heraus
+Un joueur entre dans la cabine, la porte se ferme, de la vapeur sort et il ressort
+プレイヤーがキャビンに入り、扉が閉まり、蒸気が出て、外に出る
+खिलाड़ी केबिन में जाता है, दरवाज़ा बंद होता है, भाप निकलती है और वह बाहर आता है
+
+A cabine
+The cabin
+La cabina
+工程舱
+Die Kabine
+La cabine
+キャビン
+केबिन के बारे में
+
+Dois blocos de altura e um de largura. Clique com o botão direito: a porta abre, você entra, ela fecha e a tela aparece. Fechou a tela, você sai.
+Two blocks tall and one wide. Right-click: the door opens, you step in, it shuts and the screen appears. Close the screen and you step out.
+Dos bloques de alto y uno de ancho. Clic derecho: la puerta se abre, entras, se cierra y aparece la pantalla. Cierras la pantalla y sales.
+两格高，一格宽。右键点击：舱门打开，你走进去，门关上并弹出界面。关闭界面即离开。
+Zwei Blöcke hoch und einer breit. Rechtsklick: Die Tür öffnet, du steigst ein, sie schließt und das Menü erscheint. Menü zu, und du steigst aus.
+Deux blocs de haut et un de large. Clic droit : la porte s’ouvre, vous entrez, elle se ferme et l’écran apparaît. Fermez l’écran et vous sortez.
+高さ2ブロック、幅1ブロック。右クリックで扉が開き、中に入ると閉まって画面が出ます。画面を閉じると外に出ます。
+दो ब्लॉक ऊँचा और एक चौड़ा। राइट-क्लिक करें: दरवाज़ा खुलता है, आप अंदर जाते हैं, वह बंद होता है और स्क्रीन आती है। स्क्रीन बंद करते ही आप बाहर आ जाते हैं।
+
+O eixo do Create entra por trás. A rotação comprime ar: a cabine guarda até 1.800 e enche o tanque de quem está dentro.
+Create’s shaft goes in at the back. Rotation compresses air: the cabin stores up to 1,800 and fills the tank of whoever is inside.
+El eje de Create entra por detrás. La rotación comprime aire: la cabina guarda hasta 1.800 y llena el tanque de quien está dentro.
+传动杆从背面接入。旋转压缩空气：工程舱最多储存 1,800，并为舱内玩家的背罐充气。
+Die Welle kommt von hinten. Die Drehung verdichtet Luft: Die Kabine speichert bis zu 1.800 und füllt den Tank der Person im Inneren.
+Le rotor de Create entre par l’arrière. La rotation comprime l’air : la cabine en stocke jusqu’à 1 800 et remplit le réservoir de la personne à l’intérieur.
+Createのシャフトは背面につなぎます。回転で空気を圧縮し、最大1,800まで貯め、中にいる人のタンクを満たします。
+Create का शाफ़्ट पीछे से जुड़ता है। घूमने से हवा दबती है: केबिन 1,800 तक जमा करता है और अंदर खड़े खिलाड़ी का टैंक भरता है।
+
+Quanto mais giro, mais rápido: a 64 RPM um tanque de 900 leva perto de 30 segundos. Com reserva cheia, enche em 1 a 2 segundos.
+The faster it spins, the faster it fills: at 64 RPM a 900 tank takes about 30 seconds. With a full reserve, 1 to 2 seconds.
+Cuanto más gira, más rápido: a 64 RPM un tanque de 900 tarda unos 30 segundos. Con la reserva llena, de 1 a 2 segundos.
+转速越高充气越快：64 RPM 时充满 900 约需 30 秒。储气已满时只需 1 到 2 秒。
+Je schneller die Drehung, desto schneller: Bei 64 U/min dauert ein Tank mit 900 rund 30 Sekunden, mit voller Reserve 1 bis 2 Sekunden.
+Plus ça tourne, plus c’est rapide : à 64 tr/min, un réservoir de 900 prend environ 30 secondes. Avec la réserve pleine, 1 à 2 secondes.
+回転が速いほど早く満ちます。64RPMなら900のタンクで約30秒、貯蔵が満タンなら1～2秒です。
+जितना तेज़ घुमाव, उतनी जल्दी भराई: 64 RPM पर 900 का टैंक करीब 30 सेकंड लेता है। भंडार भरा हो तो 1 से 2 सेकंड।
+
+Funis colocam poções e munição na cabine. Ela completa o que já está carregado em você, mas não escolhe poção nova.
+Hoppers put potions and ammo in the cabin. It tops up what you already carry, but does not choose new potions.
+Las tolvas meten pociones y munición en la cabina. Completa lo que ya llevas cargado, pero no elige pociones nuevas.
+漏斗可向工程舱输入药水和弹药。它会补满你已装填的种类，但不会自行选择新药水。
+Trichter legen Tränke und Munition in die Kabine. Sie füllt auf, was du schon geladen hast, wählt aber keine neuen Tränke.
+Les entonnoirs mettent potions et munitions dans la cabine. Elle complète ce que vous portez déjà, sans choisir de nouvelle potion.
+ホッパーでポーションと弾薬を入れられます。すでに装填した分を補充しますが、新しい種類は選びません。
+हॉपर केबिन में पोशन और गोला-बारूद डालते हैं। जो आप पहले से लिए हैं उसे केबिन पूरा भरता है, पर नया पोशन नहीं चुनता।
+
+Luz verde: livre. Luz vermelha: ocupada. Entra um jogador por vez.
+Green light: free. Red light: in use. One player at a time.
+Luz verde: libre. Luz roja: ocupada. Entra un jugador a la vez.
+绿灯：空闲。红灯：使用中。一次仅限一名玩家。
+Grünes Licht: frei. Rotes Licht: besetzt. Immer nur eine Person.
+Voyant vert : libre. Voyant rouge : occupée. Un joueur à la fois.
+緑ランプは空き、赤ランプは使用中。入れるのは1人ずつです。
+हरी बत्ती: खाली। लाल बत्ती: भरा हुआ। एक बार में एक खिलाड़ी।
+
+A tela
+The screen
+La pantalla
+操作界面
+Das Menü
+L’écran
+画面
+स्क्रीन
+
+Peças nas bordas, ampolas e munição ao lado, traje girando no centro, inventário do jogo embaixo.
+Pieces on the edges, ampoules and ammo beside them, the suit turning in the middle, the game inventory below.
+Piezas en los bordes, ampollas y munición al lado, el traje girando en el centro, el inventario del juego abajo.
+部件在边缘，安瓿与弹药在旁，中央是旋转的外骨骼，下方是游戏物品栏。
+Teile am Rand, Ampullen und Munition daneben, der Anzug dreht sich in der Mitte, unten das Inventar.
+Les pièces sur les bords, ampoules et munitions à côté, l’armure qui tourne au centre, l’inventaire du jeu en bas.
+端にパーツ、その横にアンプルと弾薬、中央に回転するスーツ、下にインベントリ。
+पुर्ज़े किनारों पर, उनके पास ऐम्पूल और गोला-बारूद, बीच में घूमता सूट और नीचे गेम की इन्वेंटरी।
+
+Shift e clique coloca cada coisa no lugar certo. Clique em uma tecla para trocar o atalho; se ela já for usada, a tela avisa.
+Shift-click puts everything in the right place. Click a key to change the shortcut; if it is already in use, the screen warns you.
+Mayús y clic pone cada cosa en su sitio. Haz clic en una tecla para cambiar el atajo; si ya está en uso, la pantalla avisa.
+Shift+点击会将物品放到正确位置。点击按键图标可更改快捷键，若有冲突会提示。
+Umschalt-Klick legt alles an den richtigen Platz. Klick auf eine Taste, um sie zu ändern; ist sie schon belegt, warnt das Menü.
+Maj + clic range chaque chose au bon endroit. Cliquez sur une touche pour la changer ; si elle est déjà prise, l’écran prévient.
+Shift+クリックで正しい場所に入ります。キー表示をクリックすると割り当てを変更でき、重複していれば警告が出ます。
+Shift और क्लिक से हर चीज़ सही जगह जाती है। शॉर्टकट बदलने के लिए कुंजी पर क्लिक करें; वह पहले से इस्तेमाल में हो तो स्क्रीन बता देती है।
+
+Válvula fechada é ampola que o peitoral não alcança. Ela não recebe poção. Se já havia uma dentro, aparece escura e sai com um clique.
+A closed valve is an ampoule your chest piece does not reach. It takes no potion. If one was already inside, it looks dark and comes out with a click.
+Una válvula cerrada es una ampolla que el peto no alcanza. No recibe pociones. Si ya había una dentro, se ve oscura y sale con un clic.
+关闭的阀门表示胸甲无法供应的安瓿，不能放入药水。若其中已有药水，会显示为暗色，点击即可取出。
+Ein geschlossenes Ventil ist eine Ampulle, die dein Brustteil nicht erreicht. Sie nimmt keinen Trank an. War schon einer drin, erscheint er dunkel und lässt sich anklicken und entnehmen.
+Une vanne fermée est une ampoule que le plastron n’atteint pas. Elle n’accepte pas de potion. S’il y en avait déjà une, elle apparaît sombre et sort d’un clic.
+閉じたバルブは、胸パーツが届かないアンプルです。ポーションは入りません。すでに入っていた場合は暗く表示され、クリックで取り出せます。
+बंद वाल्व का मतलब है कि चेस्ट पीस उस ऐम्पूल तक नहीं पहुँचता। उसमें पोशन नहीं जाता। पहले से पोशन हो तो वह गहरा दिखता है और एक क्लिक से निकल आता है।
+
+Tela da cabine com o traje de netherite
+Cabin screen with the netherite suit
+Pantalla de la cabina con el traje de netherita
+工程舱界面与下界合金外骨骼
+Kabinenmenü mit dem Netheritanzug
+Écran de la cabine avec l’armure en netherite
+ネザライトスーツを表示したキャビン画面
+नेदराइट सूट के साथ केबिन की स्क्रीन
+
+De fábrica. Dá para trocar na cabine ou nas opções do jogo.
+Defaults. You can change them in the cabin or in the game options.
+Predeterminadas. Puedes cambiarlas en la cabina o en las opciones del juego.
+默认按键。可在工程舱或游戏选项中更改。
+Standardbelegung. Änderbar in der Kabine oder in den Spieloptionen.
+Par défaut. Modifiables dans la cabine ou dans les options du jeu.
+初期設定です。キャビンかゲームの設定で変更できます。
+ये डिफ़ॉल्ट हैं। इन्हें केबिन में या गेम के विकल्पों में बदल सकते हैं।
+
+Ampola {0}
+Ampoule {0}
+Ampolla {0}
+安瓿 {0}
+Ampulle {0}
+Ampoule {0}
+アンプル{0}
+ऐम्पूल {0}
+
+Atirar
+Fire
+Disparar
+发射
+Feuern
+Tirer
+発射
+दागें
+
+Ombro direito
+Right shoulder
+Hombro derecho
+右肩
+Rechte Schulter
+Épaule droite
+右肩
+दायाँ कंधा
+
+Ombro esquerdo
+Left shoulder
+Hombro izquierdo
+左肩
+Linke Schulter
+Épaule gauche
+左肩
+बायाँ कंधा
+
+Para instalar
+To install
+Para instalar
+安装要求
+Installation
+Pour installer
+導入に必要なもの
+इंस्टॉल करने के लिए
+
+No cliente e no servidor.
+On both client and server.
+En el cliente y en el servidor.
+客户端和服务端均需安装。
+Auf Client und Server.
+Sur le client et le serveur.
+クライアントとサーバーの両方に必要です。
+क्लाइंट और सर्वर, दोनों पर।
+
+Na 1.20.1 não existe Carga de Vento, então o lançador não atira ela.
+Wind Charges do not exist in 1.20.1, so the launcher does not fire them there.
+En la 1.20.1 no existe la carga de viento, así que el lanzador no la dispara.
+1.20.1 没有风弹，因此发射器无法发射它。
+In 1.20.1 gibt es keine Windkugeln, also verschießt der Werfer dort keine.
+La charge de vent n’existe pas en 1.20.1, le lanceur n’en tire donc pas.
+1.20.1にはウィンドチャージがないため、発射できません。
+1.20.1 में विंड चार्ज नहीं होता, इसलिए वहाँ लॉन्चर उसे नहीं दागता।
+
+O mod está em inglês, português e espanhol.
+The mod itself is in English, Portuguese and Spanish.
+El mod está en inglés, portugués y español.
+模组本身目前支持英语、葡萄牙语和西班牙语。
+Die Mod selbst gibt es auf Englisch, Portugiesisch und Spanisch.
+Le mod lui-même est en anglais, portugais et espagnol.
+MOD本体の対応言語は英語、ポルトガル語、スペイン語です。
+मॉड खुद अंग्रेज़ी, पुर्तगाली और स्पेनिश में है।
+
+O núcleo, no slot do peito. Duas ampolas, manômetro e pistão em cada braço. O metal dele manda no traje.
+The core, in the chest slot. Two ampoules, a pressure gauge and a piston on each arm. Its metal rules the suit.
+El núcleo, en la ranura del pecho. Dos ampollas, manómetro y un pistón en cada brazo. Su metal manda en el traje.
+核心部件，胸部槽位。两支安瓿、压力表和双臂活塞。它的金属决定整套性能。
+Der Kern im Brustslot. Zwei Ampullen, Manometer und ein Kolben an jedem Arm. Sein Metall bestimmt den Anzug.
+Le noyau, dans l’emplacement du torse. Deux ampoules, un manomètre et un piston à chaque bras. Son métal commande l’armure.
+胸スロットに入れるコア。アンプル2本、圧力計、両腕のピストン。この金属がスーツの性能を決めます。
+सूट का मुख्य हिस्सा, छाती के स्लॉट में। दो ऐम्पूल, एक प्रेशर गेज और हर बाँह पर एक पिस्टन। इसकी धातु पूरे सूट के नियम तय करती है।
+
+Slot da cintura. Mais duas ampolas, uma de cada lado da engrenagem.
+Waist slot. Two more ampoules, one on each side of the cog.
+Ranura de la cintura. Dos ampollas más, una a cada lado del engranaje.
+腰部槽位。齿轮两侧各增加一支安瓿。
+Taillenslot. Zwei weitere Ampullen, eine auf jeder Seite des Zahnrads.
+Emplacement de la taille. Deux ampoules de plus, une de chaque côté de l’engrenage.
+腰スロット。歯車の左右にアンプルが1本ずつ増えます。
+कमर का स्लॉट। दो और ऐम्पूल, गियर के दोनों ओर एक-एक।
+
+Pernas Hidráulicas
+Hydraulic Legs
+Piernas hidráulicas
+液压腿甲
+Hydraulikbeine
+Jambes hydrauliques
+油圧レッグ
+हाइड्रोलिक लेग
+
+Dois slots nas pernas. Uma ampola em cada e um pistão na panturrilha.
+Two leg slots. One ampoule on each and a piston on the calf.
+Dos ranuras en las piernas. Una ampolla en cada una y un pistón en la pantorrilla.
+两个腿部槽位。每条腿一支安瓿，小腿处有活塞。
+Zwei Beinslots. Je eine Ampulle und ein Kolben an der Wade.
+Deux emplacements aux jambes. Une ampoule chacune et un piston au mollet.
+脚スロット2つ。それぞれにアンプル1本と、ふくらはぎのピストン。
+पैरों के दो स्लॉट। हर एक पर एक ऐम्पूल और पिंडली पर एक पिस्टन।
+
+Lançadores de Ombro
+Shoulder Launchers
+Lanzadores de hombro
+肩部发射器
+Schulterwerfer
+Lanceurs d’épaule
+ショルダーランチャー
+शोल्डर लॉन्चर
+
+Um em cada ombro. Cano, tambor, culatra e cápsula se mexem de verdade.
+One on each shoulder. Barrel, drum, breech and shell really move.
+Uno en cada hombro. Cañón, tambor, recámara y cápsula se mueven de verdad.
+双肩各一座。炮管、弹鼓、炮闩和弹药都会真实运动。
+Einer auf jeder Schulter. Rohr, Trommel, Verschluss und Patrone bewegen sich wirklich.
+Un sur chaque épaule. Canon, barillet, culasse et cartouche bougent vraiment.
+両肩に1基ずつ。砲身、ドラム、閉鎖機、弾が実際に動きます。
+हर कंधे पर एक। नली, ड्रम, ब्रीच और गोला सच में हिलते हैं।
+
+Slot da cabeça. Mostra onde o tiro vai cair.
+Head slot. Shows where the shot will land.
+Ranura de la cabeza. Muestra dónde caerá el disparo.
+头部槽位。显示射击落点。
+Kopfslot. Zeigt, wo der Schuss landet.
+Emplacement de la tête. Montre où le tir va tomber.
+頭スロット。着弾点を表示します。
+सिर का स्लॉट। दिखाता है कि शॉट कहाँ गिरेगा।
+
+Completo
+Full
+Completo
+全套
+Komplett
+Complet
+全体
+पूरा
+
+Cinto
+Belt
+Cinturón
+腰带
+Gürtel
+Ceinture
+ベルト
+बेल्ट
+
+Pernas
+Legs
+Piernas
+腿部
+Beine
+Jambes
+脚
+पैर
+
+Lançadores
+Launchers
+Lanzadores
+发射器
+Werfer
+Lanceurs
+ランチャー
+लॉन्चर
+
+Visor
+Visor
+Visor
+瞄准镜
+Visier
+Visière
+バイザー
+वाइज़र
+
+1 ampola, ou 2 com o encantamento. Lançador não dispara. Aqui ele fica em bronze, porque não existe em cobre.
+1 ampoule, or 2 with the enchantment. Launchers do not fire. They stay bronze here, because they do not exist in copper.
+1 ampolla, o 2 con el encantamiento. El lanzador no dispara. Aquí se queda en bronce, porque no existe en cobre.
+1 支安瓿，附魔后 2 支。发射器无法开火。此处仍显示为青铜，因为没有铜制版本。
+1 Ampulle, mit Verzauberung 2. Werfer feuern nicht. Sie bleiben hier bronzen, weil es sie nicht in Kupfer gibt.
+1 ampoule, ou 2 avec l’enchantement. Le lanceur ne tire pas. Il reste ici en bronze, car il n’existe pas en cuivre.
+アンプル1本、エンチャントで2本。ランチャーは発射できません。銅製がないため、ここでは青銅のまま表示しています。
+1 ऐम्पूल, या एनचांटमेंट के साथ 2। लॉन्चर नहीं दागते। वे यहाँ कांसे के ही दिखते हैं, क्योंकि तांबे में नहीं बनते।
+
+Só muda o visual. Vale o mesmo que o cobre.
+Only the look changes. It works the same as copper.
+Solo cambia el aspecto. Vale lo mismo que el cobre.
+仅外观改变，效果与铜相同。
+Nur die Optik ändert sich. Es gilt dasselbe wie für Kupfer.
+Seul l’aspect change. Il vaut autant que le cuivre.
+見た目が変わるだけで、性能は銅と同じです。
+सिर्फ़ रूप बदलता है। काम तांबे जैसा ही है।
+
+3 ampolas, ou 4 com o encantamento. Lançador com 8 tiros.
+3 ampoules, or 4 with the enchantment. Launcher with 8 shots.
+3 ampollas, o 4 con el encantamiento. Lanzador con 8 disparos.
+3 支安瓿，附魔后 4 支。发射器 8 发。
+3 Ampullen, mit Verzauberung 4. Werfer mit 8 Schüssen.
+3 ampoules, ou 4 avec l’enchantement. Lanceur à 8 tirs.
+アンプル3本、エンチャントで4本。ランチャーは8発。
+3 ऐम्पूल, या एनचांटमेंट के साथ 4। लॉन्चर में 8 शॉट।
+
+4 ampolas, ou 6 com o encantamento. Lançador com 16 tiros. Poção dura 50% a mais.
+4 ampoules, or 6 with the enchantment. Launcher with 16 shots. Potions last 50% longer.
+4 ampollas, o 6 con el encantamiento. Lanzador con 16 disparos. La poción dura un 50 % más.
+4 支安瓿，附魔后 6 支。发射器 16 发。药水时长增加 50%。
+4 Ampullen, mit Verzauberung 6. Werfer mit 16 Schüssen. Tränke halten 50 % länger.
+4 ampoules, ou 6 avec l’enchantement. Lanceur à 16 tirs. Les potions durent 50 % plus longtemps.
+アンプル4本、エンチャントで6本。ランチャーは16発。ポーションの効果が50%長くなります。
+4 ऐम्पूल, या एनचांटमेंट के साथ 6। लॉन्चर में 16 शॉट। पोशन 50% ज़्यादा देर चलते हैं।
+
+Falta ar no tanque nas costas
+The backtank is out of air
+Falta aire en el tanque trasero
+背罐没有空气
+Der Rückentank ist leer
+Le réservoir dorsal manque d’air
+バックタンクの空気が切れています
+बैकटैंक की हवा खत्म
+
+O traje engasga e nada acontece. Desligue o botão de ar para voltar.
+The suit chokes and nothing happens. Turn off the air button to go back.
+El traje se ahoga y no pasa nada. Desactiva el botón de aire para volver.
+外骨骼失灵，什么也不会发生。关闭“无气压”按钮即可恢复。
+Der Anzug stottert und nichts passiert. Schalte den Luftknopf aus, um weiterzumachen.
+L’armure s’étouffe et rien ne se passe. Désactivez le bouton d’air pour revenir.
+スーツが息切れして動きません。空気切れボタンをもう一度押すと戻ります。
+सूट अटकता है और कुछ नहीं होता। वापस आने के लिए हवा वाला बटन बंद करें।
+
+Ampola fechada
+Ampoule locked
+Ampolla cerrada
+安瓿未开放
+Ampulle gesperrt
+Ampoule fermée
+アンプルは使用不可
+ऐम्पूल बंद है
+
+Com este peitoral abrem no máximo {0}. A ampola {1} precisa de bronze.
+This chest piece opens {0} at most. Ampoule {1} needs bronze.
+Con este peto se abren como máximo {0}. La ampolla {1} necesita bronce.
+此胸甲最多开放 {0} 支。安瓿 {1} 需要青铜。
+Dieses Brustteil öffnet höchstens {0}. Ampulle {1} braucht Bronze.
+Ce plastron en ouvre {0} au maximum. L’ampoule {1} demande du bronze.
+この胸パーツで使えるのは最大{0}本。アンプル{1}には青銅が必要です。
+यह चेस्ट पीस ज़्यादा से ज़्यादा {0} खोलता है। ऐम्पूल {1} के लिए कांसा चाहिए।
+
+Com este peitoral abrem no máximo {0}. A ampola {1} precisa de netherite.
+This chest piece opens {0} at most. Ampoule {1} needs netherite.
+Con este peto se abren como máximo {0}. La ampolla {1} necesita netherita.
+此胸甲最多开放 {0} 支。安瓿 {1} 需要下界合金。
+Dieses Brustteil öffnet höchstens {0}. Ampulle {1} braucht Netherit.
+Ce plastron en ouvre {0} au maximum. L’ampoule {1} demande de la netherite.
+この胸パーツで使えるのは最大{0}本。アンプル{1}にはネザライトが必要です。
+यह चेस्ट पीस ज़्यादा से ज़्यादा {0} खोलता है। ऐम्पूल {1} के लिए नेदराइट चाहिए।
+
+Injeção {0}
+Injection {0}
+Inyección {0}
+注射 {0}
+Injektion {0}
+Injection {0}
+注射{0}
+इंजेक्शन {0}
+
+Tecla {0}. O êmbolo desce, sai vapor e a poção faz efeito na hora.
+Key {0}. The plunger goes down, steam comes out and the potion works at once.
+Tecla {0}. El émbolo baja, sale vapor y la poción hace efecto al instante.
+按键 {0}。推杆下压，蒸汽喷出，药水立即生效。
+Taste {0}. Der Stempel senkt sich, Dampf tritt aus und der Trank wirkt sofort.
+Touche {0}. Le poussoir descend, la vapeur sort et la potion agit aussitôt.
+{0}キー。プランジャーが下がり、蒸気が出て、すぐに効果が現れます。
+कुंजी {0}। प्लंजर नीचे जाता है, भाप निकलती है और पोशन तुरंत असर करता है।
+
+Não dispara
+It does not fire
+No dispara
+无法发射
+Feuert nicht
+Pas de tir
+発射できません
+यह नहीं दागता
+
+O lançador precisa de um núcleo de bronze ou netherite.
+The launcher needs a bronze or netherite core.
+El lanzador necesita un núcleo de bronce o netherita.
+发射器需要青铜或下界合金核心。
+Der Werfer braucht einen Kern aus Bronze oder Netherit.
+Le lanceur a besoin d’un noyau en bronze ou en netherite.
+ランチャーには青銅かネザライトのコアが必要です。
+लॉन्चर को कांसे या नेदराइट का चेस्ट पीस चाहिए।
+
+Tiro do ombro direito
+Right shoulder shot
+Disparo del hombro derecho
+右肩发射
+Schuss von der rechten Schulter
+Tir de l’épaule droite
+右肩から発射
+दाएँ कंधे का शॉट
+
+Tiro do ombro esquerdo
+Left shoulder shot
+Disparo del hombro izquierdo
+左肩发射
+Schuss von der linken Schulter
+Tir de l’épaule gauche
+左肩から発射
+बाएँ कंधे का शॉट
+
+Tecla {0}. O cano recua, a culatra abre, entra outra cápsula e o tambor gira.
+Key {0}. The barrel recoils, the breech opens, another shell goes in and the drum turns.
+Tecla {0}. El cañón retrocede, se abre la recámara, entra otra cápsula y gira el tambor.
+按键 {0}。炮管后坐，炮闩打开，新弹入膛，弹鼓转动。
+Taste {0}. Das Rohr springt zurück, der Verschluss öffnet, eine neue Patrone gleitet hinein und die Trommel dreht sich.
+Touche {0}. Le canon recule, la culasse s’ouvre, une autre cartouche entre et le barillet tourne.
+{0}キー。砲身が後退し、閉鎖機が開き、次の弾が入ってドラムが回ります。
+कुंजी {0}। नली पीछे हटती है, ब्रीच खुलता है, नया गोला अंदर जाता है और ड्रम घूमता है।
+
+Pressão de volta
+Pressure is back
+Vuelve la presión
+气压恢复
+Druck ist wieder da
+La pression revient
+圧力が回復
+दबाव लौट आया
+
+Os lançadores levantam e a lente acende.
+The launchers rise and the lens lights up.
+Los lanzadores se levantan y la lente se enciende.
+发射器抬起，镜片亮起。
+Die Werfer heben sich und die Linse leuchtet auf.
+Les lanceurs se relèvent et la lentille s’allume.
+ランチャーが持ち上がり、レンズが点灯します。
+लॉन्चर उठते हैं और लेंस जल उठता है।
