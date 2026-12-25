@@ -59,6 +59,18 @@ $('#tk').innerHTML=[...AM.map((a,i)=>[a[1],`${F('アンプル{0}',i+1)}<br><span
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const io=new IntersectionObserver(l=>l.forEach(({target:v,isIntersecting:on})=>{if(!on)v.pause();else if(!still&&!v.dataset.stop)v.play().catch(()=>{})}),{rootMargin:'60px'});
 $$('video').forEach(v=>{io.observe(v);v.onclick=()=>{v.dataset.stop=v.paused?'':'1';v.paused?v.play().catch(()=>{}):v.pause()}});
+// sons: um arquivo por variação, e a cada toque vem a próxima
+const vez={},tocando={};
+window.EGsom=(n,v=1,b)=>{const i=vez[n]=(vez[n]||0)%v+1,k=v>1?n+i:n,a=new Audio(A+'snd/'+k+'.mp3');if(b){Object.values(tocando).forEach(o=>o.pause());const fim=()=>{if(tocando[n]==a){delete tocando[n];b.classList.remove('on')}};b.classList.add('on');tocando[n]=a;a.onended=a.onpause=a.onerror=fim}a.play().catch(()=>b&&a.onerror());return a};
+const bt=([n,t,v=1])=>`<button class="toca" data-n="${n}" data-v="${v}">${t}</button>`;
+$('#cenas').innerHTML=[['cena_tiro','発射とリロード'],['cena_cabine','キャビンの出入り'],['cena_ar','空気切れと復帰'],['cena_passos','歩行']].map(bt).join('');
+$('#sons').innerHTML=[['スーツ一式',[['suit_equip','パーツを装着',2],['suit_unequip','パーツを外す',2],['visor_equip','バイザー起動'],['suit_step','油圧の足音',4],['suit_breathe','蒸気の吐息',3],['suit_sputter','スーツの息切れ',2],['suit_power_down','圧力低下'],['suit_power_up','圧力回復']]],
+['注射',[['inject','ポーションを注入',3],['inject_empty','空のアンプル'],['inject_locked','ロックされたバルブ']]],
+['肩とバイザー',[['launcher_fire','ランチャー発射',3],['launcher_breech_open','砲尾が開く',2],['launcher_drum','ドラム回転',2],['launcher_breech_close','砲尾が閉じる',2],['launcher_empty','空のランチャー'],['launcher_refused','コアの力不足'],['cannon_fire','ポテトキャノン発射',3],['potato_cloud','ジャガイモの毒雲',2],['visor_lock','目標を発見']]],
+['キャビン',[['cabin_door_open','ドアが開く',2],['cabin_door_close','ドアが閉じる',2],['cabin_seal','密閉'],['cabin_release','蒸気の放出'],['cabin_fill','タンク充填',2],['cabin_full','タンク満タン'],['cabin_supply','自動補給',2],['cabin_pump','ポンプ作動',3],['cabin_busy','キャビン使用中'],['cabin_place','キャビンを設置',2],['cabin_break','キャビンを破壊',2]]],
+['キャビン画面',[['ui_key','キープレートを押す'],['ui_key_set','新しいキーを設定'],['ui_potion_in','ポーションを装填',2],['ui_potion_out','ポーションを取り出す',2],['ui_ammo','弾を装填',2]]]].map(([h,l])=>`<div><h3>${h}</h3>${l.map(bt).join('')}</div>`).join('');
+$('#sounds').onclick=e=>{const b=e.target.closest('.toca');if(b)b.classList.contains('on')&&b.dataset.n.startsWith('cena')?tocando[b.dataset.n].pause():EGsom(b.dataset.n,+b.dataset.v,b)};
+addEventListener('aba',()=>Object.values(tocando).forEach(a=>a.pause()));
 // abas
 const abas=$$('main>section'),links=$$('nav a');
 const abre=()=>{const id=abas.some(s=>s.id==location.hash.slice(1))?location.hash.slice(1):'home';abas.forEach(s=>s.hidden=s.id!=id);links.forEach(a=>{if(a.hash=='#'+id){a.setAttribute('aria-current','page');const p=a.parentNode;p.scrollLeft=a.offsetLeft-p.offsetLeft-p.clientWidth/2+a.offsetWidth/2}else a.removeAttribute('aria-current')});dispatchEvent(new Event('aba'))};

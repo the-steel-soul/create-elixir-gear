@@ -59,6 +59,18 @@ $('#tk').innerHTML=[...AM.map((a,i)=>[a[1],`${F('安瓿 {0}',i+1)}<br><span clas
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const io=new IntersectionObserver(l=>l.forEach(({target:v,isIntersecting:on})=>{if(!on)v.pause();else if(!still&&!v.dataset.stop)v.play().catch(()=>{})}),{rootMargin:'60px'});
 $$('video').forEach(v=>{io.observe(v);v.onclick=()=>{v.dataset.stop=v.paused?'':'1';v.paused?v.play().catch(()=>{}):v.pause()}});
+// sons: um arquivo por variação, e a cada toque vem a próxima
+const vez={},tocando={};
+window.EGsom=(n,v=1,b)=>{const i=vez[n]=(vez[n]||0)%v+1,k=v>1?n+i:n,a=new Audio(A+'snd/'+k+'.mp3');if(b){Object.values(tocando).forEach(o=>o.pause());const fim=()=>{if(tocando[n]==a){delete tocando[n];b.classList.remove('on')}};b.classList.add('on');tocando[n]=a;a.onended=a.onpause=a.onerror=fim}a.play().catch(()=>b&&a.onerror());return a};
+const bt=([n,t,v=1])=>`<button class="toca" data-n="${n}" data-v="${v}">${t}</button>`;
+$('#cenas').innerHTML=[['cena_tiro','射击与装填'],['cena_cabine','进出舱室'],['cena_ar','气压耗尽与恢复'],['cena_passos','行走']].map(bt).join('');
+$('#sons').innerHTML=[['全套外骨骼',[['suit_equip','穿上部件',2],['suit_unequip','脱下部件',2],['visor_equip','瞄准镜启动'],['suit_step','液压步伐',4],['suit_breathe','蒸汽排放',3],['suit_sputter','外骨骼卡顿',2],['suit_power_down','气压下降'],['suit_power_up','气压恢复']]],
+['注射',[['inject','注射药水',3],['inject_empty','安瓿已空'],['inject_locked','阀门锁定']]],
+['肩部与瞄准镜',[['launcher_fire','发射器射击',3],['launcher_breech_open','炮闩打开',2],['launcher_drum','弹鼓转动',2],['launcher_breech_close','炮闩关闭',2],['launcher_empty','发射器已空'],['launcher_refused','核心不足'],['cannon_fire','土豆加农炮射击',3],['potato_cloud','毒马铃薯云',2],['visor_lock','发现目标']]],
+['工程舱',[['cabin_door_open','舱门打开',2],['cabin_door_close','舱门关闭',2],['cabin_seal','密封'],['cabin_release','释放蒸汽'],['cabin_fill','气罐充气',2],['cabin_full','气罐已满'],['cabin_supply','自动补给',2],['cabin_pump','气泵运转',3],['cabin_busy','舱室使用中'],['cabin_place','放置舱室',2],['cabin_break','破坏舱室',2]]],
+['舱室界面',[['ui_key','点击按键牌'],['ui_key_set','新按键已设定'],['ui_potion_in','装入药水',2],['ui_potion_out','取出药水',2],['ui_ammo','装入弹药',2]]]].map(([h,l])=>`<div><h3>${h}</h3>${l.map(bt).join('')}</div>`).join('');
+$('#sounds').onclick=e=>{const b=e.target.closest('.toca');if(b)b.classList.contains('on')&&b.dataset.n.startsWith('cena')?tocando[b.dataset.n].pause():EGsom(b.dataset.n,+b.dataset.v,b)};
+addEventListener('aba',()=>Object.values(tocando).forEach(a=>a.pause()));
 // abas
 const abas=$$('main>section'),links=$$('nav a');
 const abre=()=>{const id=abas.some(s=>s.id==location.hash.slice(1))?location.hash.slice(1):'home';abas.forEach(s=>s.hidden=s.id!=id);links.forEach(a=>{if(a.hash=='#'+id){a.setAttribute('aria-current','page');const p=a.parentNode;p.scrollLeft=a.offsetLeft-p.offsetLeft-p.clientWidth/2+a.offsetWidth/2}else a.removeAttribute('aria-current')});dispatchEvent(new Event('aba'))};

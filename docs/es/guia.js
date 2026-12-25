@@ -59,6 +59,18 @@ $('#tk').innerHTML=[...AM.map((a,i)=>[a[1],`${F('Ampolla {0}',i+1)}<br><span cla
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const io=new IntersectionObserver(l=>l.forEach(({target:v,isIntersecting:on})=>{if(!on)v.pause();else if(!still&&!v.dataset.stop)v.play().catch(()=>{})}),{rootMargin:'60px'});
 $$('video').forEach(v=>{io.observe(v);v.onclick=()=>{v.dataset.stop=v.paused?'':'1';v.paused?v.play().catch(()=>{}):v.pause()}});
+// sons: um arquivo por variação, e a cada toque vem a próxima
+const vez={},tocando={};
+window.EGsom=(n,v=1,b)=>{const i=vez[n]=(vez[n]||0)%v+1,k=v>1?n+i:n,a=new Audio(A+'snd/'+k+'.mp3');if(b){Object.values(tocando).forEach(o=>o.pause());const fim=()=>{if(tocando[n]==a){delete tocando[n];b.classList.remove('on')}};b.classList.add('on');tocando[n]=a;a.onended=a.onpause=a.onerror=fim}a.play().catch(()=>b&&a.onerror());return a};
+const bt=([n,t,v=1])=>`<button class="toca" data-n="${n}" data-v="${v}">${t}</button>`;
+$('#cenas').innerHTML=[['cena_tiro','Disparo y recarga'],['cena_cabine','Visita a la cabina'],['cena_ar','Sin aire y de vuelta'],['cena_passos','Caminata']].map(bt).join('');
+$('#sons').innerHTML=[['Traje completo',[['suit_equip','Ponerse una pieza',2],['suit_unequip','Quitarse una pieza',2],['visor_equip','Visor encendiéndose'],['suit_step','Paso hidráulico',4],['suit_breathe','Soplo de vapor',3],['suit_sputter','Traje ahogándose',2],['suit_power_down','Presión cayendo'],['suit_power_up','Presión volviendo']]],
+['Inyección',[['inject','Inyectar una poción',3],['inject_empty','Ampolla vacía'],['inject_locked','Válvula bloqueada']]],
+['Hombros y visor',[['launcher_fire','Disparo del lanzador',3],['launcher_breech_open','Recámara abriéndose',2],['launcher_drum','Tambor girando',2],['launcher_breech_close','Recámara cerrándose',2],['launcher_empty','Lanzador vacío'],['launcher_refused','Núcleo débil'],['cannon_fire','Disparo del lanzapatatas',3],['potato_cloud','Nube de patata',2],['visor_lock','Objetivo encontrado']]],
+['Cabina',[['cabin_door_open','Puerta abriéndose',2],['cabin_door_close','Puerta cerrándose',2],['cabin_seal','Sellado'],['cabin_release','Descarga de vapor'],['cabin_fill','Tanque llenándose',2],['cabin_full','Tanque lleno'],['cabin_supply','Recarga automática',2],['cabin_pump','Bomba trabajando',3],['cabin_busy','Cabina ocupada'],['cabin_place','Colocar la cabina',2],['cabin_break','Romper la cabina',2]]],
+['Pantalla de la cabina',[['ui_key','Pulsar una tecla'],['ui_key_set','Tecla nueva asignada'],['ui_potion_in','Poner una poción',2],['ui_potion_out','Sacar una poción',2],['ui_ammo','Poner munición',2]]]].map(([h,l])=>`<div><h3>${h}</h3>${l.map(bt).join('')}</div>`).join('');
+$('#sounds').onclick=e=>{const b=e.target.closest('.toca');if(b)b.classList.contains('on')&&b.dataset.n.startsWith('cena')?tocando[b.dataset.n].pause():EGsom(b.dataset.n,+b.dataset.v,b)};
+addEventListener('aba',()=>Object.values(tocando).forEach(a=>a.pause()));
 // abas
 const abas=$$('main>section'),links=$$('nav a');
 const abre=()=>{const id=abas.some(s=>s.id==location.hash.slice(1))?location.hash.slice(1):'home';abas.forEach(s=>s.hidden=s.id!=id);links.forEach(a=>{if(a.hash=='#'+id){a.setAttribute('aria-current','page');const p=a.parentNode;p.scrollLeft=a.offsetLeft-p.offsetLeft-p.clientWidth/2+a.offsetWidth/2}else a.removeAttribute('aria-current')});dispatchEvent(new Event('aba'))};
