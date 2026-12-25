@@ -22,3 +22,7 @@ NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR 
 ## GIFs
 
 `docs/gif/` holds the GIFs used in the CurseForge description. Keep the names.
+
+## More mods block
+
+Keep `<script src="https://the-steel-soul.github.io/kit/more.js" defer></script>` in the head of every page. It shows the other mods before the footer. Texts and links live only in `kit/more.js`, in the main site repository.
