@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="{{lang}}"><head><meta charset="utf-8"><title>{{title}}</title>
+<meta name="description" content="Um exoesqueleto steampunk para o Create. Injeta poções com uma tecla, deixa as mãos livres e cresce com você: cobre, bronze e netherite.">
+{{head}}
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;600&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#174a59;--deep:#0f3540;--ink:#f1f7f4;--soft:#bdd6d8;--line:#3a7383;--brass:#f5cd6b;--red:#ff8463;--gui:#c6c6c6;--gink:#26282a}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Pixelify Sans",Barlow,sans-serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:34px}h2{font-size:clamp(32px,6vw,42px)}h3{font-size:23px}p{margin:8px 0 0;max-width:64ch}
+.in{max-width:1240px;margin:auto;padding:0 18px}.band{padding:38px 0}.deep{background:var(--deep)}.soft{color:var(--soft)}
+img,video{display:block;max-width:100%}video{width:100%;height:auto;background:var(--deep)}
+button,.op{font:600 16px/1.2 Barlow,sans-serif;min-height:44px;padding:8px 14px;border:2px solid #373737;background:#e3e3e3;color:var(--gink);cursor:pointer;box-shadow:inset -2px -2px #8b8b8b,inset 2px 2px #fff}
+button[aria-pressed=true]{background:var(--brass);box-shadow:inset -2px -2px #b47f2a,inset 2px 2px #fff1be}
+:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px}.gui{background:var(--gui);color:var(--gink);padding:18px;box-shadow:inset 3px 3px #fff,inset -3px -3px #555}
+.i{display:inline-block;flex:none;width:48px;height:48px;background:url(../assets/icones.png) no-repeat;background-size:800% 500%;image-rendering:pixelated}
+table{border-collapse:collapse;width:100%}td,th{text-align:start;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--soft);font-weight:500}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding:8px 0;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}.stack td:first-child{font-weight:600}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--deep)}header .in{display:flex;align-items:baseline;gap:4px 14px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}header p{margin:0}.feito{display:flex;align-items:center;gap:8px;margin-left:auto!important;font-weight:600;line-height:1.2}.feito svg{flex:none;width:27px;height:auto}@media(max-width:600px){header .in{display:grid!important;grid-template-columns:minmax(0,1fr) auto;gap:3px 12px!important}.feito{grid-row:2;margin-left:0!important;font-size:15px}:lang(de) .feito,:lang(fr) .feito{font-size:13px;gap:6px}.feito svg{width:21px}.sel{grid-area:1/2/3/3}.sel select{width:122px}.mark,.feito span{white-space:nowrap}.mark{font-size:20px!important}}
+.top{position:sticky;top:0;z-index:5}html{scroll-padding-top:120px}nav{background:var(--deep);border-bottom:4px solid var(--brass)}nav .in{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;padding:11px 14px;min-height:46px}nav a[aria-current]{background:var(--brass);color:#26180a}nav a:focus-visible{outline-offset:-4px}
+</style>
+<div class="top"><header><div class="in"><a class="mark" href="#home">Create: Elixir Gear</a><p class="feito"><svg viewBox="0 0 20 14" aria-hidden="true"><path fill="#009b3a" d="M0 0h20v14H0z"/><path fill="#fedf00" d="M10 1.7 18.3 7 10 12.3 1.7 7z"/><circle cx="10" cy="7" r="3.5" fill="#002776"/><path d="M6.8 6.1a8 8 0 0 1 6.5 2.3" fill="none" stroke="#fff" stroke-width=".55"/></svg><span>Feito por um brasileiro</span></p><label class="sel"><span class="vh">Idioma</span><select id="lang">{{options}}</select></label></div></header>
+<nav aria-label="Seções"><div class="in"><a href="#home">Início</a><a href="#suit">Traje 3D</a><a href="#videos">Animações</a><a href="#parts">Peças</a><a href="#crafting">Receitas</a><a href="#rules">Regras</a><a href="#how">Como funciona</a></div></nav></div>
+<main>
+<style>
+.hero{position:relative;background:#1a1410 url(../assets/oficina.jpg) 50% 42%/cover;min-height:min(78vh,720px);display:flex;align-items:center}.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#120d0af0,#120d0ab0 42%,#120d0a00 68%)}
+.hero .in{position:relative;width:100%;padding-top:36px;padding-bottom:36px}.hero h1 img{width:min(420px,78vw);height:auto}.hero .big{font:600 clamp(24px,3.4vw,32px)/1.18 "Pixelify Sans",Barlow,sans-serif;max-width:17em;margin-top:22px;text-wrap:balance}.hero p{max-width:34em}
+.cta{margin-top:22px}a.op{display:inline-flex;align-items:center;text-decoration:none}a.op.go{background:var(--brass);box-shadow:inset -2px -2px #b47f2a,inset 2px 2px #fff1be}
+.tri{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:30px 24px}.tri img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}.tri h2{font-size:27px;margin-top:14px}.tri p{margin-top:6px}
+.br{background:#0b7a43}.br .in{display:flex;flex-wrap:wrap;align-items:center;gap:20px 30px}.br svg{flex:none;width:150px;height:auto}.br div div{flex:1 1 300px}
+@media(max-width:700px){.hero{background-size:auto 400px;background-position:88% 0;background-repeat:no-repeat;align-items:flex-end}.hero::before{background:linear-gradient(#1a141000 230px,#1a1410 390px)}.hero .in{padding-top:290px}.hero h1 img{width:min(270px,66vw)}}
+</style>
+<section id="home">
+<div class="hero"><div class="in"><h1><img src="../assets/logo.png" width="1080" height="792" alt="Create: Elixir Gear"></h1><p class="big">Seis poções em teclas. Um lançador em cada ombro. Tudo movido a ar.</p><p>Um exoesqueleto steampunk para o Create. Injeta poções com uma tecla, deixa as mãos livres e cresce com você: cobre, bronze e netherite.</p><div class="row cta"><a class="op go" href="{{curseforge}}">Baixar no CurseForge</a><a class="op" href="#suit">Ver em 3D</a><a class="op" href="#donate">Apoiar o mod</a></div>{{review}}<p class="soft">Minecraft 1.21.1 (NeoForge), 1.20.1 (Forge)</p></div></div>
+<div class="band"><div class="in tri">
+<div><img src="../assets/g-injecao.jpg" width="1280" height="720" alt="Injeção"><h2>Uma tecla, uma poção</h2><p>Até seis ampolas no corpo. O pistão empurra, o efeito começa e a sua mão continua na espada.</p></div>
+<div><img src="../assets/g-lancador.jpg" width="1280" height="720" alt="Tiro"><h2>Dois ombros armados</h2><p>Poções arremessáveis, pérolas, cargas de fogo e fogos de artifício. O visor mostra onde vai cair.</p></div>
+<div><img src="../assets/g-cabine.jpg" width="1280" height="720" alt="Cabine"><h2>Energia do Create</h2><p>Entre na cabine, ligue um eixo e encha o tanque. É lá que você monta e carrega o traje.</p></div></div></div>
+<div class="band br"><div class="in"><svg viewBox="0 0 20 14" role="img" aria-label="Brasil"><path fill="#009b3a" d="M0 0h20v14H0z"/><path fill="#fedf00" d="M10 1.7 18.3 7 10 12.3 1.7 7z"/><circle cx="10" cy="7" r="3.5" fill="#002776"/><path d="M6.8 6.1a8 8 0 0 1 6.5 2.3" fill="none" stroke="#fff" stroke-width=".55"/></svg><div><h2>Feito por um brasileiro</h2><p>Um mod independente, criado no Brasil para jogadores do mundo todo.</p></div></div></div>
+</section>
+
+
+<style>
+#suit{display:grid;grid-template-columns:minmax(0,1fr) 400px}
+#palco{position:relative;min-height:max(430px,min(78vh,760px));background:linear-gradient(#ffffff12 1px,transparent 1px) 0 0/32px 32px,linear-gradient(90deg,#ffffff12 1px,transparent 1px) 0 0/32px 32px,var(--bg);cursor:grab;touch-action:pan-y}
+#palco canvas{position:absolute;inset:0;width:100%;height:100%}#dica{position:absolute;left:18px;bottom:12px;margin:0;color:var(--soft);font-size:15px;pointer-events:none}
+#suit .gui{display:flex;flex-direction:column;gap:15px}#suit b{display:block;margin-bottom:6px;font-weight:600}#info{min-height:104px}#info p{margin-top:4px}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:#a5661f}label.op{display:inline-flex;align-items:center;gap:8px}input[type=checkbox]{width:20px;height:20px;accent-color:#a5661f;margin:0}
+@media(max-width:900px){#suit{grid-template-columns:minmax(0,1fr)}#palco{position:sticky;top:110px;z-index:2;height:42vh;min-height:270px}}
+</style>
+<section id="suit" hidden>
+<div id="palco" role="img" aria-label="Modelo 3D do exoesqueleto. Arraste para girar."><p id="dica">Arraste para girar</p></div>
+<div class="gui">
+<div id="info" aria-live="polite"><h3>Traje completo</h3><p>Sete peças: uma no peito, uma na cintura, duas nas pernas, duas nos ombros e uma na cabeça.</p></div>
+<div><b>Ver</b><div class="row" id="ver"></div></div>
+<div><b>Metal</b><div class="row" id="metal"></div></div>
+<div><label for="sep"><b style="margin:0">Separar as partes</b></label><input id="sep" type="range" min="0" max="100" value="0"></div>
+<div><b>Animar</b><div class="row"><button id="inj">Injetar</button><button id="tir">Atirar direito</button><button id="esq">Atirar esquerdo</button><button id="ar" aria-pressed="false">Sem ar</button><label class="op"><input type="checkbox" id="corpo" checked>Corpo</label></div><p style="font-size:15px">No teclado, as teclas do jogo valem aqui: H J K U I O injetam, Y e N atiram.</p></div>
+</div></section>
+
+<style>
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:34px 24px;margin-top:24px}.vids.dois{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
+.vids h3{margin-top:12px}.vids p{margin-top:4px}.vids video{aspect-ratio:4/5;object-fit:cover}.vids.dois video{aspect-ratio:16/9}
+</style>
+<section id="videos" hidden>
+<div class="band"><div class="in"><h2>Tudo gravado dentro do jogo</h2><p class="soft">Toque em um vídeo para pausar.</p><div class="vids" id="v1"></div></div></div>
+<div class="band deep"><div class="in"><h2>No mundo</h2><div class="vids dois" id="v2"></div></div></div>
+</section>
+
+<style>
+.peca{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:20px 36px;align-items:center}.peca video{aspect-ratio:1;object-fit:cover}
+.peca dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 18px;margin:16px 0}.peca dt{color:var(--soft)}.peca dd{margin:0}
+.slots{display:flex;flex-wrap:wrap;gap:14px}.slots figure{margin:0;text-align:center;font-size:15px}.sl{display:grid;place-items:center;width:68px;height:68px;margin:0 auto 4px;background:#8b8b8b;box-shadow:inset 3px 3px #373737,inset -3px -3px #fff}
+@media(max-width:700px){.peca{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="parts" hidden><div id="pl"></div>
+<div class="band"><div class="in"><h2>Os quatro visuais</h2><p>Cobre, cobre oxidado, bronze e netherite. Dá para misturar: cada peça tem o seu metal.</p><img style="margin-top:20px" src="../assets/metais.jpg" width="1600" height="900" alt="Traje em cobre, cobre oxidado, bronze e netherite"></div></div></section>
+
+<style>
+#rc{display:grid;gap:22px;margin-top:22px}.et{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,280px);gap:18px 28px;align-items:center}
+.gr{display:grid;justify-content:center;grid-auto-rows:auto}.ce{width:min(56px,11.2vw);aspect-ratio:1;display:grid;place-items:center}.ce.on{background:#8b8b8b;box-shadow:inset 2px 2px #373737,inset -2px -2px #fff}.ce .i{width:82%;height:82%}
+.mat{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:2px}.mat li{display:flex;align-items:center;gap:10px}.mat .i{width:32px;height:32px}
+.forja{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;font-size:26px}
+#rs button{display:flex;align-items:center;gap:8px}#rs .i{width:32px;height:32px}.gui h3+p{margin-top:4px}
+#tot{grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:8px 20px;margin:18px 0}
+@media(max-width:720px){.et{grid-template-columns:minmax(0,1fr)}.et>div:first-child{order:1}.gui{padding:14px}}
+</style>
+<section id="crafting" hidden><div class="band"><div class="in"><h2>Escolha o que fabricar</h2><p>Tudo começa em cobre no Fabricador Mecânico do Create. Poções, munição e encantamento continuam na peça quando ela muda de metal.</p><div class="row" id="rs" style="margin-top:18px"></div><div id="rc"></div></div></div>
+<div class="band deep"><div class="in"><h2>Material para o traje inteiro</h2><p id="tq"></p><div class="row" id="tm" style="margin-top:16px"></div><ul class="mat" id="tot"></ul><p class="soft" id="tn"></p></div></div></section>
+
+<style>
+.sim{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);margin-top:22px}.sim>div:last-child{background:var(--deep);padding:22px}.sim b{display:block;margin:14px 0 6px}.sim b:first-child{margin-top:0}label[for=min]{display:block;padding-top:14px}
+.amp{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;max-width:520px}.amp div{text-align:center;font-size:14px;line-height:1.2}.amp i{display:block;height:84px;border:3px solid var(--line);margin-bottom:6px;background:none}.amp .on i{border-color:var(--brass);background:linear-gradient(transparent 18%,var(--c) 18%)}.amp div:not(.on){color:var(--soft)}
+.num{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:18px;margin-top:22px}.num strong{display:block;font:600 36px/1.05 "Pixelify Sans",Barlow,sans-serif;color:var(--brass)}
+.reg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px 40px;margin-top:22px}.reg ul{margin:8px 0 0;padding-left:20px}.reg li{margin-top:5px}
+@media(max-width:760px){.sim{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){.amp{grid-template-columns:repeat(3,minmax(0,1fr))}.amp i{height:60px}.num strong{font-size:29px}}
+</style>
+<section id="rules" hidden><div class="band"><div class="in"><h2>O metal do peitoral manda</h2><p>Mexa e veja o que abre. A conta usa todas as peças no mesmo metal e uma Mochila-tanque de Cobre cheia, com 900 de ar.</p>
+<div class="sim"><div class="gui"><b>Peitoral</b><div class="row" id="sm"></div><b>Encantamento</b><label class="op"><input type="checkbox" id="sup" checked>Capacidade Sobre-humana</label><label for="min"><b><span>Duração da poção</span> <span id="mt"></span></b></label><input id="min" type="range" min="1" max="8" value="8"></div>
+<div><div class="amp" id="amp"></div><div class="num" id="num"></div><p id="sn"></p></div></div></div></div>
+<div class="band deep"><div class="in"><h2>As regras</h2><div class="reg">
+<div><h3>Injeção</h3><ul><li>Só poção de beber. Cada ampola guarda 8 doses da mesma poção.</li><li>Cada injeção gasta 30 de ar. Em peça de netherite, 20.</li><li>Meio segundo entre uma e outra.</li><li>O frasco vazio volta para o inventário.</li><li>As ampolas abrem nesta ordem: peito, cinto, perna direita, perna esquerda.</li></ul></div>
+<div><h3>Lançador de Ombro</h3><ul><li>Só dispara com peitoral de bronze ou netherite.</li><li>Guarda 8 tiros no bronze e 16 na netherite, pelo metal do próprio lançador.</li><li>Atira poção arremessável e prolongada, Pérola do Ender, Carga de Fogo, Carga de Vento, Bola de Neve e Fogos de Artifício.</li><li>Cada tiro gasta 15 de ar. Em lançador de netherite, 10. Um segundo para recarregar.</li></ul></div>
+<div><h3>Canhão de Batatas</h3><ul><li>O canhão do Create cabe no slot do ombro.</li><li>Funciona com qualquer peitoral, ou sem ele.</li><li>Usa a munição do inventário. Dano, recarga e ar são os do Create.</li></ul></div>
+<div><h3>Netherite</h3><ul><li>Poção injetada dura 50% a mais. Poção instantânea, como a de cura, não muda.</li><li>Gasta um terço a menos de ar.</li><li>O item não queima no fogo nem na lava.</li></ul></div>
+<div><h3>Cobre oxidado</h3><ul><li>É só visual. Vale como cobre.</li><li>Só peça de cobre oxida. Balde de água para oxidar, lixa para limpar.</li></ul></div>
+<div><h3>Sem ar</h3><ul><li>Nada injeta e nada dispara.</li><li>Os lançadores caem, a lente apaga e sai fumaça.</li><li>No modo criativo o ar não é gasto.</li></ul></div>
+</div></div></div>
+<div class="band"><div class="in"><h2>Ajustes do servidor</h2><p>Valem por mundo. Estes são os valores de fábrica.</p><table class="stack" id="cfg" style="margin-top:14px"><thead><tr><th>Ajuste</th><th>Valor</th><th>O que faz</th></tr></thead><tbody></tbody></table></div></div></section>
+
+<style>
+.passos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:24px;margin:22px 0 0;padding:0;list-style:none}.passos .sl{margin:0 0 12px}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px 40px;align-items:center}@media(max-width:760px){.duo{grid-template-columns:minmax(0,1fr)}}
+.tec{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px 20px;max-width:900px;margin-top:20px}.tec div{display:flex;align-items:center;gap:12px}kbd{flex:none;font:600 22px/1 "Pixelify Sans",Barlow,sans-serif;display:grid;place-items:center;width:46px;height:46px;background:#e3e3e3;color:var(--gink);box-shadow:inset -3px -4px #8b8b8b,inset 2px 2px #fff}
+</style>
+<section id="how" hidden>
+<div class="band"><div class="in"><h2>Do zero ao primeiro tiro</h2><ol class="passos" id="ps"></ol></div></div>
+<div class="band deep"><div class="in duo"><video src="../assets/cabine.mp4" poster="../assets/cabine.jpg" width="560" height="720" muted loop playsinline preload="none" style="max-height:560px;object-fit:contain" aria-label="Jogador entra na cabine, a porta fecha, sai vapor e ele sai"></video><div><h2>A cabine</h2><p>Dois blocos de altura e um de largura. Clique com o botão direito: a porta abre, você entra, ela fecha e a tela aparece. Fechou a tela, você sai.</p><p>O eixo do Create entra por trás. A rotação comprime ar: a cabine guarda até 1.800 e enche o tanque de quem está dentro.</p><p>Quanto mais giro, mais rápido: a 64 RPM um tanque de 900 leva perto de 30 segundos. Com reserva cheia, enche em 1 a 2 segundos.</p><p>Funis colocam poções e munição na cabine. Ela completa o que já está carregado em você, mas não escolhe poção nova.</p><p>Luz verde: livre. Luz vermelha: ocupada. Entra um jogador por vez.</p></div></div></div>
+<div class="band"><div class="in duo"><div><h2>A tela</h2><p>Peças nas bordas, ampolas e munição ao lado, traje girando no centro, inventário do jogo embaixo.</p><p>Shift e clique coloca cada coisa no lugar certo. Clique em uma tecla para trocar o atalho; se ela já for usada, a tela avisa.</p><p>Válvula fechada é ampola que o peitoral não alcança. Ela não recebe poção. Se já havia uma dentro, aparece escura e sai com um clique.</p></div><video src="../assets/tela.mp4" poster="../assets/tela.jpg" width="960" height="864" muted loop playsinline preload="none" aria-label="Tela da cabine com o traje de netherite"></video></div></div>
+<div class="band deep"><div class="in"><h2>Teclas</h2><p>De fábrica. Dá para trocar na cabine ou nas opções do jogo.</p><div class="tec" id="tk"></div></div></div>
+<div class="band"><div class="in"><h2>Para instalar</h2><p>No cliente e no servidor.</p><table style="margin-top:14px"><thead><tr><th>Minecraft</th><th>Loader</th><th>Create</th><th>Curios</th></tr></thead><tbody><tr><td>1.21.1</td><td>NeoForge 21.1.235+</td><td>6.0.10</td><td>9.5.1+</td></tr><tr><td>1.20.1</td><td>Forge 47.1.3+</td><td>6.0.8</td><td>5.4.0+</td></tr></tbody></table><p class="soft">Na 1.20.1 não existe Carga de Vento, então o lançador não atira ela.</p><p class="soft">O mod está em inglês, português e espanhol.</p></div></div>
+</section></main>
+<style>
+#donate{background:#5b2a17}footer{background:var(--deep);padding:28px 0 40px;font-size:15px}footer .lg{display:flex;flex-wrap:wrap;gap:4px 18px}footer a{color:var(--ink)}
+header .in{justify-content:space-between;align-items:center;flex-wrap:nowrap}.mark{white-space:nowrap}.mark{font:600 clamp(19px,5.4vw,25px)/1.1 "Pixelify Sans",Barlow,sans-serif;color:var(--ink);text-decoration:none}select{font:600 16px Barlow,sans-serif;min-height:44px;padding:6px 10px;border:2px solid #373737;background:#e3e3e3;color:var(--gink);width:150px}.sel{flex:none}.vh{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+</style>
+<div class="band" id="donate"><div class="in"><h2>Gostou do mod?</h2><p>A sua doação ajuda a manter as atualizações.</p>{{donate}}</div></div>
+<footer><div class="in"><p>Feito por um brasileiro</p><p class="lg">{{links}}</p><p class="soft">Addon independente. Não é feito pela equipe do Create.</p><p class="soft" lang="en">NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</p></div></footer>
+<script src="../assets/dados.js"></script><script src="guia.js"></script><script src="../assets/three.min.js"></script><script src="traje.js"></script>
+</body></html>
