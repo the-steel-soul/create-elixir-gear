@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><title>Create: Elixir Gear | Minecraft MODガイド</title>
+<meta name="description" content="Create用のスチームパンクな外骨格。キーひとつでポーションを注射し、両手は自由なまま。銅、青銅、ネザライトへと強化できます。">
+<link rel="canonical" href="https://the-steel-soul.github.io/create-elixir-gear/ja/">
+<link rel="alternate" hreflang="en" href="https://the-steel-soul.github.io/create-elixir-gear/">
+<link rel="alternate" hreflang="pt-BR" href="https://the-steel-soul.github.io/create-elixir-gear/pt/">
+<link rel="alternate" hreflang="es" href="https://the-steel-soul.github.io/create-elixir-gear/es/">
+<link rel="alternate" hreflang="zh-CN" href="https://the-steel-soul.github.io/create-elixir-gear/zh/">
+<link rel="alternate" hreflang="de" href="https://the-steel-soul.github.io/create-elixir-gear/de/">
+<link rel="alternate" hreflang="fr" href="https://the-steel-soul.github.io/create-elixir-gear/fr/">
+<link rel="alternate" hreflang="ja" href="https://the-steel-soul.github.io/create-elixir-gear/ja/">
+<link rel="alternate" hreflang="hi" href="https://the-steel-soul.github.io/create-elixir-gear/hi/">
+<link rel="alternate" hreflang="x-default" href="https://the-steel-soul.github.io/create-elixir-gear/">
+<link rel="icon" href="../assets/icon.png">
+<meta property="og:type" content="website"><meta property="og:title" content="Create: Elixir Gear | Minecraft MODガイド"><meta property="og:description" content="Create用のスチームパンクな外骨格。キーひとつでポーションを注射し、両手は自由なまま。銅、青銅、ネザライトへと強化できます。"><meta property="og:url" content="https://the-steel-soul.github.io/create-elixir-gear/ja/"><meta property="og:image" content="https://the-steel-soul.github.io/create-elixir-gear/assets/capa.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap"><style>h1,h2,h3,.big,.mark{font-family:"Pixelify Sans",DotGothic16,sans-serif!important}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;600&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#174a59;--deep:#0f3540;--ink:#f1f7f4;--soft:#bdd6d8;--line:#3a7383;--brass:#f5cd6b;--red:#ff8463;--gui:#c6c6c6;--gink:#26282a}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Pixelify Sans",Barlow,sans-serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:34px}h2{font-size:clamp(32px,6vw,42px)}h3{font-size:23px}p{margin:8px 0 0;max-width:64ch}
+.in{max-width:1240px;margin:auto;padding:0 18px}.band{padding:38px 0}.deep{background:var(--deep)}.soft{color:var(--soft)}
+img,video{display:block;max-width:100%}video{width:100%;height:auto;background:var(--deep)}
+button,.op{font:600 16px/1.2 Barlow,sans-serif;min-height:44px;padding:8px 14px;border:2px solid #373737;background:#e3e3e3;color:var(--gink);cursor:pointer;box-shadow:inset -2px -2px #8b8b8b,inset 2px 2px #fff}
+button[aria-pressed=true]{background:var(--brass);box-shadow:inset -2px -2px #b47f2a,inset 2px 2px #fff1be}
+:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px}.gui{background:var(--gui);color:var(--gink);padding:18px;box-shadow:inset 3px 3px #fff,inset -3px -3px #555}
+.i{display:inline-block;flex:none;width:48px;height:48px;background:url(../assets/icones.png) no-repeat;background-size:800% 500%;image-rendering:pixelated}
+table{border-collapse:collapse;width:100%}td,th{text-align:start;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--soft);font-weight:500}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding:8px 0;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}.stack td:first-child{font-weight:600}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--deep)}header .in{display:flex;align-items:baseline;gap:4px 14px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}header p{margin:0}.feito{display:flex;align-items:center;gap:8px;margin-left:auto!important;font-weight:600;line-height:1.2}.feito svg{flex:none;width:27px;height:auto}@media(max-width:600px){header .in{display:grid!important;grid-template-columns:minmax(0,1fr) auto;gap:3px 12px!important}.feito{grid-row:2;margin-left:0!important;font-size:15px}:lang(de) .feito,:lang(fr) .feito{font-size:13px;gap:6px}.feito svg{width:21px}.sel{grid-area:1/2/3/3}.sel select{width:122px}.mark,.feito span{white-space:nowrap}.mark{font-size:20px!important}}
+.top{position:sticky;top:0;z-index:5}html{scroll-padding-top:120px}nav{background:var(--deep);border-bottom:4px solid var(--brass)}nav .in{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;padding:11px 14px;min-height:46px}nav a[aria-current]{background:var(--brass);color:#26180a}nav a:focus-visible{outline-offset:-4px}
+</style>
+<div class="top"><header><div class="in"><a class="mark" href="#home">Create: Elixir Gear</a><p class="feito"><svg viewBox="0 0 20 14" aria-hidden="true"><path fill="#009b3a" d="M0 0h20v14H0z"/><path fill="#fedf00" d="M10 1.7 18.3 7 10 12.3 1.7 7z"/><circle cx="10" cy="7" r="3.5" fill="#002776"/><path d="M6.8 6.1a8 8 0 0 1 6.5 2.3" fill="none" stroke="#fff" stroke-width=".55"/></svg><span>ブラジル人が作ったMOD</span></p><label class="sel"><span class="vh">言語</span><select id="lang"><option value="en" data-u="../">English</option><option value="pt" data-u="../pt/">Português</option><option value="es" data-u="../es/">Español</option><option value="zh" data-u="../zh/">简体中文</option><option value="de" data-u="../de/">Deutsch</option><option value="fr" data-u="../fr/">Français</option><option value="ja" data-u="../ja/" selected>日本語</option><option value="hi" data-u="../hi/">हिन्दी</option></select></label></div></header>
+<nav aria-label="セクション"><div class="in"><a href="#home">ホーム</a><a href="#suit">3Dスーツ</a><a href="#videos">アニメーション</a><a href="#parts">パーツ</a><a href="#crafting">レシピ</a><a href="#rules">ルール</a><a href="#how">使い方</a></div></nav></div>
+<main>
+<style>
+.hero{position:relative;background:#1a1410 url(../assets/oficina.jpg) 50% 42%/cover;min-height:min(78vh,720px);display:flex;align-items:center}.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#120d0af0,#120d0ab0 42%,#120d0a00 68%)}
+.hero .in{position:relative;width:100%;padding-top:36px;padding-bottom:36px}.hero h1 img{width:min(420px,78vw);height:auto}.hero .big{font:600 clamp(24px,3.4vw,32px)/1.18 "Pixelify Sans",Barlow,sans-serif;max-width:17em;margin-top:22px;text-wrap:balance}.hero p{max-width:34em}
+.cta{margin-top:22px}a.op{display:inline-flex;align-items:center;text-decoration:none}a.op.go{background:var(--brass);box-shadow:inset -2px -2px #b47f2a,inset 2px 2px #fff1be}
+.tri{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:30px 24px}.tri img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}.tri h2{font-size:27px;margin-top:14px}.tri p{margin-top:6px}
+.br{background:#0b7a43}.br .in{display:flex;flex-wrap:wrap;align-items:center;gap:20px 30px}.br svg{flex:none;width:150px;height:auto}.br div div{flex:1 1 300px}
+@media(max-width:700px){.hero{background-size:auto 400px;background-position:88% 0;background-repeat:no-repeat;align-items:flex-end}.hero::before{background:linear-gradient(#1a141000 230px,#1a1410 390px)}.hero .in{padding-top:290px}.hero h1 img{width:min(270px,66vw)}}
+</style>
+<section id="home">
+<div class="hero"><div class="in"><h1><img src="../assets/logo.png" width="1080" height="792" alt="Create: Elixir Gear"></h1><p class="big">6種のポーションをキーひとつで。両肩にランチャー。動力は圧縮空気。</p><p>Create用のスチームパンクな外骨格。キーひとつでポーションを注射し、両手は自由なまま。銅、青銅、ネザライトへと強化できます。</p><div class="row cta"><a class="op go" href="https://www.curseforge.com/minecraft/mc-mods/create-elixir-gear">CurseForgeで入手</a><a class="op" href="#suit">3Dで見る</a><a class="op" href="#donate">MODを支援する</a></div><p>CurseForgeで審査中です。承認後にダウンロードできます。</p><p class="soft">Minecraft 1.21.1 (NeoForge), 1.20.1 (Forge)</p></div></div>
+<div class="band"><div class="in tri">
+<div><img src="../assets/g-injecao.jpg" width="1280" height="720" alt="注射"><h2>1キーで1ポーション</h2><p>体に最大6本のアンプル。ピストンが押し込むと効果が始まり、手は剣を握ったままです。</p></div>
+<div><img src="../assets/g-lancador.jpg" width="1280" height="720" alt="発射"><h2>両肩を武装</h2><p>スプラッシュポーション、パール、ファイヤーチャージ、花火。バイザーが着弾点を示します。</p></div>
+<div><img src="../assets/g-cabine.jpg" width="1280" height="720" alt="キャビン"><h2>Createの動力</h2><p>キャビンに入り、シャフトをつないでタンクを満たします。スーツの装着と装填もここで行います。</p></div></div></div>
+<div class="band br"><div class="in"><svg viewBox="0 0 20 14" role="img" aria-label="ブラジル"><path fill="#009b3a" d="M0 0h20v14H0z"/><path fill="#fedf00" d="M10 1.7 18.3 7 10 12.3 1.7 7z"/><circle cx="10" cy="7" r="3.5" fill="#002776"/><path d="M6.8 6.1a8 8 0 0 1 6.5 2.3" fill="none" stroke="#fff" stroke-width=".55"/></svg><div><h2>ブラジル人が作ったMOD</h2><p>ブラジルで生まれた、世界中のプレイヤーのための個人制作MODです。</p></div></div></div>
+</section>
+
+
+<style>
+#suit{display:grid;grid-template-columns:minmax(0,1fr) 400px}
+#palco{position:relative;min-height:max(430px,min(78vh,760px));background:linear-gradient(#ffffff12 1px,transparent 1px) 0 0/32px 32px,linear-gradient(90deg,#ffffff12 1px,transparent 1px) 0 0/32px 32px,var(--bg);cursor:grab;touch-action:pan-y}
+#palco canvas{position:absolute;inset:0;width:100%;height:100%}#dica{position:absolute;left:18px;bottom:12px;margin:0;color:var(--soft);font-size:15px;pointer-events:none}
+#suit .gui{display:flex;flex-direction:column;gap:15px}#suit b{display:block;margin-bottom:6px;font-weight:600}#info{min-height:104px}#info p{margin-top:4px}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:#a5661f}label.op{display:inline-flex;align-items:center;gap:8px}input[type=checkbox]{width:20px;height:20px;accent-color:#a5661f;margin:0}
+@media(max-width:900px){#suit{grid-template-columns:minmax(0,1fr)}#palco{position:sticky;top:110px;z-index:2;height:42vh;min-height:270px}}
+</style>
+<section id="suit" hidden>
+<div id="palco" role="img" aria-label="外骨格の3Dモデル。ドラッグで回転。"><p id="dica">ドラッグで回転</p></div>
+<div class="gui">
+<div id="info" aria-live="polite"><h3>スーツ一式</h3><p>全7パーツ：胸1、腰1、脚2、肩2、頭1。</p></div>
+<div><b>表示</b><div class="row" id="ver"></div></div>
+<div><b>金属</b><div class="row" id="metal"></div></div>
+<div><label for="sep"><b style="margin:0">パーツを分解</b></label><input id="sep" type="range" min="0" max="100" value="0"></div>
+<div><b>動かす</b><div class="row"><button id="inj">注射</button><button id="tir">右を発射</button><button id="esq">左を発射</button><button id="ar" aria-pressed="false">空気切れ</button><label class="op"><input type="checkbox" id="corpo" checked>体</label></div><p style="font-size:15px">キーボードではゲームと同じキーが使えます。H J K U I Oで注射、YとNで発射。</p></div>
+</div></section>
+
+<style>
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:34px 24px;margin-top:24px}.vids.dois{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
+.vids h3{margin-top:12px}.vids p{margin-top:4px}.vids video{aspect-ratio:4/5;object-fit:cover}.vids.dois video{aspect-ratio:16/9}
+</style>
+<section id="videos" hidden>
+<div class="band"><div class="in"><h2>すべてゲーム内で録画</h2><p class="soft">動画をタップすると一時停止します。</p><div class="vids" id="v1"></div></div></div>
+<div class="band deep"><div class="in"><h2>ワールドで</h2><div class="vids dois" id="v2"></div></div></div>
+</section>
+
+<style>
+.peca{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:20px 36px;align-items:center}.peca video{aspect-ratio:1;object-fit:cover}
+.peca dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 18px;margin:16px 0}.peca dt{color:var(--soft)}.peca dd{margin:0}
+.slots{display:flex;flex-wrap:wrap;gap:14px}.slots figure{margin:0;text-align:center;font-size:15px}.sl{display:grid;place-items:center;width:68px;height:68px;margin:0 auto 4px;background:#8b8b8b;box-shadow:inset 3px 3px #373737,inset -3px -3px #fff}
+@media(max-width:700px){.peca{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="parts" hidden><div id="pl"></div>
+<div class="band"><div class="in"><h2>4つの外観</h2><p>銅、酸化した銅、青銅、ネザライト。パーツごとに金属が違ってもかまいません。</p><img style="margin-top:20px" src="../assets/metais.jpg" width="1600" height="900" alt="銅、酸化した銅、青銅、ネザライトのスーツ"></div></div></section>
+
+<style>
+#rc{display:grid;gap:22px;margin-top:22px}.et{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,280px);gap:18px 28px;align-items:center}
+.gr{display:grid;justify-content:center;grid-auto-rows:auto}.ce{width:min(56px,11.2vw);aspect-ratio:1;display:grid;place-items:center}.ce.on{background:#8b8b8b;box-shadow:inset 2px 2px #373737,inset -2px -2px #fff}.ce .i{width:82%;height:82%}
+.mat{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:2px}.mat li{display:flex;align-items:center;gap:10px}.mat .i{width:32px;height:32px}
+.forja{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;font-size:26px}
+#rs button{display:flex;align-items:center;gap:8px}#rs .i{width:32px;height:32px}.gui h3+p{margin-top:4px}
+#tot{grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:8px 20px;margin:18px 0}
+@media(max-width:720px){.et{grid-template-columns:minmax(0,1fr)}.et>div:first-child{order:1}.gui{padding:14px}}
+</style>
+<section id="crafting" hidden><div class="band"><div class="in"><h2>作るものを選ぶ</h2><p>まずCreateのメカニカルクラフターで銅製を作ります。金属を変えてもポーション、弾薬、エンチャントは残ります。</p><div class="row" id="rs" style="margin-top:18px"></div><div id="rc"></div></div></div>
+<div class="band deep"><div class="in"><h2>スーツ一式の材料</h2><p id="tq"></p><div class="row" id="tm" style="margin-top:16px"></div><ul class="mat" id="tot"></ul><p class="soft" id="tn"></p></div></div></section>
+
+<style>
+.sim{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);margin-top:22px}.sim>div:last-child{background:var(--deep);padding:22px}.sim b{display:block;margin:14px 0 6px}.sim b:first-child{margin-top:0}label[for=min]{display:block;padding-top:14px}
+.amp{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;max-width:520px}.amp div{text-align:center;font-size:14px;line-height:1.2}.amp i{display:block;height:84px;border:3px solid var(--line);margin-bottom:6px;background:none}.amp .on i{border-color:var(--brass);background:linear-gradient(transparent 18%,var(--c) 18%)}.amp div:not(.on){color:var(--soft)}
+.num{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:18px;margin-top:22px}.num strong{display:block;font:600 36px/1.05 "Pixelify Sans",Barlow,sans-serif;color:var(--brass)}
+.reg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px 40px;margin-top:22px}.reg ul{margin:8px 0 0;padding-left:20px}.reg li{margin-top:5px}
+@media(max-width:760px){.sim{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){.amp{grid-template-columns:repeat(3,minmax(0,1fr))}.amp i{height:60px}.num strong{font-size:29px}}
+</style>
+<section id="rules" hidden><div class="band"><div class="in"><h2>胸の金属で決まる</h2><p>動かして何が使えるか確かめましょう。全パーツが同じ金属で、銅のバックタンクが満タン（空気900）の場合の計算です。</p>
+<div class="sim"><div class="gui"><b>胸パーツ</b><div class="row" id="sm"></div><b>エンチャント</b><label class="op"><input type="checkbox" id="sup" checked>超人的容量</label><label for="min"><b><span>ポーションの時間</span> <span id="mt"></span></b></label><input id="min" type="range" min="1" max="8" value="8"></div>
+<div><div class="amp" id="amp"></div><div class="num" id="num"></div><p id="sn"></p></div></div></div></div>
+<div class="band deep"><div class="in"><h2>ルール一覧</h2><div class="reg">
+<div><h3>注射</h3><ul><li>飲むポーションのみ。アンプル1本に同じポーションが8回分入ります。</li><li>注射1回で空気を30消費します。ネザライト製なら20です。</li><li>次の注射まで0.5秒かかります。</li><li>空き瓶はインベントリに戻ります。</li><li>アンプルは胸、ベルト、右脚、左脚の順に使えるようになります。</li></ul></div>
+<div><h3>ショルダーランチャー</h3><ul><li>胸パーツが青銅かネザライトのときだけ発射できます。</li><li>ランチャー自体の金属により、青銅は8発、ネザライトは16発入ります。</li><li>スプラッシュポーション、残留ポーション、エンダーパール、ファイヤーチャージ、ウィンドチャージ、雪玉、ロケット花火を発射できます。</li><li>1発で空気を15消費します。ネザライト製なら10です。リロードは1秒。</li></ul></div>
+<div><h3>ポテトキャノン</h3><ul><li>Createのキャノンを肩スロットに装備できます。</li><li>胸パーツの種類を問わず、なくても使えます。</li><li>インベントリの弾薬を使います。ダメージ、リロード、空気消費はCreateと同じです。</li></ul></div>
+<div><h3>ネザライト</h3><ul><li>注射したポーションの効果が50%長くなります。治癒などの即時効果は変わりません。</li><li>空気の消費が3分の1減ります。</li><li>アイテムは火や溶岩で燃えません。</li></ul></div>
+<div><h3>酸化した銅</h3><ul><li>見た目だけの違いで、性能は銅と同じです。</li><li>酸化するのは銅パーツだけ。水入りバケツで酸化、紙やすりで元に戻ります。</li></ul></div>
+<div><h3>空気切れ</h3><ul><li>注射も発射もできません。</li><li>ランチャーが垂れ、レンズが消え、煙が出ます。</li><li>クリエイティブモードでは空気を消費しません。</li></ul></div>
+</div></div></div>
+<div class="band"><div class="in"><h2>サーバー設定</h2><p>ワールドごとに適用されます。以下は初期値です。</p><table class="stack" id="cfg" style="margin-top:14px"><thead><tr><th>設定</th><th>値</th><th>内容</th></tr></thead><tbody></tbody></table></div></div></section>
+
+<style>
+.passos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:24px;margin:22px 0 0;padding:0;list-style:none}.passos .sl{margin:0 0 12px}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px 40px;align-items:center}@media(max-width:760px){.duo{grid-template-columns:minmax(0,1fr)}}
+.tec{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px 20px;max-width:900px;margin-top:20px}.tec div{display:flex;align-items:center;gap:12px}kbd{flex:none;font:600 22px/1 "Pixelify Sans",Barlow,sans-serif;display:grid;place-items:center;width:46px;height:46px;background:#e3e3e3;color:var(--gink);box-shadow:inset -3px -4px #8b8b8b,inset 2px 2px #fff}
+</style>
+<section id="how" hidden>
+<div class="band"><div class="in"><h2>ゼロから最初の一発まで</h2><ol class="passos" id="ps"></ol></div></div>
+<div class="band deep"><div class="in duo"><video src="../assets/cabine.mp4" poster="../assets/cabine.jpg" width="560" height="720" muted loop playsinline preload="none" style="max-height:560px;object-fit:contain" aria-label="プレイヤーがキャビンに入り、扉が閉まり、蒸気が出て、外に出る"></video><div><h2>キャビン</h2><p>高さ2ブロック、幅1ブロック。右クリックで扉が開き、中に入ると閉まって画面が出ます。画面を閉じると外に出ます。</p><p>Createのシャフトは背面につなぎます。回転で空気を圧縮し、最大1,800まで貯め、中にいる人のタンクを満たします。</p><p>回転が速いほど早く満ちます。64RPMなら900のタンクで約30秒、貯蔵が満タンなら1～2秒です。</p><p>ホッパーでポーションと弾薬を入れられます。すでに装填した分を補充しますが、新しい種類は選びません。</p><p>緑ランプは空き、赤ランプは使用中。入れるのは1人ずつです。</p></div></div></div>
+<div class="band"><div class="in duo"><div><h2>画面</h2><p>端にパーツ、その横にアンプルと弾薬、中央に回転するスーツ、下にインベントリ。</p><p>Shift+クリックで正しい場所に入ります。キー表示をクリックすると割り当てを変更でき、重複していれば警告が出ます。</p><p>閉じたバルブは、胸パーツが届かないアンプルです。ポーションは入りません。すでに入っていた場合は暗く表示され、クリックで取り出せます。</p></div><video src="../assets/tela.mp4" poster="../assets/tela.jpg" width="960" height="864" muted loop playsinline preload="none" aria-label="ネザライトスーツを表示したキャビン画面"></video></div></div>
+<div class="band deep"><div class="in"><h2>キー</h2><p>初期設定です。キャビンかゲームの設定で変更できます。</p><div class="tec" id="tk"></div></div></div>
+<div class="band"><div class="in"><h2>導入に必要なもの</h2><p>クライアントとサーバーの両方に必要です。</p><table style="margin-top:14px"><thead><tr><th>Minecraft</th><th>Loader</th><th>Create</th><th>Curios</th></tr></thead><tbody><tr><td>1.21.1</td><td>NeoForge 21.1.235+</td><td>6.0.10</td><td>9.5.1+</td></tr><tr><td>1.20.1</td><td>Forge 47.1.3+</td><td>6.0.8</td><td>5.4.0+</td></tr></tbody></table><p class="soft">1.20.1にはウィンドチャージがないため、発射できません。</p><p class="soft">MOD本体の対応言語は英語、ポルトガル語、スペイン語です。</p></div></div>
+</section></main>
+<style>
+#donate{background:#5b2a17}footer{background:var(--deep);padding:28px 0 40px;font-size:15px}footer .lg{display:flex;flex-wrap:wrap;gap:4px 18px}footer a{color:var(--ink)}
+header .in{justify-content:space-between;align-items:center;flex-wrap:nowrap}.mark{white-space:nowrap}.mark{font:600 clamp(19px,5.4vw,25px)/1.1 "Pixelify Sans",Barlow,sans-serif;color:var(--ink);text-decoration:none}select{font:600 16px Barlow,sans-serif;min-height:44px;padding:6px 10px;border:2px solid #373737;background:#e3e3e3;color:var(--gink);width:150px}.sel{flex:none}.vh{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+</style>
+<div class="band" id="donate"><div class="in"><h2>MODを気に入りましたか？</h2><p>寄付は今後のアップデートの支えになります。</p><div class="row cta"><a class="op go" href="https://www.patreon.com/the_steel_soul">Patreonで支援する</a></div></div></div>
+<footer><div class="in"><p>ブラジル人が作ったMOD</p><p class="lg"><a hreflang="en" lang="en" href="../">English</a><a hreflang="pt-BR" lang="pt-BR" href="../pt/">Português</a><a hreflang="es" lang="es" href="../es/">Español</a><a hreflang="zh-CN" lang="zh-CN" href="../zh/">简体中文</a><a hreflang="de" lang="de" href="../de/">Deutsch</a><a hreflang="fr" lang="fr" href="../fr/">Français</a><a hreflang="ja" lang="ja" href="../ja/">日本語</a><a hreflang="hi" lang="hi" href="../hi/">हिन्दी</a></p><p class="soft">独立したアドオンです。Create開発チームの制作ではありません。</p><p class="soft" lang="en">NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</p></div></footer>
+<script src="../assets/dados.js"></script><script src="guia.js"></script><script src="../assets/three.min.js"></script><script src="traje.js"></script>
+</body></html>
