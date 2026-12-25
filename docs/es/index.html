@@ -39,7 +39,7 @@ header{background:var(--deep)}header .in{display:flex;align-items:baseline;gap:4
 nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;padding:11px 14px;min-height:46px}nav a[aria-current]{background:var(--brass);color:#26180a}nav a:focus-visible{outline-offset:-4px}
 </style>
 <div class="top"><header><div class="in"><a class="mark" href="#home">Create: Elixir Gear</a><p class="feito"><svg viewBox="0 0 20 14" aria-hidden="true"><path fill="#009b3a" d="M0 0h20v14H0z"/><path fill="#fedf00" d="M10 1.7 18.3 7 10 12.3 1.7 7z"/><circle cx="10" cy="7" r="3.5" fill="#002776"/><path d="M6.8 6.1a8 8 0 0 1 6.5 2.3" fill="none" stroke="#fff" stroke-width=".55"/></svg><span>Hecho por un brasileño</span></p><label class="sel"><span class="vh">Idioma</span><select id="lang"><option value="en" data-u="../">English</option><option value="pt" data-u="../pt/">Português</option><option value="es" data-u="../es/" selected>Español</option><option value="zh" data-u="../zh/">简体中文</option><option value="de" data-u="../de/">Deutsch</option><option value="fr" data-u="../fr/">Français</option><option value="ja" data-u="../ja/">日本語</option><option value="hi" data-u="../hi/">हिन्दी</option></select></label></div></header>
-<nav aria-label="Secciones"><div class="in"><a href="#home">Inicio</a><a href="#suit">Traje 3D</a><a href="#videos">Animaciones</a><a href="#parts">Piezas</a><a href="#crafting">Recetas</a><a href="#rules">Reglas</a><a href="#how">Cómo funciona</a></div></nav></div>
+<nav aria-label="Secciones"><div class="in"><a href="#home">Inicio</a><a href="#suit">Traje 3D</a><a href="#videos">Animaciones</a><a href="#sounds">Sonidos</a><a href="#parts">Piezas</a><a href="#crafting">Recetas</a><a href="#rules">Reglas</a><a href="#how">Cómo funciona</a></div></nav></div>
 <main>
 <style>
 .hero{position:relative;background:#1a1410 url(../assets/oficina.jpg) 50% 42%/cover;min-height:min(78vh,720px);display:flex;align-items:center}.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#120d0af0,#120d0ab0 42%,#120d0a00 68%)}
@@ -85,6 +85,11 @@ input[type=range]{width:100%;height:44px;margin:0;accent-color:#a5661f}label.op{
 <div class="band"><div class="in"><h2>Todo grabado dentro del juego</h2><p class="soft">Toca un vídeo para pausarlo.</p><div class="vids" id="v1"></div></div></div>
 <div class="band deep"><div class="in"><h2>En el mundo</h2><div class="vids dois" id="v2"></div></div></div>
 </section>
+
+<section id="sounds" hidden>
+<div class="band"><div class="in"><h2>Escucha el traje</h2><p class="soft">El mod usa los sonidos de Minecraft y de Create.</p><div class="vids" id="v3"></div></div></div>
+</section>
+
 
 <style>
 .peca{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:20px 36px;align-items:center}.peca video{aspect-ratio:1;object-fit:cover}

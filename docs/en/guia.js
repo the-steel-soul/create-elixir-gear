@@ -58,7 +58,9 @@ $('#tk').innerHTML=[...AM.map((a,i)=>[a[1],`${F('Ampoule {0}',i+1)}<br><span cla
 // vídeos: tocam só quando aparecem
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const io=new IntersectionObserver(l=>l.forEach(({target:v,isIntersecting:on})=>{if(!on)v.pause();else if(!still&&!v.dataset.stop)v.play().catch(()=>{})}),{rootMargin:'60px'});
-$$('video').forEach(v=>{io.observe(v);v.onclick=()=>{v.dataset.stop=v.paused?'':'1';v.paused?v.play().catch(()=>{}):v.pause()}});
+$$('video:not(.som)').forEach(v=>{io.observe(v);v.onclick=()=>{v.dataset.stop=v.paused?'':'1';v.paused?v.play().catch(()=>{}):v.pause()}});
+$('#v3').innerHTML=[['injecao','Injection','A short piston and steam with each potion.'],['recarga','Shot','The shot of Create’s Potato Cannon.'],['cabine','Cabin','Iron door, piston and steam, going in and coming out.'],['sem-pressao','No air','Two good injections. Then the air runs out: a dry click and a hiss.'],['batata','Potato cloud','The shot of Create’s Potato Cannon.']].map(([v,n,t])=>`<div><video class="som" src="${A}som-${v}.mp4" poster="${A}${v}.jpg" controls playsinline preload="none" aria-label="${n}"></video><h3>${n}</h3><p>${t}</p></div>`).join('');
+const comSom=$$('video.som');comSom.forEach(v=>v.onplay=()=>comSom.forEach(o=>o!=v&&o.pause()));addEventListener('aba',()=>comSom.forEach(v=>v.pause()));
 // abas
 const abas=$$('main>section'),links=$$('nav a');
 const abre=()=>{const id=abas.some(s=>s.id==location.hash.slice(1))?location.hash.slice(1):'home';abas.forEach(s=>s.hidden=s.id!=id);links.forEach(a=>{if(a.hash=='#'+id){a.setAttribute('aria-current','page');const p=a.parentNode;p.scrollLeft=a.offsetLeft-p.offsetLeft-p.clientWidth/2+a.offsetWidth/2}else a.removeAttribute('aria-current')});dispatchEvent(new Event('aba'))};

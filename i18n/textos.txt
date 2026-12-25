@@ -2483,3 +2483,66 @@ Von der Schulter erzeugt die Giftige Kartoffel 5 Sekunden lang eine Giftwolke vo
 Depuis l’épaule, la pomme de terre empoisonnée crée un nuage de poison de 3x3 blocs pendant 5 secondes. Il vous empoisonne aussi.
 肩から撃った青くなったジャガイモは、3x3ブロックの毒の雲を5秒間作ります。自分も毒を受けます。
 कंधे से दागा ज़हरीला आलू 5 सेकंड के लिए 3x3 ब्लॉक का ज़हरीला बादल बनाता है। उससे आपको भी ज़हर लगता है।
+
+Sons
+Sounds
+Sonidos
+音效
+Klänge
+Sons
+サウンド
+आवाज़ें
+
+Ouça o traje
+Hear the suit
+Escucha el traje
+聆听外骨骼
+So klingt der Anzug
+Écoutez la combinaison
+スーツの音を聴く
+सूट को सुनें
+
+O mod usa os sons do Minecraft e do Create.
+The mod uses the sounds of Minecraft and Create.
+El mod usa los sonidos de Minecraft y de Create.
+本模组使用 Minecraft 与 Create 的音效。
+Die Mod nutzt die Klänge von Minecraft und Create.
+Le mod utilise les sons de Minecraft et de Create.
+このMODはMinecraftとCreateのサウンドを使っています。
+यह मॉड Minecraft और Create की आवाज़ें इस्तेमाल करता है।
+
+Pistão curto e vapor em cada poção.
+A short piston and steam with each potion.
+Un pistón corto y vapor con cada poción.
+每次注射都有短促的活塞声和蒸汽声。
+Ein kurzer Kolben und Dampf bei jedem Trank.
+Un piston bref et de la vapeur à chaque potion.
+ポーションごとに短いピストン音と蒸気音。
+हर पोशन पर छोटा पिस्टन और भाप।
+
+O disparo do Canhão de Batatas do Create.
+The shot of Create’s Potato Cannon.
+El disparo del lanzapatatas de Create.
+Create 土豆加农炮的射击声。
+Der Schuss der Kartoffelkanone aus Create.
+Le tir du canon à patates de Create.
+Createのポテトキャノンの発射音。
+Create की आलू तोप का शॉट।
+
+Porta de ferro, pistão e vapor, na entrada e na saída.
+Iron door, piston and steam, going in and coming out.
+Puerta de hierro, pistón y vapor, al entrar y al salir.
+进出时有铁门、活塞和蒸汽声。
+Eisentür, Kolben und Dampf beim Betreten und Verlassen.
+Porte en fer, piston et vapeur, à l’entrée et à la sortie.
+出入りで鉄のドア、ピストン、蒸気の音。
+आते-जाते लोहे का दरवाज़ा, पिस्टन और भाप।
+
+Duas injeções certas. Depois o ar acaba: clique seco e chiado.
+Two good injections. Then the air runs out: a dry click and a hiss.
+Dos inyecciones buenas. Luego se acaba el aire: un clic seco y un siseo.
+两次注射成功，随后气压耗尽：干涩的咔嗒声和嘶嘶声。
+Zwei Injektionen klappen. Dann ist die Luft weg: ein trockenes Klicken und Zischen.
+Deux injections réussies. Puis l’air manque : un clic sec et un sifflement.
+2回は注入成功。その後は空気切れで、カチッという音とシューという音。
+दो इंजेक्शन सही। फिर हवा खत्म: सूखी क्लिक और फुसफुसाहट।

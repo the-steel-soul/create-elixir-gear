@@ -58,7 +58,9 @@ $('#tk').innerHTML=[...AM.map((a,i)=>[a[1],`${F('ऐम्पूल {0}',i+1)}<b
 // vídeos: tocam só quando aparecem
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const io=new IntersectionObserver(l=>l.forEach(({target:v,isIntersecting:on})=>{if(!on)v.pause();else if(!still&&!v.dataset.stop)v.play().catch(()=>{})}),{rootMargin:'60px'});
-$$('video').forEach(v=>{io.observe(v);v.onclick=()=>{v.dataset.stop=v.paused?'':'1';v.paused?v.play().catch(()=>{}):v.pause()}});
+$$('video:not(.som)').forEach(v=>{io.observe(v);v.onclick=()=>{v.dataset.stop=v.paused?'':'1';v.paused?v.play().catch(()=>{}):v.pause()}});
+$('#v3').innerHTML=[['injecao','इंजेक्शन','हर पोशन पर छोटा पिस्टन और भाप।'],['recarga','शॉट','Create की आलू तोप का शॉट।'],['cabine','केबिन','आते-जाते लोहे का दरवाज़ा, पिस्टन और भाप।'],['sem-pressao','हवा नहीं','दो इंजेक्शन सही। फिर हवा खत्म: सूखी क्लिक और फुसफुसाहट।'],['batata','आलू का बादल','Create की आलू तोप का शॉट।']].map(([v,n,t])=>`<div><video class="som" src="${A}som-${v}.mp4" poster="${A}${v}.jpg" controls playsinline preload="none" aria-label="${n}"></video><h3>${n}</h3><p>${t}</p></div>`).join('');
+const comSom=$$('video.som');comSom.forEach(v=>v.onplay=()=>comSom.forEach(o=>o!=v&&o.pause()));addEventListener('aba',()=>comSom.forEach(v=>v.pause()));
 // abas
 const abas=$$('main>section'),links=$$('nav a');
 const abre=()=>{const id=abas.some(s=>s.id==location.hash.slice(1))?location.hash.slice(1):'home';abas.forEach(s=>s.hidden=s.id!=id);links.forEach(a=>{if(a.hash=='#'+id){a.setAttribute('aria-current','page');const p=a.parentNode;p.scrollLeft=a.offsetLeft-p.offsetLeft-p.clientWidth/2+a.offsetWidth/2}else a.removeAttribute('aria-current')});dispatchEvent(new Event('aba'))};
