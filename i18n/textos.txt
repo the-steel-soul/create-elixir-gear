@@ -225,23 +225,23 @@ Un mod indépendant, créé au Brésil pour les joueurs du monde entier.
 ブラジルで生まれた、世界中のプレイヤーのための個人制作MODです。
 एक स्वतंत्र मॉड, जो दुनिया भर के खिलाड़ियों के लिए ब्राज़ील में बना है।
 
-Gostou do mod?
-Enjoying the mod?
-¿Te gusta el mod?
-喜欢这个模组吗？
-Gefällt dir die Mod?
-Le mod vous plaît ?
-MODを気に入りましたか？
-मॉड पसंद आया?
+Um produtor independente, com a comunidade
+An independent creator, with the community
+Un creador independiente, con la comunidad
+独立作者，与社区同行
+Ein unabhängiger Entwickler, mit der Community
+Un créateur indépendant, avec la communauté
+コミュニティと歩む個人制作
+समुदाय के साथ एक स्वतंत्र निर्माता
 
-A sua doação ajuda a manter as atualizações.
-Your donation helps keep the updates coming.
-Tu donación ayuda a mantener las actualizaciones.
-你的捐助将帮助模组持续更新。
-Deine Spende hilft, dass weitere Updates erscheinen.
-Votre don aide à poursuivre les mises à jour.
-寄付は今後のアップデートの支えになります。
-आपके सहयोग से अपडेट आते रहते हैं।
+The Steel Soul faz mods de Minecraft por conta própria, sem estúdio nem empresa por trás. A gente conta com a comunidade, e o seu apoio faz toda a diferença.
+The Steel Soul makes Minecraft mods on his own, without a studio or a publisher. We count on the community, and your support makes all the difference.
+The Steel Soul hace mods de Minecraft por su cuenta, sin estudio ni empresa detrás. Contamos con la comunidad, y tu apoyo marca la diferencia.
+The Steel Soul 独立制作 Minecraft 模组，背后没有工作室或公司。我们依靠社区，你的每一份支持都意义重大。
+The Steel Soul entwickelt Minecraft-Mods unabhängig, ohne Studio oder Firma. Wir zählen auf die Community, und deine Unterstützung macht den Unterschied.
+The Steel Soul crée des mods Minecraft en indépendant, sans studio ni éditeur. Nous comptons sur la communauté, et votre soutien change tout.
+The Steel Soulは、スタジオや会社に頼らず個人でMinecraftのModを作っています。支えはコミュニティのみなさんです。応援が大きな力になります。
+The Steel Soul बिना किसी स्टूडियो या कंपनी के, अपने दम पर Minecraft मॉड बनाता है। हमें समुदाय का भरोसा है, और आपका साथ बहुत मायने रखता है।
 
 Apoiar no Patreon
 Support on Patreon
@@ -249,8 +249,26 @@ Apoyar en Patreon
 在 Patreon 上支持
 Auf Patreon unterstützen
 Soutenir sur Patreon
-Patreonで支援する
-Patreon पर सहयोग दें
+Patreonで応援する
+Patreon पर साथ दें
+
+Discord: em breve
+Discord: coming soon
+Discord: muy pronto
+Discord：即将开放
+Discord: kommt bald
+Discord : bientôt
+Discord:近日公開
+Discord: जल्द आ रहा है
+
+Todos os mods do The Steel Soul
+All mods by The Steel Soul
+Todos los mods de The Steel Soul
+The Steel Soul 的全部模组
+Alle Mods von The Steel Soul
+Tous les mods de The Steel Soul
+The Steel Soulの全Mod
+The Steel Soul के सभी मॉड
 
 Addon independente. Não é feito pela equipe do Create.
 Independent add-on. Not made by the Create team.

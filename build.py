@@ -27,7 +27,7 @@ for l,tag,pre,_ in LG:
     head=f'<link rel="canonical" href="{url(l)}">\n{alt}\n<link rel="icon" href="../assets/icon.png">\n<meta property="og:type" content="website"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{url(l)}"><meta property="og:image" content="{BASE}assets/capa.jpg"><meta name="twitter:card" content="summary_large_image">'
     if l=='ja':head+='\n<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap"><style>h1,h2,h3,.big,.mark{font-family:"Pixelify Sans",DotGothic16,sans-serif!important}</style>'
     if l=='hi':head+='\n<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600&display=swap"><style>body,button,.op,select{font-family:Barlow,"Noto Sans Devanagari",sans-serif!important}h1,h2,h3,.big,.num strong{font-family:"Pixelify Sans","Noto Sans Devanagari",sans-serif!important;line-height:1.3!important}</style>'
-    don=f'<div class="row cta"><a class="op go" href="{html.escape(CFG["donate"])}">{t("Apoiar no Patreon")}</a></div>'
+    don=f'<div class="row cta"><a class="op go" href="{html.escape(CFG["donate"])}">{t("Apoiar no Patreon")}</a><a class="op" href="https://the-steel-soul.github.io/">{t("Todos os mods do The Steel Soul")}</a><span class="breve">{t("Discord: em breve")}</span></div>'
     rev=f'<p>{t("Em análise no CurseForge. O download abre quando for aprovado.")}</p>' if CFG['em_analise'] else ''
     v=dict(lang=tag,title=title,head=head,curseforge=CFG['curseforge'],review=rev,donate=don,
       options=''.join(f'<option value="{k}" data-u="../{"" if k=="en" else k+"/"}"{" selected" if k==l else ""}>{n}</option>' for k,_,_,n in LG),
