@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="hi"><head><meta charset="utf-8"><title>Create: Elixir Gear | Minecraft मॉड गाइड</title>
+<meta name="description" content="Create के लिए एक स्टीमपंक एक्सोस्केलेटन। एक कुंजी से पोशन इंजेक्ट करता है, हाथ खाली रखता है और आपके साथ बढ़ता है: तांबा, कांसा और नेदराइट।">
+<link rel="canonical" href="https://the-steel-soul.github.io/create-elixir-gear/hi/">
+<link rel="alternate" hreflang="en" href="https://the-steel-soul.github.io/create-elixir-gear/">
+<link rel="alternate" hreflang="pt-BR" href="https://the-steel-soul.github.io/create-elixir-gear/pt/">
+<link rel="alternate" hreflang="es" href="https://the-steel-soul.github.io/create-elixir-gear/es/">
+<link rel="alternate" hreflang="zh-CN" href="https://the-steel-soul.github.io/create-elixir-gear/zh/">
+<link rel="alternate" hreflang="de" href="https://the-steel-soul.github.io/create-elixir-gear/de/">
+<link rel="alternate" hreflang="fr" href="https://the-steel-soul.github.io/create-elixir-gear/fr/">
+<link rel="alternate" hreflang="ja" href="https://the-steel-soul.github.io/create-elixir-gear/ja/">
+<link rel="alternate" hreflang="hi" href="https://the-steel-soul.github.io/create-elixir-gear/hi/">
+<link rel="alternate" hreflang="x-default" href="https://the-steel-soul.github.io/create-elixir-gear/">
+<link rel="icon" href="../assets/icon.png">
+<meta property="og:type" content="website"><meta property="og:title" content="Create: Elixir Gear | Minecraft मॉड गाइड"><meta property="og:description" content="Create के लिए एक स्टीमपंक एक्सोस्केलेटन। एक कुंजी से पोशन इंजेक्ट करता है, हाथ खाली रखता है और आपके साथ बढ़ता है: तांबा, कांसा और नेदराइट।"><meta property="og:url" content="https://the-steel-soul.github.io/create-elixir-gear/hi/"><meta property="og:image" content="https://the-steel-soul.github.io/create-elixir-gear/assets/capa.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600&display=swap"><style>body,button,.op,select{font-family:Barlow,"Noto Sans Devanagari",sans-serif!important}h1,h2,h3,.big,.num strong{font-family:"Pixelify Sans","Noto Sans Devanagari",sans-serif!important;line-height:1.3!important}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;600&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#174a59;--deep:#0f3540;--ink:#f1f7f4;--soft:#bdd6d8;--line:#3a7383;--brass:#f5cd6b;--red:#ff8463;--gui:#c6c6c6;--gink:#26282a}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Pixelify Sans",Barlow,sans-serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:34px}h2{font-size:clamp(32px,6vw,42px)}h3{font-size:23px}p{margin:8px 0 0;max-width:64ch}
+.in{max-width:1240px;margin:auto;padding:0 18px}.band{padding:38px 0}.deep{background:var(--deep)}.soft{color:var(--soft)}
+img,video{display:block;max-width:100%}video{width:100%;height:auto;background:var(--deep)}
+button,.op{font:600 16px/1.2 Barlow,sans-serif;min-height:44px;padding:8px 14px;border:2px solid #373737;background:#e3e3e3;color:var(--gink);cursor:pointer;box-shadow:inset -2px -2px #8b8b8b,inset 2px 2px #fff}
+button[aria-pressed=true]{background:var(--brass);box-shadow:inset -2px -2px #b47f2a,inset 2px 2px #fff1be}
+:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px}.gui{background:var(--gui);color:var(--gink);padding:18px;box-shadow:inset 3px 3px #fff,inset -3px -3px #555}
+.i{display:inline-block;flex:none;width:48px;height:48px;background:url(../assets/icones.png) no-repeat;background-size:800% 500%;image-rendering:pixelated}
+table{border-collapse:collapse;width:100%}td,th{text-align:start;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--soft);font-weight:500}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding:8px 0;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}.stack td:first-child{font-weight:600}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--deep)}header .in{display:flex;align-items:baseline;gap:4px 14px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}header p{margin:0}.feito{display:flex;align-items:center;gap:8px;margin-left:auto!important;font-weight:600;line-height:1.2}.feito svg{flex:none;width:27px;height:auto}@media(max-width:600px){header .in{display:grid!important;grid-template-columns:minmax(0,1fr) auto;gap:3px 12px!important}.feito{grid-row:2;margin-left:0!important;font-size:15px}:lang(de) .feito,:lang(fr) .feito{font-size:13px;gap:6px}.feito svg{width:21px}.sel{grid-area:1/2/3/3}.sel select{width:122px}.mark,.feito span{white-space:nowrap}.mark{font-size:20px!important}}
+.top{position:sticky;top:0;z-index:5}html{scroll-padding-top:120px}nav{background:var(--deep);border-bottom:4px solid var(--brass)}nav .in{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;padding:11px 14px;min-height:46px}nav a[aria-current]{background:var(--brass);color:#26180a}nav a:focus-visible{outline-offset:-4px}
+</style>
+<div class="top"><header><div class="in"><a class="mark" href="#home">Create: Elixir Gear</a><p class="feito"><svg viewBox="0 0 20 14" aria-hidden="true"><path fill="#009b3a" d="M0 0h20v14H0z"/><path fill="#fedf00" d="M10 1.7 18.3 7 10 12.3 1.7 7z"/><circle cx="10" cy="7" r="3.5" fill="#002776"/><path d="M6.8 6.1a8 8 0 0 1 6.5 2.3" fill="none" stroke="#fff" stroke-width=".55"/></svg><span>एक ब्राज़ीलियाई ने बनाया</span></p><label class="sel"><span class="vh">भाषा</span><select id="lang"><option value="en" data-u="../">English</option><option value="pt" data-u="../pt/">Português</option><option value="es" data-u="../es/">Español</option><option value="zh" data-u="../zh/">简体中文</option><option value="de" data-u="../de/">Deutsch</option><option value="fr" data-u="../fr/">Français</option><option value="ja" data-u="../ja/">日本語</option><option value="hi" data-u="../hi/" selected>हिन्दी</option></select></label></div></header>
+<nav aria-label="सेक्शन"><div class="in"><a href="#home">होम</a><a href="#suit">3D सूट</a><a href="#videos">एनिमेशन</a><a href="#parts">पुर्ज़े</a><a href="#crafting">क्राफ़्टिंग</a><a href="#rules">नियम</a><a href="#how">यह कैसे काम करता है</a></div></nav></div>
+<main>
+<style>
+.hero{position:relative;background:#1a1410 url(../assets/oficina.jpg) 50% 42%/cover;min-height:min(78vh,720px);display:flex;align-items:center}.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#120d0af0,#120d0ab0 42%,#120d0a00 68%)}
+.hero .in{position:relative;width:100%;padding-top:36px;padding-bottom:36px}.hero h1 img{width:min(420px,78vw);height:auto}.hero .big{font:600 clamp(24px,3.4vw,32px)/1.18 "Pixelify Sans",Barlow,sans-serif;max-width:17em;margin-top:22px;text-wrap:balance}.hero p{max-width:34em}
+.cta{margin-top:22px}a.op{display:inline-flex;align-items:center;text-decoration:none}a.op.go{background:var(--brass);box-shadow:inset -2px -2px #b47f2a,inset 2px 2px #fff1be}
+.tri{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:30px 24px}.tri img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}.tri h2{font-size:27px;margin-top:14px}.tri p{margin-top:6px}
+.br{background:#0b7a43}.br .in{display:flex;flex-wrap:wrap;align-items:center;gap:20px 30px}.br svg{flex:none;width:150px;height:auto}.br div div{flex:1 1 300px}
+@media(max-width:700px){.hero{background-size:auto 400px;background-position:88% 0;background-repeat:no-repeat;align-items:flex-end}.hero::before{background:linear-gradient(#1a141000 230px,#1a1410 390px)}.hero .in{padding-top:290px}.hero h1 img{width:min(270px,66vw)}}
+</style>
+<section id="home">
+<div class="hero"><div class="in"><h1><img src="../assets/logo.png" width="1080" height="792" alt="Create: Elixir Gear"></h1><p class="big">छह पोशन, हर एक की अपनी कुंजी। हर कंधे पर एक लॉन्चर। सब कुछ हवा से चलता है।</p><p>Create के लिए एक स्टीमपंक एक्सोस्केलेटन। एक कुंजी से पोशन इंजेक्ट करता है, हाथ खाली रखता है और आपके साथ बढ़ता है: तांबा, कांसा और नेदराइट।</p><div class="row cta"><a class="op go" href="https://www.curseforge.com/minecraft/mc-mods/create-elixir-gear">CurseForge से डाउनलोड करें</a><a class="op" href="#suit">3D में देखें</a><a class="op" href="#donate">मॉड को सहयोग दें</a></div><p>CurseForge पर समीक्षा जारी है। मंज़ूरी मिलते ही डाउनलोड खुल जाएगा।</p><p class="soft">Minecraft 1.21.1 (NeoForge), 1.20.1 (Forge)</p></div></div>
+<div class="band"><div class="in tri">
+<div><img src="../assets/g-injecao.jpg" width="1280" height="720" alt="इंजेक्शन"><h2>एक कुंजी, एक पोशन</h2><p>शरीर पर छह तक ऐम्पूल। पिस्टन दबाता है, असर शुरू होता है और आपका हाथ तलवार पर ही रहता है।</p></div>
+<div><img src="../assets/g-lancador.jpg" width="1280" height="720" alt="शॉट"><h2>दोनों कंधे हथियारबंद</h2><p>स्प्लैश पोशन, पर्ल, फ़ायर चार्ज और आतिशबाज़ी। वाइज़र दिखाता है कि निशाना कहाँ लगेगा।</p></div>
+<div><img src="../assets/g-cabine.jpg" width="1280" height="720" alt="केबिन"><h2>Create की ताकत</h2><p>केबिन में जाएँ, शाफ़्ट जोड़ें और टैंक भरें। सूट वहीं पहना और लोड किया जाता है।</p></div></div></div>
+<div class="band br"><div class="in"><svg viewBox="0 0 20 14" role="img" aria-label="ब्राज़ील"><path fill="#009b3a" d="M0 0h20v14H0z"/><path fill="#fedf00" d="M10 1.7 18.3 7 10 12.3 1.7 7z"/><circle cx="10" cy="7" r="3.5" fill="#002776"/><path d="M6.8 6.1a8 8 0 0 1 6.5 2.3" fill="none" stroke="#fff" stroke-width=".55"/></svg><div><h2>एक ब्राज़ीलियाई ने बनाया</h2><p>एक स्वतंत्र मॉड, जो दुनिया भर के खिलाड़ियों के लिए ब्राज़ील में बना है।</p></div></div></div>
+</section>
+
+
+<style>
+#suit{display:grid;grid-template-columns:minmax(0,1fr) 400px}
+#palco{position:relative;min-height:max(430px,min(78vh,760px));background:linear-gradient(#ffffff12 1px,transparent 1px) 0 0/32px 32px,linear-gradient(90deg,#ffffff12 1px,transparent 1px) 0 0/32px 32px,var(--bg);cursor:grab;touch-action:pan-y}
+#palco canvas{position:absolute;inset:0;width:100%;height:100%}#dica{position:absolute;left:18px;bottom:12px;margin:0;color:var(--soft);font-size:15px;pointer-events:none}
+#suit .gui{display:flex;flex-direction:column;gap:15px}#suit b{display:block;margin-bottom:6px;font-weight:600}#info{min-height:104px}#info p{margin-top:4px}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:#a5661f}label.op{display:inline-flex;align-items:center;gap:8px}input[type=checkbox]{width:20px;height:20px;accent-color:#a5661f;margin:0}
+@media(max-width:900px){#suit{grid-template-columns:minmax(0,1fr)}#palco{position:sticky;top:110px;z-index:2;height:42vh;min-height:270px}}
+</style>
+<section id="suit" hidden>
+<div id="palco" role="img" aria-label="एक्सोस्केलेटन का 3D मॉडल। घुमाने के लिए खींचें।"><p id="dica">घुमाने के लिए खींचें</p></div>
+<div class="gui">
+<div id="info" aria-live="polite"><h3>पूरा सूट</h3><p>सात पुर्ज़े: एक छाती पर, एक कमर पर, दो पैरों पर, दो कंधों पर और एक सिर पर।</p></div>
+<div><b>देखें</b><div class="row" id="ver"></div></div>
+<div><b>धातु</b><div class="row" id="metal"></div></div>
+<div><label for="sep"><b style="margin:0">पुर्ज़े अलग करें</b></label><input id="sep" type="range" min="0" max="100" value="0"></div>
+<div><b>एनिमेट करें</b><div class="row"><button id="inj">इंजेक्ट करें</button><button id="tir">दायाँ दागें</button><button id="esq">बायाँ दागें</button><button id="ar" aria-pressed="false">हवा नहीं</button><label class="op"><input type="checkbox" id="corpo" checked>शरीर</label></div><p style="font-size:15px">कीबोर्ड पर गेम वाली कुंजियाँ यहाँ भी चलती हैं: H J K U I O इंजेक्ट करती हैं, Y और N दागती हैं।</p></div>
+</div></section>
+
+<style>
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:34px 24px;margin-top:24px}.vids.dois{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
+.vids h3{margin-top:12px}.vids p{margin-top:4px}.vids video{aspect-ratio:4/5;object-fit:cover}.vids.dois video{aspect-ratio:16/9}
+</style>
+<section id="videos" hidden>
+<div class="band"><div class="in"><h2>सब कुछ गेम के अंदर रिकॉर्ड किया गया</h2><p class="soft">वीडियो रोकने के लिए उस पर टैप करें।</p><div class="vids" id="v1"></div></div></div>
+<div class="band deep"><div class="in"><h2>दुनिया में</h2><div class="vids dois" id="v2"></div></div></div>
+</section>
+
+<style>
+.peca{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:20px 36px;align-items:center}.peca video{aspect-ratio:1;object-fit:cover}
+.peca dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 18px;margin:16px 0}.peca dt{color:var(--soft)}.peca dd{margin:0}
+.slots{display:flex;flex-wrap:wrap;gap:14px}.slots figure{margin:0;text-align:center;font-size:15px}.sl{display:grid;place-items:center;width:68px;height:68px;margin:0 auto 4px;background:#8b8b8b;box-shadow:inset 3px 3px #373737,inset -3px -3px #fff}
+@media(max-width:700px){.peca{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="parts" hidden><div id="pl"></div>
+<div class="band"><div class="in"><h2>चार रूप</h2><p>तांबा, ऑक्सीकृत तांबा, कांसा और नेदराइट। इन्हें मिला सकते हैं: हर पुर्ज़े की अपनी धातु होती है।</p><img style="margin-top:20px" src="../assets/metais.jpg" width="1600" height="900" alt="तांबे, ऑक्सीकृत तांबे, कांसे और नेदराइट में सूट"></div></div></section>
+
+<style>
+#rc{display:grid;gap:22px;margin-top:22px}.et{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,280px);gap:18px 28px;align-items:center}
+.gr{display:grid;justify-content:center;grid-auto-rows:auto}.ce{width:min(56px,11.2vw);aspect-ratio:1;display:grid;place-items:center}.ce.on{background:#8b8b8b;box-shadow:inset 2px 2px #373737,inset -2px -2px #fff}.ce .i{width:82%;height:82%}
+.mat{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:2px}.mat li{display:flex;align-items:center;gap:10px}.mat .i{width:32px;height:32px}
+.forja{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;font-size:26px}
+#rs button{display:flex;align-items:center;gap:8px}#rs .i{width:32px;height:32px}.gui h3+p{margin-top:4px}
+#tot{grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:8px 20px;margin:18px 0}
+@media(max-width:720px){.et{grid-template-columns:minmax(0,1fr)}.et>div:first-child{order:1}.gui{padding:14px}}
+</style>
+<section id="crafting" hidden><div class="band"><div class="in"><h2>चुनें कि क्या बनाना है</h2><p>सब कुछ Create के मैकेनिकल क्राफ़्टर में तांबे से शुरू होता है। धातु बदलने पर भी पोशन, गोला-बारूद और एनचांटमेंट पुर्ज़े में बने रहते हैं।</p><div class="row" id="rs" style="margin-top:18px"></div><div id="rc"></div></div></div>
+<div class="band deep"><div class="in"><h2>पूरे सूट की सामग्री</h2><p id="tq"></p><div class="row" id="tm" style="margin-top:16px"></div><ul class="mat" id="tot"></ul><p class="soft" id="tn"></p></div></div></section>
+
+<style>
+.sim{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);margin-top:22px}.sim>div:last-child{background:var(--deep);padding:22px}.sim b{display:block;margin:14px 0 6px}.sim b:first-child{margin-top:0}label[for=min]{display:block;padding-top:14px}
+.amp{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;max-width:520px}.amp div{text-align:center;font-size:14px;line-height:1.2}.amp i{display:block;height:84px;border:3px solid var(--line);margin-bottom:6px;background:none}.amp .on i{border-color:var(--brass);background:linear-gradient(transparent 18%,var(--c) 18%)}.amp div:not(.on){color:var(--soft)}
+.num{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:18px;margin-top:22px}.num strong{display:block;font:600 36px/1.05 "Pixelify Sans",Barlow,sans-serif;color:var(--brass)}
+.reg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px 40px;margin-top:22px}.reg ul{margin:8px 0 0;padding-left:20px}.reg li{margin-top:5px}
+@media(max-width:760px){.sim{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){.amp{grid-template-columns:repeat(3,minmax(0,1fr))}.amp i{height:60px}.num strong{font-size:29px}}
+</style>
+<section id="rules" hidden><div class="band"><div class="in"><h2>चेस्ट पीस की धातु ही सब तय करती है</h2><p>बदलकर देखें कि क्या खुलता है। हिसाब में सभी पुर्ज़े एक ही धातु के हैं और तांबे का बैकटैंक 900 हवा से भरा है।</p>
+<div class="sim"><div class="gui"><b>चेस्ट पीस</b><div class="row" id="sm"></div><b>एनचांटमेंट</b><label class="op"><input type="checkbox" id="sup" checked>सुपरह्यूमन कैपेसिटी</label><label for="min"><b><span>पोशन की अवधि</span> <span id="mt"></span></b></label><input id="min" type="range" min="1" max="8" value="8"></div>
+<div><div class="amp" id="amp"></div><div class="num" id="num"></div><p id="sn"></p></div></div></div></div>
+<div class="band deep"><div class="in"><h2>सारे नियम</h2><div class="reg">
+<div><h3>इंजेक्शन</h3><ul><li>सिर्फ़ पीने वाले पोशन। हर ऐम्पूल में एक ही पोशन की 8 खुराक आती हैं।</li><li>हर इंजेक्शन में 30 हवा लगती है। नेदराइट के पुर्ज़े से 20।</li><li>दो इंजेक्शन के बीच आधा सेकंड।</li><li>खाली बोतल इन्वेंटरी में लौट आती है।</li><li>ऐम्पूल इस क्रम में खुलते हैं: छाती, बेल्ट, दायाँ पैर, बायाँ पैर।</li></ul></div>
+<div><h3>शोल्डर लॉन्चर</h3><ul><li>यह सिर्फ़ कांसे या नेदराइट के चेस्ट पीस के साथ दागता है।</li><li>कांसे में 8 और नेदराइट में 16 शॉट, लॉन्चर की अपनी धातु के हिसाब से।</li><li>स्प्लैश और लिंगरिंग पोशन, एंडर पर्ल, फ़ायर चार्ज, विंड चार्ज, स्नोबॉल और आतिशबाज़ी के रॉकेट दागता है।</li><li>हर शॉट में 15 हवा लगती है। नेदराइट के लॉन्चर से 10। रीलोड में एक सेकंड।</li></ul></div>
+<div><h3>आलू तोप</h3><ul><li>Create की तोप कंधे के स्लॉट में लग जाती है।</li><li>किसी भी चेस्ट पीस के साथ चलती है, या उसके बिना भी।</li><li>इन्वेंटरी का गोला-बारूद इस्तेमाल करती है। नुकसान, रीलोड और हवा Create वाले ही हैं।</li></ul></div>
+<div><h3>नेदराइट</h3><ul><li>इंजेक्ट किए पोशन 50% ज़्यादा देर चलते हैं। हीलिंग जैसे तुरंत असर वाले पोशन नहीं बदलते।</li><li>एक तिहाई कम हवा खर्च करता है।</li><li>आइटम आग या लावा में नहीं जलता।</li></ul></div>
+<div><h3>ऑक्सीकृत तांबा</h3><ul><li>यह सिर्फ़ रूप है। इसे तांबा ही माना जाता है।</li><li>सिर्फ़ तांबे के पुर्ज़े ऑक्सीकृत होते हैं। ऑक्सीकृत करने के लिए पानी की बाल्टी, साफ़ करने के लिए सैंडपेपर।</li></ul></div>
+<div><h3>हवा नहीं</h3><ul><li>न कुछ इंजेक्ट होता है, न कुछ दगता है।</li><li>लॉन्चर झुक जाते हैं, लेंस बुझ जाता है और धुआँ निकलता है।</li><li>क्रिएटिव मोड में हवा खर्च नहीं होती।</li></ul></div>
+</div></div></div>
+<div class="band"><div class="in"><h2>सर्वर सेटिंग</h2><p>ये हर वर्ल्ड के लिए अलग होती हैं। नीचे डिफ़ॉल्ट मान हैं।</p><table class="stack" id="cfg" style="margin-top:14px"><thead><tr><th>सेटिंग</th><th>मान</th><th>यह क्या करती है</th></tr></thead><tbody></tbody></table></div></div></section>
+
+<style>
+.passos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:24px;margin:22px 0 0;padding:0;list-style:none}.passos .sl{margin:0 0 12px}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px 40px;align-items:center}@media(max-width:760px){.duo{grid-template-columns:minmax(0,1fr)}}
+.tec{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px 20px;max-width:900px;margin-top:20px}.tec div{display:flex;align-items:center;gap:12px}kbd{flex:none;font:600 22px/1 "Pixelify Sans",Barlow,sans-serif;display:grid;place-items:center;width:46px;height:46px;background:#e3e3e3;color:var(--gink);box-shadow:inset -3px -4px #8b8b8b,inset 2px 2px #fff}
+</style>
+<section id="how" hidden>
+<div class="band"><div class="in"><h2>शुरुआत से पहले शॉट तक</h2><ol class="passos" id="ps"></ol></div></div>
+<div class="band deep"><div class="in duo"><video src="../assets/cabine.mp4" poster="../assets/cabine.jpg" width="560" height="720" muted loop playsinline preload="none" style="max-height:560px;object-fit:contain" aria-label="खिलाड़ी केबिन में जाता है, दरवाज़ा बंद होता है, भाप निकलती है और वह बाहर आता है"></video><div><h2>केबिन के बारे में</h2><p>दो ब्लॉक ऊँचा और एक चौड़ा। राइट-क्लिक करें: दरवाज़ा खुलता है, आप अंदर जाते हैं, वह बंद होता है और स्क्रीन आती है। स्क्रीन बंद करते ही आप बाहर आ जाते हैं।</p><p>Create का शाफ़्ट पीछे से जुड़ता है। घूमने से हवा दबती है: केबिन 1,800 तक जमा करता है और अंदर खड़े खिलाड़ी का टैंक भरता है।</p><p>जितना तेज़ घुमाव, उतनी जल्दी भराई: 64 RPM पर 900 का टैंक करीब 30 सेकंड लेता है। भंडार भरा हो तो 1 से 2 सेकंड।</p><p>हॉपर केबिन में पोशन और गोला-बारूद डालते हैं। जो आप पहले से लिए हैं उसे केबिन पूरा भरता है, पर नया पोशन नहीं चुनता।</p><p>हरी बत्ती: खाली। लाल बत्ती: भरा हुआ। एक बार में एक खिलाड़ी।</p></div></div></div>
+<div class="band"><div class="in duo"><div><h2>स्क्रीन</h2><p>पुर्ज़े किनारों पर, उनके पास ऐम्पूल और गोला-बारूद, बीच में घूमता सूट और नीचे गेम की इन्वेंटरी।</p><p>Shift और क्लिक से हर चीज़ सही जगह जाती है। शॉर्टकट बदलने के लिए कुंजी पर क्लिक करें; वह पहले से इस्तेमाल में हो तो स्क्रीन बता देती है।</p><p>बंद वाल्व का मतलब है कि चेस्ट पीस उस ऐम्पूल तक नहीं पहुँचता। उसमें पोशन नहीं जाता। पहले से पोशन हो तो वह गहरा दिखता है और एक क्लिक से निकल आता है।</p></div><video src="../assets/tela.mp4" poster="../assets/tela.jpg" width="960" height="864" muted loop playsinline preload="none" aria-label="नेदराइट सूट के साथ केबिन की स्क्रीन"></video></div></div>
+<div class="band deep"><div class="in"><h2>कुंजियाँ</h2><p>ये डिफ़ॉल्ट हैं। इन्हें केबिन में या गेम के विकल्पों में बदल सकते हैं।</p><div class="tec" id="tk"></div></div></div>
+<div class="band"><div class="in"><h2>इंस्टॉल करने के लिए</h2><p>क्लाइंट और सर्वर, दोनों पर।</p><table style="margin-top:14px"><thead><tr><th>Minecraft</th><th>Loader</th><th>Create</th><th>Curios</th></tr></thead><tbody><tr><td>1.21.1</td><td>NeoForge 21.1.235+</td><td>6.0.10</td><td>9.5.1+</td></tr><tr><td>1.20.1</td><td>Forge 47.1.3+</td><td>6.0.8</td><td>5.4.0+</td></tr></tbody></table><p class="soft">1.20.1 में विंड चार्ज नहीं होता, इसलिए वहाँ लॉन्चर उसे नहीं दागता।</p><p class="soft">मॉड खुद अंग्रेज़ी, पुर्तगाली और स्पेनिश में है।</p></div></div>
+</section></main>
+<style>
+#donate{background:#5b2a17}footer{background:var(--deep);padding:28px 0 40px;font-size:15px}footer .lg{display:flex;flex-wrap:wrap;gap:4px 18px}footer a{color:var(--ink)}
+header .in{justify-content:space-between;align-items:center;flex-wrap:nowrap}.mark{white-space:nowrap}.mark{font:600 clamp(19px,5.4vw,25px)/1.1 "Pixelify Sans",Barlow,sans-serif;color:var(--ink);text-decoration:none}select{font:600 16px Barlow,sans-serif;min-height:44px;padding:6px 10px;border:2px solid #373737;background:#e3e3e3;color:var(--gink);width:150px}.sel{flex:none}.vh{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+</style>
+<div class="band" id="donate"><div class="in"><h2>मॉड पसंद आया?</h2><p>आपके सहयोग से अपडेट आते रहते हैं।</p><div class="row cta"><a class="op go" href="https://www.patreon.com/the_steel_soul">Patreon पर सहयोग दें</a></div></div></div>
+<footer><div class="in"><p>एक ब्राज़ीलियाई ने बनाया</p><p class="lg"><a hreflang="en" lang="en" href="../">English</a><a hreflang="pt-BR" lang="pt-BR" href="../pt/">Português</a><a hreflang="es" lang="es" href="../es/">Español</a><a hreflang="zh-CN" lang="zh-CN" href="../zh/">简体中文</a><a hreflang="de" lang="de" href="../de/">Deutsch</a><a hreflang="fr" lang="fr" href="../fr/">Français</a><a hreflang="ja" lang="ja" href="../ja/">日本語</a><a hreflang="hi" lang="hi" href="../hi/">हिन्दी</a></p><p class="soft">स्वतंत्र ऐड-ऑन। इसे Create की टीम ने नहीं बनाया है।</p><p class="soft" lang="en">NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</p></div></footer>
+<script src="../assets/dados.js"></script><script src="guia.js"></script><script src="../assets/three.min.js"></script><script src="traje.js"></script>
+</body></html>
