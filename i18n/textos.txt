@@ -2456,3 +2456,30 @@ Die Werfer heben sich und die Linse leuchtet auf.
 Les lanceurs se relèvent et la lentille s’allume.
 ランチャーが持ち上がり、レンズが点灯します。
 लॉन्चर उठते हैं और लेंस जल उठता है।
+
+Nuvem de batata
+Potato cloud
+Nube de patata
+毒马铃薯云
+Kartoffelwolke
+Nuage de pomme de terre
+ジャガイモの毒雲
+आलू का बादल
+
+Do ombro, a batata venenosa deixa uma nuvem de veneno.
+From the shoulder, a Poisonous Potato leaves a poison cloud.
+Desde el hombro, la patata venenosa deja una nube de veneno.
+从肩部发射的毒马铃薯会留下一片毒云。
+Von der Schulter hinterlässt die Giftige Kartoffel eine Giftwolke.
+Depuis l’épaule, la pomme de terre empoisonnée laisse un nuage de poison.
+肩から撃った青くなったジャガイモは毒の雲を残します。
+कंधे से दागा ज़हरीला आलू ज़हर का बादल छोड़ता है।
+
+Do ombro, a batata venenosa cria uma nuvem de veneno de 3x3 blocos por 5 segundos. Ela também envenena você.
+From the shoulder, a Poisonous Potato makes a 3x3 block poison cloud for 5 seconds. It poisons you too.
+Desde el hombro, la patata venenosa crea una nube de veneno de 3x3 bloques durante 5 segundos. También te envenena a ti.
+从肩部发射的毒马铃薯会生成 3x3 方块的毒云，持续 5 秒。你自己也会中毒。
+Von der Schulter erzeugt die Giftige Kartoffel 5 Sekunden lang eine Giftwolke von 3x3 Blöcken. Sie vergiftet auch dich.
+Depuis l’épaule, la pomme de terre empoisonnée crée un nuage de poison de 3x3 blocs pendant 5 secondes. Il vous empoisonne aussi.
+肩から撃った青くなったジャガイモは、3x3ブロックの毒の雲を5秒間作ります。自分も毒を受けます。
+कंधे से दागा ज़हरीला आलू 5 सेकंड के लिए 3x3 ब्लॉक का ज़हरीला बादल बनाता है। उससे आपको भी ज़हर लगता है।

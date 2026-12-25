@@ -8,7 +8,7 @@ const pick=(el,opts,cur,fn)=>{const d=v=>{el.innerHTML=opts.map(([k,h])=>`<butto
 EG.names={chapa_cobre:'铜板',chapa_ferro:'铁板',chapa_latao:'黄铜板',frasco:'玻璃瓶',pistao:'活塞',cano:'流体管道',couro:'皮革',mecanismo:'精密构件',pocoes:'酿造台',porta:'铁门',carcaca:'黄铜机壳',liga:'安山合金',eixo:'传动杆',canhao:'土豆加农炮',oculos:'工程师护目镜',tocha:'红石火把',balde:'水桶',barra:'下界合金锭',molde:'下界合金升级锻造模板',lixa:'砂纸',engineering_cabin:'工程舱'};
 // animações
 const card=([v,n,t])=>`<div>${vid(v,n)}<h3>${n}</h3><p>${t}</p></div>`;
-$('#v1').innerHTML=[['completo','全套外骨骼','背后的铜背罐来自机械动力。'],['injecao','注射','活塞推进，蒸汽喷出，腰带齿轮加速转动。'],['tiro','发射','炮管后坐，炮口喷出火焰与烟雾。视频为半速播放。'],['recarga','装填','炮闩打开，弹药入膛，弹鼓转动后闭合。视频为半速播放。'],['vapor','蒸汽','只要有气压，排气管就会喷出蒸汽。'],['sem-pressao','无气压','发射器下垂，镜片熄灭，外骨骼运转失灵。'],['cabine','工程舱','进出时有舱门、活塞和蒸汽动画。'],['canhao','土豆加农炮','机械动力的土豆加农炮从肩部开火。']].map(card).join('');
+$('#v1').innerHTML=[['completo','全套外骨骼','背后的铜背罐来自机械动力。'],['injecao','注射','活塞推进，蒸汽喷出，腰带齿轮加速转动。'],['tiro','发射','炮管后坐，炮口喷出火焰与烟雾。视频为半速播放。'],['recarga','装填','炮闩打开，弹药入膛，弹鼓转动后闭合。视频为半速播放。'],['vapor','蒸汽','只要有气压，排气管就会喷出蒸汽。'],['sem-pressao','无气压','发射器下垂，镜片熄灭，外骨骼运转失灵。'],['cabine','工程舱','进出时有舱门、活塞和蒸汽动画。'],['canhao','土豆加农炮','机械动力的土豆加农炮从肩部开火。'],['batata','毒马铃薯云','从肩部发射的毒马铃薯会留下一片毒云。']].map(card).join('');
 $('#v2').innerHTML=[['fogos','烟花火箭','带有烟火之星的火箭会爆炸并造成伤害。'],['mira','瞄准与界面','三个光点标出落点并显示距离。右侧为安瓿、气压与弹药。']].map(card).join('');
 
 // peças: nome em inglês onde o mod não tem o idioma

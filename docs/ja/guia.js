@@ -8,7 +8,7 @@ const pick=(el,opts,cur,fn)=>{const d=v=>{el.innerHTML=opts.map(([k,h])=>`<butto
 EG.names={chapa_cobre:'銅の板',chapa_ferro:'鉄の板',chapa_latao:'真鍮の板',frasco:'ガラス瓶',pistao:'ピストン',cano:'液体パイプ',couro:'革',mecanismo:'精密機構',pocoes:'醸造台',porta:'鉄のドア',carcaca:'真鍮ケーシング',liga:'安山岩合金',eixo:'シャフト',canhao:'ポテトキャノン',oculos:'エンジニアのゴーグル',tocha:'レッドストーントーチ',balde:'水入りバケツ',barra:'ネザライトインゴット',molde:'鍛冶型：ネザライト強化',lixa:'紙やすり',engineering_cabin:'エンジニアリングキャビン'};
 // animações
 const card=([v,n,t])=>`<div>${vid(v,n)}<h3>${n}</h3><p>${t}</p></div>`;
-$('#v1').innerHTML=[['completo','スーツ一式','背中の銅のタンクはCreateのものです。'],['injecao','注射','ピストンが押し込み、蒸気が噴き出し、ベルトの歯車が加速します。'],['tiro','発射','砲身が後退し、砲口から炎と煙が出ます。動画は半分の速度です。'],['recarga','リロード','閉鎖機が開き、弾が入り、ドラムが回って閉じます。動画は半分の速度です。'],['vapor','蒸気','圧力がある間、排気管から蒸気が出ます。'],['sem-pressao','空気切れ','ランチャーが垂れ、レンズが消え、スーツが息切れします。'],['cabine','キャビン','出入りのたびに扉、ピストン、蒸気が動きます。'],['canhao','ポテトキャノン','Createのキャノンを肩から発射。']].map(card).join('');
+$('#v1').innerHTML=[['completo','スーツ一式','背中の銅のタンクはCreateのものです。'],['injecao','注射','ピストンが押し込み、蒸気が噴き出し、ベルトの歯車が加速します。'],['tiro','発射','砲身が後退し、砲口から炎と煙が出ます。動画は半分の速度です。'],['recarga','リロード','閉鎖機が開き、弾が入り、ドラムが回って閉じます。動画は半分の速度です。'],['vapor','蒸気','圧力がある間、排気管から蒸気が出ます。'],['sem-pressao','空気切れ','ランチャーが垂れ、レンズが消え、スーツが息切れします。'],['cabine','キャビン','出入りのたびに扉、ピストン、蒸気が動きます。'],['canhao','ポテトキャノン','Createのキャノンを肩から発射。'],['batata','ジャガイモの毒雲','肩から撃った青くなったジャガイモは毒の雲を残します。']].map(card).join('');
 $('#v2').innerHTML=[['fogos','ロケット花火','花火の星入りのロケットは爆発してダメージを与えます。'],['mira','照準とHUD','3つの点が着弾点と距離を示します。右側はアンプル、圧力、弾薬。']].map(card).join('');
 
 // peças: nome em inglês onde o mod não tem o idioma
