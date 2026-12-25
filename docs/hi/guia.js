@@ -59,18 +59,6 @@ $('#tk').innerHTML=[...AM.map((a,i)=>[a[1],`${F('ऐम्पूल {0}',i+1)}<b
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const io=new IntersectionObserver(l=>l.forEach(({target:v,isIntersecting:on})=>{if(!on)v.pause();else if(!still&&!v.dataset.stop)v.play().catch(()=>{})}),{rootMargin:'60px'});
 $$('video').forEach(v=>{io.observe(v);v.onclick=()=>{v.dataset.stop=v.paused?'':'1';v.paused?v.play().catch(()=>{}):v.pause()}});
-// sons: um arquivo por variação, e a cada toque vem a próxima
-const vez={},tocando={};
-window.EGsom=(n,v=1,b)=>{const i=vez[n]=(vez[n]||0)%v+1,k=v>1?n+i:n,a=new Audio(A+'snd/'+k+'.mp3');if(b){Object.values(tocando).forEach(o=>o.pause());const fim=()=>{if(tocando[n]==a){delete tocando[n];b.classList.remove('on')}};b.classList.add('on');tocando[n]=a;a.onended=a.onpause=a.onerror=fim}a.play().catch(()=>b&&a.onerror());return a};
-const bt=([n,t,v=1])=>`<button class="toca" data-n="${n}" data-v="${v}">${t}</button>`;
-$('#cenas').innerHTML=[['cena_tiro','शॉट और रीलोड'],['cena_cabine','केबिन का चक्कर'],['cena_ar','हवा खत्म और वापसी'],['cena_passos','चलना']].map(bt).join('');
-$('#sons').innerHTML=[['पूरा सूट',[['suit_equip','पुर्ज़ा पहनना',2],['suit_unequip','पुर्ज़ा उतारना',2],['visor_equip','वाइज़र चालू होना'],['suit_step','हाइड्रोलिक कदम',4],['suit_breathe','भाप की साँस',3],['suit_sputter','सूट का अटकना',2],['suit_power_down','दबाव गिरना'],['suit_power_up','दबाव लौटना']]],
-['इंजेक्शन',[['inject','पोशन इंजेक्ट करना',3],['inject_empty','खाली ऐम्पूल'],['inject_locked','बंद वाल्व']]],
-['कंधे और वाइज़र',[['launcher_fire','लॉन्चर का शॉट',3],['launcher_breech_open','ब्रीच खुलना',2],['launcher_drum','ड्रम घूमना',2],['launcher_breech_close','ब्रीच बंद होना',2],['launcher_empty','खाली लॉन्चर'],['launcher_refused','कमज़ोर कोर'],['cannon_fire','आलू तोप का शॉट',3],['potato_cloud','आलू का बादल',2],['visor_lock','निशाना मिला']]],
-['केबिन',[['cabin_door_open','दरवाज़ा खुलना',2],['cabin_door_close','दरवाज़ा बंद होना',2],['cabin_seal','सील होना'],['cabin_release','भाप छूटना'],['cabin_fill','टैंक भरना',2],['cabin_full','टैंक भर गया'],['cabin_supply','अपने आप भराई',2],['cabin_pump','पंप चलना',3],['cabin_busy','केबिन में कोई है'],['cabin_place','केबिन रखना',2],['cabin_break','केबिन तोड़ना',2]]],
-['केबिन की स्क्रीन',[['ui_key','कुंजी पर क्लिक'],['ui_key_set','नई कुंजी तय'],['ui_potion_in','पोशन डालना',2],['ui_potion_out','पोशन निकालना',2],['ui_ammo','गोला-बारूद डालना',2]]]].map(([h,l])=>`<div><h3>${h}</h3>${l.map(bt).join('')}</div>`).join('');
-$('#sounds').onclick=e=>{const b=e.target.closest('.toca');if(b)b.classList.contains('on')&&b.dataset.n.startsWith('cena')?tocando[b.dataset.n].pause():EGsom(b.dataset.n,+b.dataset.v,b)};
-addEventListener('aba',()=>Object.values(tocando).forEach(a=>a.pause()));
 // abas
 const abas=$$('main>section'),links=$$('nav a');
 const abre=()=>{const id=abas.some(s=>s.id==location.hash.slice(1))?location.hash.slice(1):'home';abas.forEach(s=>s.hidden=s.id!=id);links.forEach(a=>{if(a.hash=='#'+id){a.setAttribute('aria-current','page');const p=a.parentNode;p.scrollLeft=a.offsetLeft-p.offsetLeft-p.clientWidth/2+a.offsetWidth/2}else a.removeAttribute('aria-current')});dispatchEvent(new Event('aba'))};

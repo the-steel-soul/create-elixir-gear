@@ -40,7 +40,7 @@ header{background:var(--deep)}header .in{display:flex;align-items:baseline;gap:4
 nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;padding:11px 14px;min-height:46px}nav a[aria-current]{background:var(--brass);color:#26180a}nav a:focus-visible{outline-offset:-4px}
 </style>
 <div class="top"><header><div class="in"><a class="mark" href="#home">Create: Elixir Gear</a><p class="feito"><svg viewBox="0 0 20 14" aria-hidden="true"><path fill="#009b3a" d="M0 0h20v14H0z"/><path fill="#fedf00" d="M10 1.7 18.3 7 10 12.3 1.7 7z"/><circle cx="10" cy="7" r="3.5" fill="#002776"/><path d="M6.8 6.1a8 8 0 0 1 6.5 2.3" fill="none" stroke="#fff" stroke-width=".55"/></svg><span>ブラジル人が作ったMOD</span></p><label class="sel"><span class="vh">言語</span><select id="lang"><option value="en" data-u="../">English</option><option value="pt" data-u="../pt/">Português</option><option value="es" data-u="../es/">Español</option><option value="zh" data-u="../zh/">简体中文</option><option value="de" data-u="../de/">Deutsch</option><option value="fr" data-u="../fr/">Français</option><option value="ja" data-u="../ja/" selected>日本語</option><option value="hi" data-u="../hi/">हिन्दी</option></select></label></div></header>
-<nav aria-label="セクション"><div class="in"><a href="#home">ホーム</a><a href="#suit">3Dスーツ</a><a href="#videos">アニメーション</a><a href="#sounds">サウンド</a><a href="#parts">パーツ</a><a href="#crafting">レシピ</a><a href="#rules">ルール</a><a href="#how">使い方</a></div></nav></div>
+<nav aria-label="セクション"><div class="in"><a href="#home">ホーム</a><a href="#suit">3Dスーツ</a><a href="#videos">アニメーション</a><a href="#parts">パーツ</a><a href="#crafting">レシピ</a><a href="#rules">ルール</a><a href="#how">使い方</a></div></nav></div>
 <main>
 <style>
 .hero{position:relative;background:#1a1410 url(../assets/oficina.jpg) 50% 42%/cover;min-height:min(78vh,720px);display:flex;align-items:center}.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#120d0af0,#120d0ab0 42%,#120d0a00 68%)}
@@ -75,24 +75,13 @@ input[type=range]{width:100%;height:44px;margin:0;accent-color:#a5661f}label.op{
 <div><b>表示</b><div class="row" id="ver"></div></div>
 <div><b>金属</b><div class="row" id="metal"></div></div>
 <div><label for="sep"><b style="margin:0">パーツを分解</b></label><input id="sep" type="range" min="0" max="100" value="0"></div>
-<div><b>動かす</b><div class="row"><button id="inj">注射</button><button id="tir">右を発射</button><button id="esq">左を発射</button><button id="ar" aria-pressed="false">空気切れ</button><label class="op"><input type="checkbox" id="corpo" checked>体</label><label class="op"><input type="checkbox" id="som" checked>音</label></div><p style="font-size:15px">キーボードではゲームと同じキーが使えます。H J K U I Oで注射、YとNで発射。</p></div>
+<div><b>動かす</b><div class="row"><button id="inj">注射</button><button id="tir">右を発射</button><button id="esq">左を発射</button><button id="ar" aria-pressed="false">空気切れ</button><label class="op"><input type="checkbox" id="corpo" checked>体</label></div><p style="font-size:15px">キーボードではゲームと同じキーが使えます。H J K U I Oで注射、YとNで発射。</p></div>
 </div></section>
 
 <style>
 .vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:34px 24px;margin-top:24px}.vids.dois{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
 .vids h3{margin-top:12px}.vids p{margin-top:4px}.vids video{aspect-ratio:4/5;object-fit:cover}.vids.dois video{aspect-ratio:16/9}
 </style>
-<style>
-.sons{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:30px 26px;margin-top:26px}.sons h3{margin-bottom:10px}.sons div>button,.cenas button{display:flex;align-items:center;gap:12px;text-align:start}
-.sons div>button{width:100%;margin-bottom:6px}.toca::before{content:"";flex:none;width:0;height:0;border:8px solid transparent;border-left:13px solid currentColor;border-right:0}.toca.on{background:var(--brass);box-shadow:inset -2px -2px #b47f2a,inset 2px 2px #fff1be}.toca.on::before{width:5px;height:16px;border:solid currentColor;border-width:0 4px}
-.cenas{margin-top:16px}.cenas button{font-size:18px;min-height:56px;padding:10px 20px}
-</style>
-<section id="sounds" hidden>
-<div class="band"><div class="in"><h2>MODのすべてのサウンド</h2><p>このMODのために作った36種のオリジナルサウンド。タップで再生します。</p><p class="soft">未公開のバージョン0.7.0で追加されます。</p></div></div>
-<div class="band deep"><div class="in"><h2>シーン全体</h2><div class="row cenas" id="cenas"></div></div></div>
-<div class="band"><div class="in sons" id="sons" style="margin-top:0"></div></div>
-</section>
-
 <section id="videos" hidden>
 <div class="band"><div class="in"><h2>すべてゲーム内で録画</h2><p class="soft">動画をタップすると一時停止します。</p><div class="vids" id="v1"></div></div></div>
 <div class="band deep"><div class="in"><h2>ワールドで</h2><div class="vids dois" id="v2"></div></div></div>

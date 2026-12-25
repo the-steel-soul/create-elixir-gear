@@ -59,18 +59,6 @@ $('#tk').innerHTML=[...AM.map((a,i)=>[a[1],`${F('Ampulle {0}',i+1)}<br><span cla
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const io=new IntersectionObserver(l=>l.forEach(({target:v,isIntersecting:on})=>{if(!on)v.pause();else if(!still&&!v.dataset.stop)v.play().catch(()=>{})}),{rootMargin:'60px'});
 $$('video').forEach(v=>{io.observe(v);v.onclick=()=>{v.dataset.stop=v.paused?'':'1';v.paused?v.play().catch(()=>{}):v.pause()}});
-// sons: um arquivo por variação, e a cada toque vem a próxima
-const vez={},tocando={};
-window.EGsom=(n,v=1,b)=>{const i=vez[n]=(vez[n]||0)%v+1,k=v>1?n+i:n,a=new Audio(A+'snd/'+k+'.mp3');if(b){Object.values(tocando).forEach(o=>o.pause());const fim=()=>{if(tocando[n]==a){delete tocando[n];b.classList.remove('on')}};b.classList.add('on');tocando[n]=a;a.onended=a.onpause=a.onerror=fim}a.play().catch(()=>b&&a.onerror());return a};
-const bt=([n,t,v=1])=>`<button class="toca" data-n="${n}" data-v="${v}">${t}</button>`;
-$('#cenas').innerHTML=[['cena_tiro','Schuss und Nachladen'],['cena_cabine','Besuch in der Kabine'],['cena_ar','Luft weg und wieder da'],['cena_passos','Gehen']].map(bt).join('');
-$('#sons').innerHTML=[['Ganzer Anzug',[['suit_equip','Teil anlegen',2],['suit_unequip','Teil ablegen',2],['visor_equip','Visier geht an'],['suit_step','Hydraulischer Schritt',4],['suit_breathe','Dampfstoß',3],['suit_sputter','Anzug stottert',2],['suit_power_down','Druck fällt'],['suit_power_up','Druck kehrt zurück']]],
-['Injektion',[['inject','Trank injizieren',3],['inject_empty','Leere Ampulle'],['inject_locked','Gesperrtes Ventil']]],
-['Schultern und Visier',[['launcher_fire','Werferschuss',3],['launcher_breech_open','Verschluss öffnet',2],['launcher_drum','Trommel dreht',2],['launcher_breech_close','Verschluss schließt',2],['launcher_empty','Leerer Werfer'],['launcher_refused','Zu schwacher Kern'],['cannon_fire','Schuss der Kartoffelkanone',3],['potato_cloud','Kartoffelwolke',2],['visor_lock','Ziel gefunden']]],
-['Kabine',[['cabin_door_open','Tür öffnet',2],['cabin_door_close','Tür schließt',2],['cabin_seal','Abdichtung'],['cabin_release','Dampf ablassen'],['cabin_fill','Tank füllt sich',2],['cabin_full','Tank voll'],['cabin_supply','Automatisches Nachfüllen',2],['cabin_pump','Pumpe arbeitet',3],['cabin_busy','Kabine besetzt'],['cabin_place','Kabine aufstellen',2],['cabin_break','Kabine abbauen',2]]],
-['Kabinenbildschirm',[['ui_key','Tastenschild anklicken'],['ui_key_set','Neue Taste gesetzt'],['ui_potion_in','Trank einsetzen',2],['ui_potion_out','Trank entnehmen',2],['ui_ammo','Munition laden',2]]]].map(([h,l])=>`<div><h3>${h}</h3>${l.map(bt).join('')}</div>`).join('');
-$('#sounds').onclick=e=>{const b=e.target.closest('.toca');if(b)b.classList.contains('on')&&b.dataset.n.startsWith('cena')?tocando[b.dataset.n].pause():EGsom(b.dataset.n,+b.dataset.v,b)};
-addEventListener('aba',()=>Object.values(tocando).forEach(a=>a.pause()));
 // abas
 const abas=$$('main>section'),links=$$('nav a');
 const abre=()=>{const id=abas.some(s=>s.id==location.hash.slice(1))?location.hash.slice(1):'home';abas.forEach(s=>s.hidden=s.id!=id);links.forEach(a=>{if(a.hash=='#'+id){a.setAttribute('aria-current','page');const p=a.parentNode;p.scrollLeft=a.offsetLeft-p.offsetLeft-p.clientWidth/2+a.offsetWidth/2}else a.removeAttribute('aria-current')});dispatchEvent(new Event('aba'))};
