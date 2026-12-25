@@ -18,3 +18,7 @@ English, Português, Español, 简体中文, Deutsch, Français, 日本語, ह�
 The mod, its art and this site: all rights reserved. `docs/assets/three.min.js` is three.js (MIT). Item icons of Minecraft and Create belong to their owners.
 
 NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
+
+## GIFs
+
+`docs/gif/` holds the GIFs used in the CurseForge description. Keep the names.
